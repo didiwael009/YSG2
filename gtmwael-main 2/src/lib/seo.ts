@@ -144,9 +144,9 @@ export const seoRoutes: SeoRoute[] = [
   },
   {
     path: "/saas-marketing-agency",
-    title: "SaaS Marketing Agency Alternative for B2B Founders | YSG",
-    description: "I help B2B SaaS founders fix positioning, landing pages, CRO, ads, and outreach — so traffic turns into qualified pipeline.",
-    socialTitle: "SaaS Marketing Agency Alternative for B2B Founders",
+    title: "SaaS Marketing Agency Alternative + Readiness Test | YSG",
+    description: "SaaS marketing agency prices compared with a 5-point readiness test. I help SaaS and digital founders fix positioning, pages, CRO and tracking first.",
+    socialTitle: "SaaS Marketing Agency Alternative: Are You Ready for One?",
     type: "service",
     schemaType: "Service",
     serviceTypeName: "SaaS GTM Strategy for B2B Founders",
@@ -154,56 +154,68 @@ export const seoRoutes: SeoRoute[] = [
     changefreq: "monthly",
     image: "/saas-marketing-agency-alternative-wael-aouididi.webp",
     datePublished: "2026-05-16",
-    dateModified: "2026-05-16",
-    breadcrumbs: [{ name: "SaaS Marketing Agency Alternative", path: "/saas-marketing-agency" }],
-    excerpt: "A SaaS marketing agency alternative for B2B founders who need positioning, landing pages, CRO, ads, outreach, and analytics fixed as one growth system.",
+    dateModified: "2026-12-10",
+    breadcrumbs: [{ name: "SaaS Marketing Agency", path: "/saas-marketing-agency" }],
+    excerpt: "A SaaS marketing agency alternative for SaaS and digital founders: published agency prices and minimums, a 5-point readiness test backed by case studies, and positioning, pages, CRO and tracking fixed first.",
     links: [
       { label: "SaaS landing page strategy", path: "/landing-page-for-saas" },
       { label: "Cold email for SaaS", path: "/cold-email-for-saas" },
       { label: "Conversion rate optimisation", path: "/conversion-rate-optimisation-specialist" },
+      { label: "Meta Ads for SaaS", path: "/meta-ads-for-saas" },
+      { label: "B2B SaaS marketing strategy", path: "/b2b-saas-marketing-strategy" },
       { label: "SaaS growth case studies", path: "/case-studies" },
-      { label: "Book a 20-min GTM Audit", path: "/book" },
+      { label: "Book a GTM audit call", path: "/book" },
     ],
     faq: [
       {
         question: "What does a SaaS marketing agency do?",
         answer:
-          "A SaaS marketing agency typically helps software companies with channels like SEO, paid ads, content, email, CRO, and demand generation. The problem is that many agencies treat these as separate services. For early-stage SaaS companies, the bigger need is often a connected GTM system — positioning, landing pages, conversion path, analytics, and acquisition working together.",
+          "A SaaS marketing agency usually sells channels: SEO, paid ads, content, email, CRO or demand generation, often as separate services on a monthly retainer. For an early-stage SaaS or digital product, the bigger need is often a connected system: positioning, landing pages, conversion path, analytics and acquisition working together.",
+      },
+      {
+        question: "How much does a SaaS marketing agency cost?",
+        answer:
+          "Most SaaS content marketing agency retainers start at $5,000 to $10,000 a month, with $20,000 or more for full service (Grizzle). A ranking of 15 SaaS digital marketing agencies lists monthly prices from $3,500 to $20,000 (Aimers). Agencies publish these figures about themselves or their competitors, so read them as price points, not market averages.",
       },
       {
         question: "Are you a SaaS marketing agency?",
         answer:
-          "Not in the traditional sense. I work more like a fractional SaaS growth lead. I help founders diagnose what is blocking growth, fix the core conversion assets, and connect GTM execution across landing pages, CRO, ads, outreach, SEO content, and analytics.",
+          "Not in the traditional sense. I work more like a fractional growth lead for SaaS and digital founders. I find what is blocking growth, fix the core conversion assets, and connect execution across landing pages, CRO, ads, outreach, SEO content and analytics.",
       },
       {
         question: "When should a SaaS founder hire a marketing agency?",
         answer:
-          "You should hire a SaaS marketing agency when you already have clear positioning, a proven offer, working conversion paths, reliable tracking, and enough budget to scale execution. If those pieces are not clear yet, you likely need a GTM and conversion diagnosis first.",
+          "Hire one when you already have clear positioning, a proven offer, working conversion paths, reliable tracking and enough budget to scale execution. If one of the five readiness checks on this page fails, start with a GTM and conversion diagnosis instead.",
+      },
+      {
+        question: "What is the best SaaS marketing agency for an early-stage startup?",
+        answer:
+          "The best one is the one whose minimums fit your stage. Some agencies on the top lists publish their target clients, such as companies at $50,000+ MRR (Aimers) or Series B to C (Campfire Labs). Before you reach that point, fix positioning, the landing page and tracking, then prove one channel at small volume.",
       },
       {
         question: "What should I fix before spending more on SaaS marketing services?",
         answer:
-          "Start with positioning, landing page clarity, CTA hierarchy, proof, analytics, and conversion friction. If these are weak, more traffic usually creates more waste — not more pipeline.",
+          "Start with positioning, landing page clarity, CTA hierarchy, proof, analytics and conversion friction. If these are weak, more traffic usually creates more waste, not more pipeline.",
       },
       {
         question: "Do you offer SaaS marketing services?",
         answer:
-          "Yes. I help with SaaS positioning, GTM strategy, landing pages, CRO, Meta Ads, cold email, LinkedIn outreach, analytics, and SEO content as part of a wider growth system.",
+          "Yes. I help with SaaS positioning, GTM strategy, landing pages, CRO, Meta Ads, cold email, LinkedIn outreach, analytics and SEO content as parts of one growth system.",
       },
       {
         question: "Do you help with SEO for SaaS?",
         answer:
-          "Yes, but SEO is not a standalone service. I use it as part of a wider SaaS growth system — to capture intent and support trust and pipeline, not just rankings.",
+          "Yes, but not as a standalone service. I use SEO to capture intent and support trust and pipeline, not just rankings.",
       },
       {
         question: "Do you help with paid ads?",
         answer:
-          "Yes. I help with Meta Ads and paid acquisition strategy, especially where ads need better landing pages, stronger offers, clearer tracking, and better conversion paths.",
+          "Yes. I help with Meta Ads and paid acquisition strategy, especially where ads need better landing pages, stronger offers, clearer tracking and better conversion paths.",
       },
       {
         question: "Do you help with cold email?",
         answer:
-          "Yes. I help with the full cold email process: targeting, domain setup, deliverability, personalisation, sequences, follow-up copy, and testing.",
+          "Yes. I handle the full cold email process: targeting, domain setup, deliverability, personalisation, sequences, follow-up copy and testing.",
       },
     ],
   },

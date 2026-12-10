@@ -1,4 +1,4 @@
-import { ArrowRight, BarChart2, CheckCircle2, LayoutTemplate, Mail, MessageSquare, Target, TrendingUp, Zap } from "lucide-react";
+import { ArrowRight, BarChart2, CheckCircle2, ExternalLink, LayoutTemplate, Mail, MessageSquare, Minus, Target, TrendingUp, XCircle, Zap } from "lucide-react";
 import { Link } from "react-router-dom";
 import AnimateIn from "@/components/AnimateIn";
 import Footer from "@/components/Footer";
@@ -7,55 +7,92 @@ import { Button } from "@/components/ui/button";
 import { AdsRow, LandingPagesGrid } from "@/components/WorkShowcase";
 import { BOOKING_URL } from "@/lib/constants";
 
+const GRIZZLE_URL = "https://grizzle.io/blog/best-saas-content-marketing-agencies";
+const AIMERS_URL = "https://aimers.io/blog/top-15-saas-digital-marketing-agencies";
+const CAMPFIRE_URL = "https://www.campfirelabs.co/blog/saas-content-marketing-agencies";
+const GMP_URL = "https://www.growthmarketingpro.com/best-saas-marketing-agencies/";
+
 const faqItems = [
   {
     question: "What does a SaaS marketing agency do?",
     answer:
-      "A SaaS marketing agency typically helps software companies with channels like SEO, paid ads, content, email, CRO, and demand generation. The problem is that many agencies treat these as separate services. For early-stage SaaS companies, the bigger need is often a connected GTM system — positioning, landing pages, conversion path, analytics, and acquisition working together.",
+      "A SaaS marketing agency usually sells channels: SEO, paid ads, content, email, CRO or demand generation, often as separate services on a monthly retainer. For an early-stage SaaS or digital product, the bigger need is often a connected system: positioning, landing pages, conversion path, analytics and acquisition working together.",
+  },
+  {
+    question: "How much does a SaaS marketing agency cost?",
+    answer: (
+      <>
+        Most SaaS content marketing agency retainers start at{" "}
+        <a href={GRIZZLE_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          $5,000 to $10,000 a month, with $20,000 or more for full service
+        </a>
+        . A ranking of 15 SaaS digital marketing agencies lists{" "}
+        <a href={AIMERS_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          monthly prices from $3,500 to $20,000
+        </a>
+        . Agencies publish these figures about themselves or their competitors, so read them as price points, not market averages.
+      </>
+    ),
   },
   {
     question: "Are you a SaaS marketing agency?",
     answer:
-      "Not in the traditional sense. I work more like a fractional SaaS growth lead. I help founders diagnose what is blocking growth, fix the core conversion assets, and connect GTM execution across landing pages, CRO, ads, outreach, SEO content, and analytics.",
+      "Not in the traditional sense. I work more like a fractional growth lead for SaaS and digital founders. I find what is blocking growth, fix the core conversion assets, and connect execution across landing pages, CRO, ads, outreach, SEO content and analytics.",
   },
   {
     question: "When should a SaaS founder hire a marketing agency?",
     answer:
-      "You should hire a SaaS marketing agency when you already have clear positioning, a proven offer, working conversion paths, reliable tracking, and enough budget to scale execution. If those pieces are not clear yet, you likely need a GTM and conversion diagnosis first.",
+      "Hire one when you already have clear positioning, a proven offer, working conversion paths, reliable tracking and enough budget to scale execution. If one of the five readiness checks on this page fails, start with a GTM and conversion diagnosis instead.",
+  },
+  {
+    question: "What is the best SaaS marketing agency for an early-stage startup?",
+    answer: (
+      <>
+        The best one is the one whose minimums fit your stage. Some agencies on the top lists publish their target clients, such as{" "}
+        <a href={AIMERS_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          companies at $50,000+ MRR
+        </a>{" "}
+        or{" "}
+        <a href={CAMPFIRE_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+          Series B to C
+        </a>
+        . Before you reach that point, fix positioning, the landing page and tracking, then prove one channel at small volume.
+      </>
+    ),
   },
   {
     question: "What should I fix before spending more on SaaS marketing services?",
     answer:
-      "Start with positioning, landing page clarity, CTA hierarchy, proof, analytics, and conversion friction. If these are weak, more traffic usually creates more waste — not more pipeline.",
+      "Start with positioning, landing page clarity, CTA hierarchy, proof, analytics and conversion friction. If these are weak, more traffic usually creates more waste, not more pipeline.",
   },
   {
     question: "Do you offer SaaS marketing services?",
     answer:
-      "Yes. I help with SaaS positioning, GTM strategy, landing pages, CRO, Meta Ads, cold email, LinkedIn outreach, analytics, and SEO content as part of a wider growth system.",
+      "Yes. I help with SaaS positioning, GTM strategy, landing pages, CRO, Meta Ads, cold email, LinkedIn outreach, analytics and SEO content as parts of one growth system.",
   },
   {
     question: "Do you help with SEO for SaaS?",
     answer:
-      "Yes, but SEO is not a standalone service. I use it as part of a wider SaaS growth system — to capture intent and support trust and pipeline, not just rankings.",
+      "Yes, but not as a standalone service. I use SEO to capture intent and support trust and pipeline, not just rankings.",
   },
   {
     question: "Do you help with paid ads?",
     answer:
-      "Yes. I help with Meta Ads and paid acquisition strategy, especially where ads need better landing pages, stronger offers, clearer tracking, and better conversion paths.",
+      "Yes. I help with Meta Ads and paid acquisition strategy, especially where ads need better landing pages, stronger offers, clearer tracking and better conversion paths.",
   },
   {
     question: "Do you help with cold email?",
     answer:
-      "Yes. I help with the full cold email process: targeting, domain setup, deliverability, personalisation, sequences, follow-up copy, and testing.",
+      "Yes. I handle the full cold email process: targeting, domain setup, deliverability, personalisation, sequences, follow-up copy and testing.",
   },
 ];
 
 const fitItems = [
-  "You have traffic but weak demo bookings.",
+  "You have traffic but weak demo bookings or signups.",
   "You are running ads, but the landing page is not converting.",
   "You send cold emails, but replies are low or inconsistent.",
   "You have a strong product, but the website does not explain it clearly.",
-  "You are too early for a full B2B SaaS marketing agency but too busy to keep guessing.",
+  "You run a digital product or SaaS that is too early for an agency retainer and too busy to keep guessing.",
   "You need someone who can think strategically and still execute.",
 ];
 
@@ -63,22 +100,22 @@ const engagementSteps = [
   {
     number: "01",
     title: "Diagnosis",
-    body: "I review your website, funnel, messaging, acquisition channels, and conversion path. The goal is to find what is blocking trust, demos, trials, or qualified pipeline.",
+    body: "I review your website, funnel, messaging, acquisition channels and conversion path. The goal is to find what is blocking trust, demos, trials or qualified pipeline.",
   },
   {
     number: "02",
     title: "Bottleneck Map",
-    body: "You get a clear list of what to fix first. Not everything matters equally. Some fixes improve clarity fast. Some reduce friction. Some make ads cheaper. We focus on the highest-leverage fixes first.",
+    body: "You get a short list of what to fix first. Some fixes make the offer clear fast. Some remove friction. Some make ads cheaper. We start with the fixes that move pipeline most.",
   },
   {
     number: "03",
     title: "Execution",
-    body: "I help rewrite, restructure, test, and improve the core GTM assets — homepage, landing page, cold email sequence, ad angle, analytics setup, or B2B SaaS marketing strategy.",
+    body: "I rewrite, restructure, test and improve the core GTM assets: homepage, landing page, cold email sequence, ad angle, analytics setup or B2B SaaS marketing strategy.",
   },
   {
     number: "04",
     title: "Iteration",
-    body: "Once the foundation is stronger, we review performance and decide what to scale. More traffic only makes sense when the page, offer, and funnel are ready.",
+    body: "Once the foundation holds, we review performance and decide what to scale. More traffic only makes sense when the page, offer and funnel are ready for it.",
   },
 ];
 
@@ -86,36 +123,113 @@ const fixItems = [
   {
     icon: MessageSquare,
     title: "Positioning",
-    body: "If buyers cannot understand what you do in a few seconds, every channel becomes harder. I clarify who the product is for, what problem it solves, and why your solution is different.",
+    body: "If buyers cannot understand what you do in a few seconds, every channel gets harder. I clarify who the product is for, what problem it solves and why your solution is different.",
   },
   {
     icon: LayoutTemplate,
     title: "Landing Page Clarity",
-    body: "A SaaS landing page is not a design asset. I restructure the page so visitors understand the offer, the value, the proof, and the CTA before they leave.",
+    body: "A SaaS landing page is not a design asset. I restructure the page so visitors understand the offer, the value, the proof and the CTA before they leave.",
     link: { label: "SaaS landing page strategy", path: "/landing-page-for-saas" },
   },
   {
     icon: TrendingUp,
     title: "CRO and Conversion Path",
-    body: "SaaS CRO is not button-colour testing. I look for confusion, doubt, weak proof, CTA friction, mobile issues, form friction, and broken steps between first visit and demo booking.",
+    body: "SaaS CRO is not button-colour testing. I look for confusion, doubt, weak proof, CTA friction, mobile issues, form friction and broken steps between first visit and demo booking.",
     link: { label: "SaaS conversion rate optimisation", path: "/conversion-rate-optimisation-specialist" },
   },
   {
     icon: Target,
     title: "Paid Ads and Message Match",
-    body: "Ads do not work in isolation. Before recommending more spend, I check whether the ad angle, audience intent, landing page, CTA, tracking, and follow-up path are strong enough to convert.",
+    body: "Ads do not work in isolation. Before recommending more spend, I check whether the ad angle, audience intent, landing page, CTA, tracking and follow-up path are strong enough to convert.",
     link: { label: "Meta Ads for SaaS", path: "/meta-ads-for-saas" },
   },
   {
     icon: Mail,
     title: "Cold Email and Outreach",
-    body: "Cold email is not just a sequence. I help with targeting, deliverability, personalisation, offer angle, and reply handling — achieving around 50% open rates and 7% reply rates across SaaS campaigns.",
+    body: "Cold email is more than a sequence. I handle targeting, deliverability, personalisation, offer angle and reply handling. For Shipzzer, that meant a 50% open rate and a 7% reply rate within 90 days.",
     link: { label: "Cold email for SaaS", path: "/cold-email-for-saas" },
   },
   {
     icon: BarChart2,
     title: "Analytics and Growth Visibility",
-    body: "A lot of SaaS teams do not have a growth problem. They have a visibility problem. I help define the basic events, conversion points, and funnel signals needed to make better decisions.",
+    body: "Many SaaS teams do not have a growth problem. They have a visibility problem. I define the basic events, conversion points and funnel signals you need to make better decisions.",
+  },
+];
+
+const agencyPricePoints = [
+  {
+    figure: "$5,000 to $10,000 / month",
+    body: "Where most SaaS content marketing agency retainers start. Full service runs $20,000 a month or more.",
+    source: "Grizzle",
+    url: GRIZZLE_URL,
+  },
+  {
+    figure: "$3,500 to $20,000 / month",
+    body: "The range of monthly prices published across a ranking of 15 SaaS digital marketing agencies.",
+    source: "Aimers",
+    url: AIMERS_URL,
+  },
+  {
+    figure: "$3,889 + $5,000 ad spend",
+    body: "Kalungi's monthly retainer, plus a minimum of $5,000 a month in ad spend. Another agency on the same list recommends at least $3,000 of ad spend per platform.",
+    source: "Aimers",
+    url: AIMERS_URL,
+  },
+  {
+    figure: "$8,000 / month minimum",
+    body: "The minimum retainer of one agency on a list of the best SaaS marketing agencies.",
+    source: "Growth Marketing Pro",
+    url: GMP_URL,
+  },
+  {
+    figure: "$50,000+ MRR",
+    body: "The company size Hey Digital is best suited to, or earlier-stage companies spending at least $5,000 a month on ads.",
+    source: "Aimers",
+    url: AIMERS_URL,
+  },
+  {
+    figure: "Series B to C",
+    body: "The core clients of one agency on a SaaS content agency list, which adds: \"earlier-stage teams may find the engagement pricier than they need.\"",
+    source: "Campfire Labs",
+    url: CAMPFIRE_URL,
+  },
+];
+
+const readinessChecks = [
+  {
+    number: "01",
+    check: "A buyer can tell what you do, and for whom, in a few seconds.",
+    ifNot: "Fix positioning first. Every channel an agency runs will inherit the confusion.",
+    proof: "Zembra: 4× revenue in 8 months after a rebrand, a new website and reworked outbound",
+    path: "/case-study/zembra",
+  },
+  {
+    number: "02",
+    check: "Your landing page converts the traffic you already have.",
+    ifNot: "Fix the page before you buy more visits.",
+    proof: "Pubrella: 3× visit-to-signup conversion",
+    path: "/case-study/pubrella",
+  },
+  {
+    number: "03",
+    check: "Your tracking shows where visitors drop and which channel converts.",
+    ifNot: "Set up clean tracking. Without it, an agency report cannot tell you what worked.",
+    proof: "Pubrella: positioning first, then clean tracking, then CRO",
+    path: "/case-study/pubrella",
+  },
+  {
+    number: "04",
+    check: "One channel already brings replies or leads at small volume.",
+    ifNot: "Prove one channel yourself before paying someone to scale several.",
+    proof: "Shipzzer: top 3 Google rankings, 50% open rate and 7% reply rate in 90 days",
+    path: "/case-study/shipzzer",
+  },
+  {
+    number: "05",
+    check: "You know your cost per lead and can live with it.",
+    ifNot: "Bring it down before you add ad spend minimums on top of a retainer.",
+    proof: "GrowApp: bootstrapped SaaS launched on AppSumo, cost per lead down 73%",
+    path: "/case-study/growapp",
   },
 ];
 
@@ -124,28 +238,28 @@ const proofItems = [
     company: "Zembra",
     tag: "Rebrand + Outbound GTM",
     result: "4× revenue growth in 8 months",
-    body: "The product had traction but unclear positioning and a cold email system that was not converting. I repositioned the offer, rebuilt the outreach infrastructure, and aligned GTM execution.",
+    body: "The product had traction but unclear positioning and a cold email system that was not converting. I led the rebrand, rebuilt the website and reworked the outbound.",
     path: "/case-study/zembra",
   },
   {
     company: "Shipzzer",
     tag: "SEO + Cold Email",
-    result: "Top 3 rankings · 50% open rate · 7% reply rate",
-    body: "A B2B SaaS platform in freight forwarding with weak search visibility and unclear ICP messaging. I restructured the positioning, built cold email sequences, and developed SEO foundations.",
+    result: "Top 3 rankings · 50% open rate · 7% reply rate in 90 days",
+    body: "A B2B SaaS platform in freight forwarding with weak search visibility and unclear ICP messaging. I restructured the positioning, built cold email sequences and laid the SEO foundations.",
     path: "/case-study/shipzzer",
   },
   {
     company: "Pubrella",
     tag: "Landing Page CRO",
     result: "3× visit-to-signup conversion",
-    body: "Started with positioning and brand messaging. Then traffic with clean tracking. Then analytics-led CRO. The refreshed landing page and trust-first approach tripled conversion.",
+    body: "Positioning and brand messaging came first. Then traffic with clean tracking. Then analytics-led CRO. The refreshed landing page tripled conversion.",
     path: "/case-study/pubrella",
   },
   {
     company: "GrowApp",
     tag: "Full GTM Launch",
-    result: "Bootstrapped SaaS — zero to AppSumo launch",
-    body: "A product I built and launched from zero — including product marketing, landing page, AppSumo launch execution, and the full acquisition system.",
+    result: "Bootstrapped SaaS launched on AppSumo · cost per lead down 73%",
+    body: "A product I built and launched from zero, including product marketing, the landing page, the AppSumo launch and the full acquisition system.",
     path: "/case-study/growapp",
   },
 ];
@@ -164,7 +278,7 @@ const SaasMarketingAgency = () => {
       <Navigation />
 
       {/* ══════════════════════════════════════════════
-          1. HERO — dark
+          1. HERO (dark)
       ══════════════════════════════════════════════ */}
       <section className="relative overflow-hidden pt-32 pb-24 md:pt-40 md:pb-32 bg-[radial-gradient(circle_at_15%_0%,rgba(124,60,255,0.28),transparent_35%),radial-gradient(circle_at_85%_5%,rgba(255,91,31,0.18),transparent_30%),linear-gradient(135deg,#090713_0%,#170920_46%,#070711_100%)]">
         <div className="container relative z-10 mx-auto px-6">
@@ -172,24 +286,24 @@ const SaasMarketingAgency = () => {
             <div className="flex-1 max-w-xl">
               <AnimateIn delay={100}>
                 <p className="text-primary font-medium text-sm uppercase tracking-widest mb-4">
-                  SaaS GTM Strategy
+                  For SaaS and Digital Founders
                 </p>
               </AnimateIn>
               <AnimateIn delay={150}>
                 <h1 className="font-display font-bold text-4xl md:text-5xl lg:text-6xl text-white leading-[1.05] mb-6">
-                  SaaS Marketing Agency Alternative for B2B Founders
+                  SaaS Marketing Agency Alternative for Founders Not Ready for a Retainer
                 </h1>
               </AnimateIn>
               <AnimateIn delay={200}>
                 <p className="text-lg text-[#cec8dd] mb-8 leading-relaxed">
-                  Most B2B SaaS founders do not need a bigger marketing team first. They need a sharper message, a clearer landing page, a stronger offer, and a conversion path that does not leak trust before the demo call.
+                  I work with SaaS and digital founders before they are ready to pay an agency every month. Most do not need a bigger marketing team first. They need a sharper message, a clearer landing page, a stronger offer and a conversion path that keeps trust intact until the demo call.
                 </p>
               </AnimateIn>
               <AnimateIn delay={250}>
                 <ul className="space-y-3 mb-8">
                   {[
-                    "Fix positioning before scaling traffic",
-                    "Connect landing pages, ads, email, and CRO as one system",
+                    "Fix positioning before you pay for traffic",
+                    "Run landing pages, ads, email and CRO as one system",
                     "Turn attention into qualified pipeline",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-white/90">
@@ -203,7 +317,7 @@ const SaasMarketingAgency = () => {
                 <div className="flex flex-col sm:flex-row gap-4">
                   <Button variant="hero" size="xl" className="group" asChild>
                     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                      Book a 15-minute SaaS growth diagnosis
+                      Book a SaaS growth diagnosis call
                       <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                     </a>
                   </Button>
@@ -211,6 +325,15 @@ const SaasMarketingAgency = () => {
                     <Link to="/case-studies">View SaaS case studies</Link>
                   </Button>
                 </div>
+              </AnimateIn>
+              <AnimateIn delay={350}>
+                <Link
+                  to="/case-study/zembra"
+                  className="mt-6 inline-flex items-start gap-2 text-sm text-[#cec8dd] hover:text-white"
+                >
+                  <TrendingUp className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
+                  <span>Zembra: 4× revenue in 8 months after a rebrand, a new website and reworked outbound</span>
+                </Link>
               </AnimateIn>
             </div>
 
@@ -220,7 +343,7 @@ const SaasMarketingAgency = () => {
                 <figure className="relative overflow-hidden rounded-[26px] border border-white/10 bg-white/[0.06] p-3 shadow-[0_28px_90px_rgba(0,0,0,0.32)]">
                   <img
                     src="/saas-marketing-agency-alternative-wael-aouididi.webp"
-                    alt="Wael Aouididi SaaS marketing agency alternative for B2B founders"
+                    alt="Wael Aouididi, SaaS marketing agency alternative for SaaS and digital founders"
                     width={1200}
                     height={630}
                     decoding="async"
@@ -235,7 +358,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          2. WHY AGENCIES FAIL — light
+          2. WHY AGENCIES FAIL + ARE YOU READY (light)
       ══════════════════════════════════════════════ */}
       <section className="rounded-t-[32px] bg-white py-20 md:py-28 shadow-[0_-36px_90px_rgba(0,0,0,0.25)]">
         <div className="container mx-auto px-6">
@@ -247,7 +370,7 @@ const SaasMarketingAgency = () => {
               Why Most SaaS Marketing Agencies Fail Early-Stage Founders
             </h2>
             <p className="text-[#4d4658] text-lg leading-relaxed">
-              Most agencies start with a channel. SEO agency? More content. Paid ads? More campaigns. Cold email? More sequences. That sounds useful until you realise the real problem is not the channel.
+              Most agencies start with a channel. SEO agency? More content. Paid ads? More campaigns. Cold email? More sequences. That sounds useful until you see that the channel was never the problem.
             </p>
           </AnimateIn>
 
@@ -258,7 +381,7 @@ const SaasMarketingAgency = () => {
               { label: "Broken tracking", body: "Your analytics do not show where people drop or which channel converts." },
               { label: "Outbound sounds generic", body: "Your cold email pitch sounds like every other SaaS founder's message." },
               { label: "Traffic lands nowhere", body: "Your paid traffic lands on a page that was never built to convert cold visitors." },
-              { label: "Tactics without a system", body: "More ads. More emails. More posts. More tools. But pipeline still feels random." },
+              { label: "Tactics without a system", body: "More ads. More emails. More posts. More tools. Pipeline still feels random." },
             ].map((item, i) => (
               <AnimateIn key={item.label} delay={150 + i * 60}>
                 <div className="rounded-2xl border border-[#11111f]/10 bg-[#fbfbfe] p-6 h-full hover:border-primary/30 hover:shadow-[0_8px_30px_rgba(124,60,255,0.08)] transition-all duration-300">
@@ -274,11 +397,105 @@ const SaasMarketingAgency = () => {
               I do not start by asking which channel to scale. I start by asking: why would a serious buyer trust this enough to take the next step?
             </blockquote>
           </AnimateIn>
+
+          {/* Are you ready for a SaaS marketing agency? */}
+          <div id="ready" className="mt-20 md:mt-28 max-w-5xl">
+            <AnimateIn delay={100} className="max-w-2xl mb-10">
+              <span className="mb-3 inline-block text-[11px] font-black uppercase tracking-[0.09em] text-primary">
+                Before You Sign a Retainer
+              </span>
+              <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-[46px] text-[#11101a] leading-[1.02] mb-5">
+                Are You Ready for a SaaS Marketing Agency?
+              </h2>
+              <p className="text-[#4d4658] text-lg leading-relaxed mb-4">
+                Not if your positioning, landing page or tracking is still unclear. Most SaaS content agency retainers start at{" "}
+                <a href={GRIZZLE_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                  $5,000 to $10,000 a month
+                </a>
+                , and one agency adds{" "}
+                <a href={AIMERS_URL} target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">
+                  a $5,000 monthly ad spend minimum
+                </a>{" "}
+                on top. Pass the five checks below first, or that money buys more traffic for a page that does not convert yet.
+              </p>
+              <p className="text-[#4d4658] leading-relaxed">
+                I gathered the prices and thresholds that agencies on the top Google lists publish. Side by side, they show who these retainers are built for.
+              </p>
+            </AnimateIn>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-8">
+              {agencyPricePoints.map((item, i) => (
+                <AnimateIn key={item.figure} delay={150 + i * 60}>
+                  <div className="rounded-2xl border border-[#11111f]/10 bg-[#fbfbfe] p-6 h-full flex flex-col hover:border-primary/30 hover:shadow-[0_8px_30px_rgba(124,60,255,0.08)] transition-all duration-300">
+                    <p className="font-display text-xl font-bold text-[#11101a] mb-2">{item.figure}</p>
+                    <p className="text-[#4d4658] text-sm leading-relaxed flex-1">{item.body}</p>
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-primary hover:underline"
+                    >
+                      Source: {item.source}
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  </div>
+                </AnimateIn>
+              ))}
+            </div>
+
+            <AnimateIn delay={200} className="max-w-2xl mb-16">
+              <p className="text-[#4d4658] leading-relaxed text-sm border-l-[3px] border-primary pl-4">
+                Read together, these figures describe a client with revenue, a funnel that already converts and budget for ad spend on top of the fee. One limit: agencies publish these numbers about themselves or their competitors. They are not market averages.
+              </p>
+            </AnimateIn>
+
+            <AnimateIn delay={100} className="max-w-2xl mb-6">
+              <h3 className="font-display text-2xl md:text-3xl font-bold text-[#11101a] mb-3">
+                Five Yes Answers Before You Pay a Retainer
+              </h3>
+              <p className="text-[#4d4658] leading-relaxed">
+                Answer each check with yes or no. Each one is backed by a published case study.
+              </p>
+            </AnimateIn>
+
+            <div className="max-w-3xl border-t border-[#11111f]/10 mb-10">
+              {readinessChecks.map((item, i) => (
+                <AnimateIn key={item.number} delay={150 + i * 80}>
+                  <div className="grid grid-cols-[64px_1fr] gap-6 border-b border-[#11111f]/10 py-8">
+                    <div className="text-[13px] font-black tracking-widest text-primary pt-1">{item.number}</div>
+                    <div>
+                      <h4 className="font-display text-xl font-bold text-[#11101a] mb-2">{item.check}</h4>
+                      <p className="text-[#4d4658] leading-relaxed text-[15.5px] mb-3">If not: {item.ifNot}</p>
+                      <Link
+                        to={item.path}
+                        className="inline-flex items-start gap-1.5 text-xs font-semibold text-primary hover:underline"
+                      >
+                        <span>{item.proof}</span>
+                        <ArrowRight className="w-3 h-3 flex-shrink-0 mt-0.5" />
+                      </Link>
+                    </div>
+                  </div>
+                </AnimateIn>
+              ))}
+            </div>
+
+            <AnimateIn delay={200} className="max-w-2xl">
+              <p className="text-[#4d4658] text-lg leading-relaxed mb-6">
+                Five yes answers: you are ready to compare agencies on fit and price. Any no: fix that piece first. That is the work I do.
+              </p>
+              <Button variant="hero" size="lg" className="group" asChild>
+                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
+                  Book a GTM audit call
+                  <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </a>
+              </Button>
+            </AnimateIn>
+          </div>
         </div>
       </section>
 
       {/* ══════════════════════════════════════════════
-          3. WHO IT'S FOR — dark
+          3. WHO IT'S FOR (dark)
       ══════════════════════════════════════════════ */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6">
@@ -288,10 +505,10 @@ const SaasMarketingAgency = () => {
                 Best Fit
               </span>
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-[46px] text-white leading-[1.02] mb-5">
-                Is This GTM Service Right for You?
+                Built for Founders Who Already Have Something Real
               </h2>
               <p className="text-[#cec8dd] text-lg leading-relaxed mb-5">
-                This is for B2B SaaS founders and small teams who already have something real but cannot turn attention into consistent pipeline.
+                This is for SaaS founders, digital product founders and small teams who have a real product but cannot turn attention into steady pipeline.
               </p>
               <p className="text-[#cec8dd] leading-relaxed">
                 You do not need a 40-slide strategy deck. You need the right problems fixed in the right order.
@@ -313,7 +530,7 @@ const SaasMarketingAgency = () => {
                 </div>
                 <Button variant="hero" size="lg" className="group w-full" asChild>
                   <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                    Book a 20-min GTM Audit
+                    Book a GTM audit call
                     <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </a>
                 </Button>
@@ -324,7 +541,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          4. HOW IT WORKS — light
+          4. HOW IT WORKS (light)
       ══════════════════════════════════════════════ */}
       <section className="bg-white py-20 md:py-28">
         <div className="container mx-auto px-6">
@@ -333,7 +550,7 @@ const SaasMarketingAgency = () => {
               The Process
             </span>
             <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-[46px] text-[#11101a] leading-[1.02]">
-              How the Engagement Works
+              The Engagement Starts With a Diagnosis, Not a Retainer
             </h2>
           </AnimateIn>
 
@@ -354,7 +571,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          5. WHAT I FIX — dark
+          5. WHAT I FIX (dark)
       ══════════════════════════════════════════════ */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6">
@@ -366,7 +583,7 @@ const SaasMarketingAgency = () => {
               What I Fix Before Scaling Traffic
             </h2>
             <p className="text-[#cec8dd] max-w-xl mx-auto leading-relaxed">
-              Positioning affects the landing page. The landing page affects paid ads. Paid ads affect analytics. Analytics affects CRO. CRO affects pipeline. Fixed as a system, growth compounds.
+              Positioning shapes the landing page. The landing page decides what paid ads return. Ads feed analytics, analytics guide CRO, and CRO decides pipeline. Fix them as one system and each gain carries into the next.
             </p>
           </AnimateIn>
 
@@ -396,7 +613,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          6. PROOF — light
+          6. PROOF (light)
       ══════════════════════════════════════════════ */}
       <section className="bg-white py-20 md:py-28">
         <div className="container mx-auto px-6">
@@ -405,10 +622,10 @@ const SaasMarketingAgency = () => {
               Real Work
             </span>
             <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-[46px] text-[#11101a] leading-[1.02] mb-4">
-              GTM Results and Client Proof
+              Four Case Studies, Each Fixed Before Scaling
             </h2>
             <p className="text-[#4d4658] max-w-xl mx-auto leading-relaxed">
-              I have built and scaled SaaS products myself. I bring operator context. Not just B2B SaaS marketing agency theory.
+              I have built and scaled SaaS products myself. You get operator context, not agency theory.
             </p>
           </AnimateIn>
 
@@ -446,7 +663,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          7. WHY DIFFERENT + METHOD — dark
+          7. WHY DIFFERENT + METHOD (dark)
       ══════════════════════════════════════════════ */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6 max-w-4xl">
@@ -457,7 +674,7 @@ const SaasMarketingAgency = () => {
               Why Different
             </span>
             <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-[46px] text-white leading-[1.02] mb-8">
-              Why This Is Different From a Typical B2B SaaS Marketing Agency
+              One Person Connects What a Typical SaaS Agency Splits Up
             </h2>
             <div className="grid md:grid-cols-2 gap-5">
               <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
@@ -465,12 +682,12 @@ const SaasMarketingAgency = () => {
                 <ul className="space-y-3">
                   {[
                     "One person for content, one for ads, one for design",
-                    "Account manager between you and the real work",
+                    "An account manager between you and the real work",
                     "Works best when GTM is already figured out",
                     "Channel-first thinking",
                   ].map((item) => (
                     <li key={item} className="flex items-start gap-3 text-[#cec8dd] text-sm leading-relaxed">
-                      <span className="text-white/25 mt-0.5 font-bold flex-shrink-0">—</span>
+                      <Minus className="w-4 h-4 text-white/25 flex-shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -480,8 +697,8 @@ const SaasMarketingAgency = () => {
                 <p className="text-[11px] font-black uppercase tracking-widest text-primary mb-4">What I Do</p>
                 <ul className="space-y-3">
                   {[
-                    "One person connecting positioning, pages, acquisition, CRO, and outreach",
-                    "Direct execution — no account managers",
+                    "One person connecting positioning, pages, acquisition, CRO and outreach",
+                    "Direct execution, with no account manager in between",
                     "Fix the foundation before adding traffic",
                     "System-first thinking",
                   ].map((item) => (
@@ -504,7 +721,7 @@ const SaasMarketingAgency = () => {
               Fix Trust Before Scaling Traffic
             </h2>
             <p className="text-[#cec8dd] text-lg leading-relaxed mb-10 max-w-2xl">
-              Before adding more traffic, I look for the trust gaps that stop people from converting. The sequence is:
+              Before adding traffic, I look for the trust gaps that stop people from converting. The order:
             </p>
             <div className="border-t border-white/10">
               {methodSteps.map((step, i) => (
@@ -523,7 +740,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          8. WHEN NOT TO HIRE + FAQ — light
+          8. WHEN NOT TO HIRE + FAQ (light)
       ══════════════════════════════════════════════ */}
       <section className="bg-white py-20 md:py-28" id="faq">
         <div className="container mx-auto px-6 max-w-3xl">
@@ -541,17 +758,17 @@ const SaasMarketingAgency = () => {
                 {[
                   "You want a hands-off vendor who disappears for a month and sends a report.",
                   "You want generic content at volume.",
-                  "You want someone to \"just run ads\" without touching the page, offer, or tracking.",
+                  "You want someone to \"just run ads\" without touching the page, offer or tracking.",
                   "You believe traffic alone will fix weak positioning.",
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3 text-[#4d4658] text-[15px] leading-relaxed">
-                    <span className="text-[#11111f]/25 font-bold mt-0.5 flex-shrink-0">—</span>
+                    <XCircle className="w-4 h-4 text-[#11111f]/30 flex-shrink-0 mt-1" />
                     <span>{item}</span>
                   </li>
                 ))}
               </ul>
               <p className="mt-5 text-[#4d4658] leading-relaxed text-sm border-l-[3px] border-primary pl-4">
-                This works best when the founder is willing to fix the uncomfortable parts: the message, the page, the offer, the proof, and the conversion path. That is where the leverage is. If you want to understand the full picture before we talk, the{" "}
+                This works best when the founder is willing to fix the uncomfortable parts: the message, the page, the offer, the proof and the conversion path. That is where the gains are. If you want the full picture before we talk, the{" "}
                 <Link to="/b2b-saas-marketing-strategy" className="text-primary hover:underline">B2B SaaS marketing strategy</Link>{" "}
                 guide and the{" "}
                 <Link to="/saas-marketing-plan" className="text-primary hover:underline">SaaS marketing plan</Link>{" "}
@@ -588,7 +805,7 @@ const SaasMarketingAgency = () => {
       </section>
 
       {/* ══════════════════════════════════════════════
-          9. FINAL CTA — dark
+          9. FINAL CTA (dark)
       ══════════════════════════════════════════════ */}
       <section className="py-24 md:py-32 bg-background">
         <div className="container mx-auto px-6">
@@ -598,18 +815,18 @@ const SaasMarketingAgency = () => {
                 Ready to Find the Real Growth Bottleneck?
               </span>
               <h2 className="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-white mb-5 max-w-3xl mx-auto leading-tight">
-                Anyone can make promises.
+                Find out if you need an agency, or a fix first.
               </h2>
               <p className="text-[#cec8dd] mb-3 max-w-xl mx-auto leading-relaxed">
-                In a 20-minute GTM Audit, you will know quickly whether I understand your problem.
+                In a short GTM audit call, you will know quickly whether I understand your problem.
               </p>
               <p className="text-[#cec8dd]/70 mb-10 max-w-xl mx-auto leading-relaxed text-sm">
-                Bring your website, your current funnel, and the channel you are trying to scale. I will tell you what is wrong, what to fix first, and whether more traffic is actually the next move.
+                Bring your website, your current funnel and the channel you want to scale. I will tell you what is wrong, what to fix first, and whether more traffic is the next move.
               </p>
               <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <Button variant="hero" size="xl" className="group" asChild>
                   <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                    Book a 20-min GTM Audit
+                    Book a GTM audit call
                     <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
                   </a>
                 </Button>
