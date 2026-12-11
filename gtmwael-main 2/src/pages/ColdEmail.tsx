@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
-import { ArrowLeft, ArrowRight, Target, Mail, Shield, BarChart3, Check, X, Users, Settings, Rocket, MessageSquare, Crosshair, HelpCircle, WifiOff } from "lucide-react";
+import { ArrowLeft, ArrowRight, Target, Mail, Shield, BarChart3, Settings, Rocket, MessageSquare, Crosshair, HelpCircle, WifiOff } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { BOOKING_URL } from "@/lib/constants";
+import { CREAM, HEAVY, INK, LIME, SERIF } from "@/components/creative2/style";
+import { focusDark, focusLight } from "@/components/creative2/kit";
 
 const whoFor = [
   "B2B SaaS",
@@ -67,8 +69,6 @@ const caseStudies = [
     headline: "4× Revenue",
     tags: ["8 Months", "4X Revenue"],
     description: "Rebuilt outbound from scratch for data/AI buyers. New ICP targeting, signal-driven lists, and SDR enablement. Outcomes: 4× revenue in 8 months with consistent messaging aligned to how technical buyers actually evaluate.",
-    accentColor: "text-violet-400",
-    borderColor: "border-b-violet-400",
   },
   {
     company: "GrowApp",
@@ -76,8 +76,6 @@ const caseStudies = [
     headline: "50% Open Rate",
     tags: ["Cold Outreach", "Signal Lists"],
     description: "Designed and executed cold email campaigns from zero. Built ICP lists using buying signals, ran A/B tests on sequences, and optimized deliverability. Achieved 50% open rates with clean, targeted outbound.",
-    accentColor: "text-cyan-400",
-    borderColor: "border-b-cyan-400",
   },
   {
     company: "Shipzzer",
@@ -85,8 +83,6 @@ const caseStudies = [
     headline: "7% Reply Rate",
     tags: ["50% Open Rate", "7% Reply Rate"],
     description: "Built outbound assets SDRs actually use. Signal-driven targeting, short sequences, and deliverability-first setup. Achieved 50% open rate and 7% reply rate by aligning outreach with what buyers actually look for.",
-    accentColor: "text-fuchsia-400",
-    borderColor: "border-b-fuchsia-400",
   },
 ];
 
@@ -131,66 +127,76 @@ const faqs = [
   },
 ];
 
+const BODY = { color: "#333" };
+const MUTED = { color: "#555" };
+
+/** Two-line creative-2 title (heavy, then serif italic), same scale as the kit Heading, without an eyebrow. */
+const Title = ({ id, line1, line2, className = "" }: { id: string; line1: string; line2: string; className?: string }) => (
+  <h2 id={id} className={`leading-[0.95] tracking-[-0.03em] ${className}`}>
+    <span className="block text-5xl md:text-6xl lg:text-7xl" style={HEAVY}>{line1}</span>
+    <span className="mt-1 block text-5xl md:text-6xl lg:text-7xl" style={SERIF}>{line2}</span>
+  </h2>
+);
+
 const ColdEmail = () => {
   return (
-    <main className="min-h-screen bg-background overflow-x-hidden">
+    <main id="main" className="min-h-screen overflow-x-clip" style={{ background: INK }}>
       <Navigation />
-      
+
       {/* Hero Section */}
-      <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden bg-hero-gradient pt-20">
-        <div className="absolute top-[30%] left-1/2 -translate-x-1/2 w-[800px] h-[500px] bg-primary/10 rounded-full blur-[120px] animate-pulse-glow" />
-        
-        <div className="container relative z-10 px-4 py-20 md:py-28">
-          <div className="max-w-4xl mx-auto text-center">
-            <Link 
-              to="/" 
-              className="inline-flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors mb-8 text-sm"
+      <section aria-labelledby="ce-title" className="relative overflow-hidden font-body" style={{ background: CREAM, color: INK }}>
+        <div className="container px-4 pb-20 pt-32 md:pb-28 md:pt-40">
+          <div className="mx-auto max-w-4xl text-center">
+            <Link
+              to="/"
+              className={`mb-8 inline-flex items-center gap-2 rounded-sm text-sm transition-colors hover:text-black ${focusLight}`}
+              style={MUTED}
             >
-              <ArrowLeft className="w-4 h-4" />
+              <ArrowLeft className="h-4 w-4" aria-hidden="true" />
               Back to Home
             </Link>
-            
-            <h1 className="font-display font-bold tracking-[-0.03em] mb-6 animate-fade-up opacity-0" style={{ animationDelay: '100ms', animationFillMode: 'forwards' }}>
-              <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground leading-[0.95]">Cold Email Engine</span>
-              <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">for B2B SaaS</span>
+
+            <h1 id="ce-title" className="animate-fade-up tracking-[-0.03em] opacity-0" style={{ animationDelay: "100ms", animationFillMode: "forwards" }}>
+              <span className="block text-[clamp(3rem,7vw,5.75rem)] leading-[0.95]" style={HEAVY}>Cold Email Engine</span>
+              <span className="mt-2 block text-[clamp(2.4rem,5.2vw,4.75rem)] leading-[1.02]" style={SERIF}>for B2B SaaS</span>
             </h1>
-            
-            <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto animate-fade-up opacity-0" style={{ animationDelay: '200ms', animationFillMode: 'forwards' }}>
+
+            <p
+              className="mx-auto mt-7 max-w-2xl animate-fade-up text-lg leading-relaxed opacity-0 md:text-xl"
+              style={{ ...BODY, animationDelay: "200ms", animationFillMode: "forwards" }}
+            >
               Signal‑first outbound that produces useful replies without "growth hacks".
             </p>
-            
-            <div className="animate-fade-up opacity-0" style={{ animationDelay: '300ms', animationFillMode: 'forwards' }}>
-              <Button variant="hero" size="lg" className="group" asChild>
-                <a href="/book">
-                  Book a 20‑minute GTM Audit
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </a>
-              </Button>
+
+            <div className="mt-9 animate-fade-up opacity-0" style={{ animationDelay: "300ms", animationFillMode: "forwards" }}>
+              <a
+                href="/book"
+                className={`group inline-flex min-h-12 items-center gap-2 rounded-xl px-7 py-3 font-bold text-white transition-transform hover:-translate-y-0.5 ${focusLight}`}
+                style={{ background: INK }}
+              >
+                Book a 20‑minute GTM Audit
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </a>
             </div>
           </div>
         </div>
-        
-        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-background to-transparent" />
       </section>
 
-
-
       {/* Why Outbound Usually Fails */}
-      <section className="section-padding">
+      <section aria-labelledby="ce-fails-title" className="section-padding font-body" style={{ background: INK, color: CREAM }}>
         <div className="container px-4">
-          <h2 className="font-display font-bold tracking-tight text-center mb-16">
-            <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Why Outbound</span>
-            <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">Usually Fails</span>
-          </h2>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="mx-auto mb-12 max-w-6xl md:mb-16">
+            <Title id="ce-fails-title" line1="Why Outbound" line2="Usually Fails" />
+          </div>
+
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-3">
             {problems.map((problem, index) => (
-              <div key={index} className="group relative bg-card/50 border border-border rounded-2xl p-8 hover:border-destructive/50 transition-colors">
-                <div className="w-14 h-14 rounded-2xl bg-destructive/10 flex items-center justify-center mb-6 group-hover:bg-destructive/20 transition-colors">
-                  <problem.icon className="w-7 h-7 text-destructive" />
+              <div key={index} className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
+                <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl" style={{ background: LIME, color: INK }}>
+                  <problem.icon className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl md:text-2xl font-bold text-foreground mb-3">{problem.title}</h3>
-                <p className="text-muted-foreground leading-relaxed">{problem.description}</p>
+                <h3 className="mb-3 text-2xl leading-tight" style={HEAVY}>{problem.title}</h3>
+                <p className="text-base leading-relaxed text-white/75">{problem.description}</p>
               </div>
             ))}
           </div>
@@ -198,162 +204,150 @@ const ColdEmail = () => {
       </section>
 
       {/* What I Actually Do */}
-      <section className="section-padding bg-card/30 border-y border-border">
+      <section aria-labelledby="ce-do-title" className="section-padding font-body" style={{ background: CREAM, color: INK }}>
         <div className="container px-4">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="font-display font-bold tracking-tight mb-4">
-              <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">What I Actually Do</span>
-              <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">(No Cadence Promises)</span>
-            </h2>
+          <div className="mx-auto mb-12 max-w-6xl md:mb-16">
+            <Title id="ce-do-title" line1="What I Actually Do" line2="(No Cadence Promises)" />
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-2">
             {whatIDo.map((item, index) => (
-              <div key={index} className="flex items-start gap-5 p-6 rounded-2xl border border-border bg-card/50">
-                <div className="icon-container-lg flex-shrink-0">
-                  <item.icon className="icon-primary-lg" />
+              <div key={index} className="flex items-start gap-5 rounded-2xl border border-black/10 bg-white/60 p-6 md:p-8">
+                <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl" style={{ background: INK, color: LIME }}>
+                  <item.icon className="h-6 w-6" aria-hidden="true" />
                 </div>
-                <div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">{item.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed">{item.description}</p>
+                <div className="min-w-0">
+                  <h3 className="mb-2 text-2xl leading-tight" style={HEAVY}>{item.title}</h3>
+                  <p className="text-base leading-relaxed" style={BODY}>{item.description}</p>
                 </div>
               </div>
             ))}
           </div>
-          
-          <div className="mt-12 p-6 rounded-2xl border border-primary/30 bg-primary/5 max-w-3xl mx-auto text-center">
-            <p className="text-foreground font-medium">
-              <span className="text-primary">Warm‑up reality:</span> Plan for up to 2 months before any volume push. Reputation first.
+
+          <div className="mx-auto mt-10 max-w-6xl rounded-2xl p-6 md:p-8" style={{ background: INK, color: CREAM }}>
+            <p className="text-lg leading-snug md:text-xl">
+              <span style={{ ...SERIF, color: LIME }}>Warm‑up reality:</span> Plan for up to 2 months before any volume push. Reputation first.
             </p>
           </div>
         </div>
       </section>
 
-
       {/* Proof Section */}
-      <section className="section-padding bg-card/30 border-y border-border">
+      <section aria-labelledby="ce-proof-title" className="section-padding font-body" style={{ background: INK, color: CREAM }}>
         <div className="container px-4">
-          <div className="text-center mb-16">
-            <h2 className="font-display font-bold tracking-tight mb-4">
-              <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Proof</span>
-              <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">(Sober, Verifiable)</span>
-            </h2>
+          <div className="mx-auto mb-12 max-w-6xl md:mb-16">
+            <Title id="ce-proof-title" line1="Proof" line2="(Sober, Verifiable)" />
           </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 md:grid-cols-3">
             {caseStudies.map((study, index) => (
-              <div key={index} className={`bg-card/50 border border-border rounded-2xl p-8 hover:border-white/20 transition-colors border-b-4 ${study.borderColor}`}>
+              <div key={index} className="relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
+                <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: LIME }} aria-hidden="true" />
                 <div className="mb-4">
-                  <h3 className="text-2xl font-bold text-foreground">{study.company}</h3>
-                  <p className="text-sm text-muted-foreground">{study.type}</p>
+                  <h3 className="text-2xl" style={HEAVY}>{study.company}</h3>
+                  <p className="text-sm text-white/60">{study.type}</p>
                 </div>
-                <p className={`text-3xl md:text-4xl font-bold mb-4 ${study.accentColor}`}>{study.headline}</p>
-                <div className="flex flex-wrap gap-2 mb-4">
+                <p className="mb-4 text-4xl leading-none tracking-tight md:text-5xl" style={{ ...HEAVY, color: LIME }}>{study.headline}</p>
+                <div className="mb-4 flex flex-wrap gap-2">
                   {study.tags.map((tag, i) => (
-                    <span key={i} className="px-3 py-1 text-xs rounded-full bg-muted text-muted-foreground border border-border">
+                    <span key={i} className="rounded-full border border-white/15 px-3 py-1 text-xs text-white/75">
                       {tag}
                     </span>
                   ))}
                 </div>
-                <p className="text-muted-foreground text-sm leading-relaxed">{study.description}</p>
+                <p className="text-sm leading-relaxed text-white/75">{study.description}</p>
               </div>
             ))}
           </div>
-          
-          <p className="text-center text-muted-foreground mt-10 text-sm">
+
+          <p className="mx-auto mt-10 max-w-6xl text-sm text-white/55">
             Detailed metrics are shown live in the audit. Screenshots are redacted.
           </p>
         </div>
       </section>
 
       {/* How We Work */}
-      <section className="section-padding">
+      <section aria-labelledby="ce-how-title" className="section-padding font-body" style={{ background: CREAM, color: INK }}>
         <div className="container px-4">
-          <h2 className="font-display font-bold tracking-tight text-center mb-16">
-            <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">How We</span>
-            <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">Work</span>
-          </h2>
-          
-          <div className="max-w-3xl mx-auto space-y-0">
+          <div className="mx-auto mb-8 max-w-3xl md:mb-12">
+            <Title id="ce-how-title" line1="How We" line2="Work" />
+          </div>
+
+          <ol className="mx-auto max-w-3xl">
             {processSteps.map((step, index) => (
-              <div 
-                key={index} 
-                className={`py-12 ${index !== processSteps.length - 1 ? 'border-b border-border' : ''}`}
+              <li
+                key={index}
+                className={`py-10 ${index !== processSteps.length - 1 ? "border-b border-black/10" : ""}`}
               >
-                <div className="flex items-start gap-6">
-                  <div className="icon-container-lg flex-shrink-0">
-                    <step.icon className="icon-primary-lg" />
+                <div className="flex items-start gap-5 md:gap-6">
+                  <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-xl" style={{ background: INK, color: LIME }}>
+                    <step.icon className="h-6 w-6" aria-hidden="true" />
                   </div>
-                  
-                  <div className="flex-1">
-                    <p className="text-xs uppercase tracking-widest text-muted-foreground mb-2">Step {step.step}</p>
-                    <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-1">
+
+                  <div className="min-w-0 flex-1">
+                    <p className="mb-2 text-xs font-bold uppercase tracking-widest" style={MUTED}>Step {step.step}</p>
+                    <h3 className="mb-1 text-2xl leading-tight md:text-3xl" style={HEAVY}>
                       {step.title}
                       {step.subtitle && (
-                        <span className="text-lg text-muted-foreground font-normal ml-2">({step.subtitle})</span>
+                        <span className="ml-2 text-lg" style={{ ...SERIF, color: "#555" }}>({step.subtitle})</span>
                       )}
                     </h3>
-                    <p className="text-muted-foreground leading-relaxed">{step.description}</p>
+                    <p className="text-base leading-relaxed" style={BODY}>{step.description}</p>
                   </div>
                 </div>
-              </div>
+              </li>
             ))}
-          </div>
-          
-          <p className="text-center text-muted-foreground mt-8 text-sm">
+          </ol>
+
+          <p className="mx-auto mt-6 max-w-3xl text-sm" style={MUTED}>
             No weekly commitment is promised or required. We adjust based on indicators.
           </p>
         </div>
       </section>
 
-
-
       {/* Example Email Format */}
-      <section className="section-padding">
+      <section aria-labelledby="ce-email-title" className="section-padding font-body" style={{ background: INK, color: CREAM }}>
         <div className="container px-4">
-          <h2 className="font-display font-bold tracking-tight text-center mb-12">
-            <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Example Email</span>
-            <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">Format (Redacted)</span>
-          </h2>
-          
-          <div className="max-w-2xl mx-auto">
-            <div className="bg-card/50 border border-border rounded-2xl p-8 font-mono text-sm">
-              <p className="text-muted-foreground mb-4">
-                <span className="text-primary">Subject:</span> {"{{trigger}}"} at {"{{company}}"}
+          <div className="mx-auto mb-10 max-w-2xl md:mb-12">
+            <Title id="ce-email-title" line1="Example Email" line2="Format (Redacted)" />
+          </div>
+
+          <div className="mx-auto max-w-2xl">
+            <div className="break-words rounded-2xl border border-white/10 bg-white/[0.04] p-6 font-mono text-sm md:p-8">
+              <p className="mb-4 text-white/75">
+                <span style={{ color: LIME }}>Subject:</span> {"{{trigger}}"} at {"{{company}}"}
               </p>
-              
-              <p className="text-muted-foreground mb-4">
-                <span className="text-primary">Body (≤ 60 words):</span>
+
+              <p className="mb-4 text-white/75">
+                <span style={{ color: LIME }}>Body (≤ 60 words):</span>
               </p>
-              
-              <p className="text-foreground leading-relaxed">
+
+              <p className="leading-relaxed" style={{ color: CREAM }}>
                 Noticed {"{{specific signal}}"}. Teams in {"{{peer group}}"} hit {"{{problem}}"} when {"{{context}}"}.
               </p>
-              <p className="text-foreground leading-relaxed mt-3">
+              <p className="mt-3 leading-relaxed" style={{ color: CREAM }}>
                 I help them get {"{{outcome}}"} without {"{{unwanted tradeoff}}"}.
               </p>
-              <p className="text-foreground leading-relaxed mt-3">
+              <p className="mt-3 leading-relaxed" style={{ color: CREAM }}>
                 Worth a quick look? If yes, I'll send the 2‑line approach; if not, I'll close the loop.
               </p>
             </div>
-            
           </div>
         </div>
       </section>
 
       {/* FAQs Section */}
-      <section className="section-padding bg-card/30 border-y border-border">
+      <section aria-labelledby="ce-faq-title" className="section-padding font-body" style={{ background: CREAM, color: INK }}>
         <div className="container px-4">
-          <h2 className="font-display font-bold tracking-tight text-center mb-16">
-            <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Frequently</span>
-            <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">Asked</span>
-          </h2>
-          
-          <div className="max-w-3xl mx-auto space-y-6">
+          <div className="mx-auto mb-10 max-w-3xl md:mb-12">
+            <Title id="ce-faq-title" line1="Frequently" line2="Asked" />
+          </div>
+
+          <div className="mx-auto max-w-3xl space-y-4">
             {faqs.map((faq, index) => (
-              <div key={index} className="p-6 rounded-2xl border border-border bg-card/50">
-                <h3 className="text-lg font-bold text-foreground mb-3">{faq.question}</h3>
-                <p className="text-muted-foreground leading-relaxed">{faq.answer}</p>
+              <div key={index} className="rounded-2xl border border-black/10 bg-white/60 p-6">
+                <h3 className="mb-2 text-xl leading-tight" style={HEAVY}>{faq.question}</h3>
+                <p className="text-base leading-relaxed" style={BODY}>{faq.answer}</p>
               </div>
             ))}
           </div>
@@ -361,25 +355,44 @@ const ColdEmail = () => {
       </section>
 
       {/* Final CTA Section */}
-      <section className="section-padding">
+      <section aria-labelledby="ce-cta-title" className="section-padding font-body" style={{ background: INK, color: CREAM }}>
         <div className="container px-4">
-          <div className="max-w-2xl mx-auto text-center">
-            <h2 className="font-display font-bold tracking-tight mb-8">
-              <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Book a 20‑minute</span>
-              <span className="block text-6xl md:text-7xl lg:text-8xl text-primary mt-2">GTM Audit</span>
+          <div className="mx-auto max-w-2xl text-center">
+            <Title id="ce-cta-title" line1="Book a 20‑minute" line2="GTM Audit" className="mb-8" />
+
+            <a
+              href="/book"
+              className={`group inline-flex min-h-12 items-center gap-2 rounded-full px-7 py-3 text-base font-bold hover:brightness-95 ${focusDark}`}
+              style={{ background: LIME, color: INK }}
+            >
+              Book Your GTM Audit
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </a>
+          </div>
+
+          {/* Footer CTA copy, kept from the shared footer and restyled here */}
+          <div className="mx-auto mt-16 max-w-2xl border-t border-white/10 pt-12 text-center">
+            <h2 className="mb-4 text-3xl leading-tight md:text-4xl">
+              <span className="text-[1em]" style={HEAVY}>Ready to</span> <span className="text-[1em]" style={SERIF}>Scale?</span>
             </h2>
-            
-            <Button variant="hero" size="lg" className="group" asChild>
-              <a href="/book">
-                Book Your GTM Audit
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-              </a>
-            </Button>
+            <p className="mb-8 text-white/75">
+              Let's build a GTM system that actually converts.
+            </p>
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`group inline-flex min-h-12 items-center gap-2 rounded-full px-7 py-3 text-base font-bold hover:brightness-95 ${focusDark}`}
+              style={{ background: LIME, color: INK }}
+            >
+              Book a Call
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
 
-      <Footer />
+      <Footer hideCTA />
     </main>
   );
 };

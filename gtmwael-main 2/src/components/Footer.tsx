@@ -1,7 +1,6 @@
 import { ArrowRight, Linkedin, FileText } from "lucide-react";
 import { Link } from "react-router-dom";
 import { BOOKING_URL } from "@/lib/constants";
-import { Button } from "@/components/ui/button";
 
 const BehanceIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
@@ -63,19 +62,24 @@ const Footer = ({ hideCTA = false }: { hideCTA?: boolean }) => {
     <footer className="py-16 border-t border-border">
       <div className="container px-4">
         {!hideCTA && (
-          <div className="max-w-2xl mx-auto text-center mb-16">
-            <h2 className="font-display text-2xl md:text-3xl font-bold mb-4">
-              Ready to <span className="text-gradient">Scale?</span>
+          <div className="max-w-2xl mx-auto text-center mb-16 font-body">
+            <h2 className="mb-4 text-4xl leading-tight md:text-5xl">
+              <span className="text-[1em]" style={{ fontWeight: 800 }}>Ready to </span>
+              <span className="text-[1em]" style={{ fontFamily: "Newsreader, Georgia, serif", fontStyle: "italic", fontWeight: 500 }}>Scale?</span>
             </h2>
-            <p className="text-muted-foreground mb-8">
+            <p className="mb-8 text-white/70">
               Let's build a GTM system that actually converts.
             </p>
-            <Button variant="hero" size="lg" className="group" asChild>
-              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                Book a Call
-                <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" />
-              </a>
-            </Button>
+            <a
+              href={BOOKING_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group inline-flex min-h-12 items-center gap-2 rounded-full px-7 py-3 text-base font-bold hover:brightness-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c6f432]"
+              style={{ background: "#c6f432", color: "#0e0e0e" }}
+            >
+              Book a Call
+              <ArrowRight className="w-5 h-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </a>
           </div>
         )}
 

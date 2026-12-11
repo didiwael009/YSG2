@@ -1,4 +1,6 @@
 import { useState, useEffect } from "react";
+import { INK, LIME } from "@/components/creative2/style";
+import { focusDark, focusLight } from "@/components/creative2/kit";
 import { Link, useLocation } from "react-router-dom";
 import { Mail, Target, FileText, Users, Home, BriefcaseBusiness, Search, Workflow, Repeat, BarChart3, Menu, ChevronDown, Sparkles } from "lucide-react";
 import {
@@ -87,6 +89,21 @@ const caseStudies = [
   },
 ];
 
+/* Dropdown panels in the creative-2 charte: cream card, ink text, ink chip with a lime icon. */
+const panel = "max-w-[calc(100vw-24px)] rounded-2xl border border-black/10 bg-[#f4f3ee] p-2 text-[#0e0e0e] shadow-[0_24px_60px_-20px_#0008] font-body";
+const panelItem = `group flex w-full items-start gap-3 rounded-xl p-3 text-left transition-colors hover:bg-white/80 ${focusLight}`;
+const Chip = ({ icon: Icon }: { icon: typeof Mail }) => (
+  <span className="mt-0.5 flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg" style={{ background: INK }} aria-hidden="true">
+    <Icon className="h-4 w-4" style={{ color: LIME }} />
+  </span>
+);
+const PanelText = ({ title, description }: { title: string; description: string }) => (
+  <div className="min-w-0 flex-1">
+    <p className="text-sm font-bold group-hover:underline group-hover:decoration-[#c6f432] group-hover:decoration-2 group-hover:underline-offset-4">{title}</p>
+    <p className="mt-0.5 text-xs leading-relaxed" style={{ color: "#444" }}>{description}</p>
+  </div>
+);
+
 const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) => {
   const location = useLocation();
   const [activeSection, setActiveSection] = useState("");
@@ -97,10 +114,11 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
   const isInternalPage = location.pathname !== "/";
   // The blog runs on ivory: a flat, full-width bar instead of the floating dark pill.
   const light = variant === "blog";
-  const idle = light ? "text-body-light-strong hover:text-heading-light" : "text-muted-foreground hover:text-foreground";
-  const idleIcon = light ? "text-body-light-strong hover:text-primary" : "text-muted-foreground hover:text-primary";
-  const activeTone = light ? "text-heading-light" : "text-foreground";
-  const sep = light ? "bg-border-light" : "bg-border/50";
+  const idle = light ? "text-body-light-strong hover:text-heading-light" : "text-white/70 hover:text-white";
+  const idleIcon = light ? "text-body-light-strong hover:text-heading-light" : "text-white/70 hover:text-[#c6f432]";
+  const activeTone = light ? "text-heading-light" : "text-white";
+  const sep = light ? "bg-border-light" : "bg-white/15";
+  const focusRing = light ? focusLight : focusDark;
 
   // Close mobile drawer on route change
   useEffect(() => {
@@ -156,7 +174,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
         className={
           light
             ? "mx-auto flex h-14 max-w-[1240px] items-center px-2 sm:px-4"
-            : `flex items-center bg-card/95 backdrop-blur-xl rounded-full px-2 py-2 border border-border/50 shadow-lg shadow-background/30`
+            : "flex items-center rounded-full border border-white/10 bg-[#0e0e0e]/95 px-2 py-2 font-body shadow-[0_12px_40px_-12px_#0009] backdrop-blur-xl"
         }
       >
         {/* Home button for internal pages */}
@@ -164,7 +182,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
           <>
             <Link
               to="/"
-              className={`px-3 py-1.5 ${idleIcon} transition-colors`}
+              className={`rounded-full px-3 py-1.5 ${idleIcon} transition-colors ${focusRing}`}
               aria-label="Home"
             >
               <Home className="w-4 h-4" />
@@ -179,7 +197,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
           <NavigationMenuList>
             <NavigationMenuItem>
               <NavigationMenuTrigger
-                className={`px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-medium bg-transparent hover:bg-transparent data-[state=open]:bg-transparent ${
+                className={`px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold bg-transparent hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${focusRing} ${
                   activeSection === "services"
                     ? activeTone
                     : idle
@@ -188,24 +206,16 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                 Services
               </NavigationMenuTrigger>
               <NavigationMenuContent className="data-[state=open]:animate-dropdown-in data-[state=closed]:animate-dropdown-out">
-                <ul className="w-[320px] max-w-[calc(100vw-24px)] p-3 bg-popover border border-border rounded-xl shadow-xl">
+                <ul className={`w-[340px] ${panel}`}>
                   {services.map((service) => (
                     <li key={service.title}>
                       <Link
                         to={service.href}
-                        className="flex items-start gap-3 w-full p-3 rounded-lg hover:bg-muted/50 transition-colors text-left group"
+                        aria-current={location.pathname === service.href ? "page" : undefined}
+                        className={`${panelItem} ${location.pathname === service.href ? "bg-white/70" : ""}`}
                       >
-                        <div className="icon-container-sm flex-shrink-0 mt-0.5">
-                          <service.icon className="icon-primary-sm" />
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <p className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
-                            {service.title}
-                          </p>
-                          <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">
-                            {service.description}
-                          </p>
-                        </div>
+                        <Chip icon={service.icon} />
+                        <PanelText title={service.title} description={service.description} />
                       </Link>
                     </li>
                   ))}
@@ -222,7 +232,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
           <NavigationMenuList>
             <NavigationMenuItem>
               <NavigationMenuTrigger
-                className={`px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-medium bg-transparent hover:bg-transparent data-[state=open]:bg-transparent ${
+                className={`px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold bg-transparent hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent ${focusRing} ${
                   location.pathname.startsWith("/case-study") || location.pathname === "/case-studies"
                     ? activeTone
                     : idle
@@ -231,24 +241,16 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                 Case Studies
               </NavigationMenuTrigger>
               <NavigationMenuContent className="data-[state=open]:animate-dropdown-in data-[state=closed]:animate-dropdown-out">
-                <ul className="w-[340px] max-w-[calc(100vw-24px)] p-3 bg-popover border border-border rounded-xl shadow-xl">
+                <ul className={`w-[340px] ${panel}`}>
                   {caseStudies.map((study) => (
                     <li key={study.href}>
                       <Link
                         to={study.href}
-                        className="flex items-start gap-3 w-full p-3 rounded-lg hover:bg-muted/50 transition-colors text-left group"
+                        aria-current={location.pathname === study.href ? "page" : undefined}
+                        className={`${panelItem} ${location.pathname === study.href ? "bg-white/70" : ""}`}
                       >
-                        <div className="icon-container-sm flex-shrink-0 mt-0.5">
-                          <study.icon className="icon-primary-sm" />
-                        </div>
-                        <div className="flex-1 min-w-0">
-                          <p className="text-sm font-semibold text-foreground group-hover:text-primary transition-colors">
-                            {study.title}
-                          </p>
-                          <p className="text-xs text-muted-foreground mt-0.5 leading-relaxed">
-                            {study.description}
-                          </p>
-                        </div>
+                        <Chip icon={study.icon} />
+                        <PanelText title={study.title} description={study.description} />
                       </Link>
                     </li>
                   ))}
@@ -271,14 +273,12 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
               <Link
                 to={link.href}
                 aria-current={active ? "page" : undefined}
-                className={`px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-medium transition-all duration-300 whitespace-nowrap ${
+                className={`rounded-full px-3 sm:px-4 py-1.5 text-xs sm:text-sm font-semibold transition-colors whitespace-nowrap ${focusRing} ${
                   active
                     ? light
-                      ? "text-heading-light underline decoration-primary decoration-2 underline-offset-[6px]"
-                      : "text-foreground"
-                    : light
-                      ? idleIcon
-                      : "text-muted-foreground hover:text-primary"
+                      ? "text-heading-light underline decoration-[#c6f432] decoration-2 underline-offset-[6px]"
+                      : "text-white underline decoration-[#c6f432] decoration-2 underline-offset-[6px]"
+                    : idle
                 }`}
               >
                 {link.label}
@@ -297,21 +297,21 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
           <Sheet open={mobileOpen} onOpenChange={setMobileOpen}>
             <SheetTrigger asChild>
               <button
-                className={`px-3 py-1.5 ${idleIcon} transition-colors`}
+                className={`rounded-full px-3 py-1.5 ${idleIcon} transition-colors ${focusRing}`}
                 aria-label="Open navigation menu"
               >
                 <Menu className="w-4 h-4" />
               </button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[280px] p-0 overflow-y-auto">
+            <SheetContent side="right" className="w-[300px] overflow-y-auto border-l border-black/10 bg-[#f4f3ee] p-0 font-body text-[#0e0e0e]">
               <SheetTitle className="sr-only">Navigation menu</SheetTitle>
 
               <div className="flex flex-col h-full">
                 {/* Header */}
-                <div className="px-6 py-5 border-b border-border/50">
+                <div className="border-b border-black/10 px-6 py-5">
                   <Link
                     to="/"
-                    className="text-sm font-semibold text-foreground hover:text-primary transition-colors"
+                    className={`rounded-sm text-base font-extrabold tracking-tight ${focusLight}`}
                   >
                     Your SaaS Growth
                   </Link>
@@ -323,7 +323,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                   {/* Services section */}
                   <button
                     onClick={() => setServicesOpen((v) => !v)}
-                    className="flex items-center justify-between w-full px-3 py-2.5 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted/40 rounded-lg transition-colors"
+                    className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-sm font-bold transition-colors hover:bg-white/70 ${focusLight}`}
                     aria-expanded={servicesOpen}
                   >
                     Services
@@ -337,9 +337,9 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                         <Link
                           key={service.href}
                           to={service.href}
-                          className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:text-primary hover:bg-muted/40 rounded-lg transition-colors"
+                          className={`flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition-colors hover:bg-white/70 ${focusLight}`}
                         >
-                          <service.icon className="w-4 h-4 flex-shrink-0" />
+                          <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-md" style={{ background: INK }} aria-hidden="true"><service.icon className="h-3.5 w-3.5" style={{ color: LIME }} /></span>
                           {service.title}
                         </Link>
                       ))}
@@ -349,7 +349,7 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                   {/* Case Studies section */}
                   <button
                     onClick={() => setCaseStudiesOpen((v) => !v)}
-                    className="flex items-center justify-between w-full px-3 py-2.5 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted/40 rounded-lg transition-colors"
+                    className={`flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-sm font-bold transition-colors hover:bg-white/70 ${focusLight}`}
                     aria-expanded={caseStudiesOpen}
                   >
                     Case Studies
@@ -363,23 +363,23 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                         <Link
                           key={study.href}
                           to={study.href}
-                          className="flex items-center gap-3 px-3 py-2.5 text-sm text-muted-foreground hover:text-primary hover:bg-muted/40 rounded-lg transition-colors"
+                          className={`flex items-center gap-3 rounded-xl px-3 py-2 text-sm transition-colors hover:bg-white/70 ${focusLight}`}
                         >
-                          <study.icon className="w-4 h-4 flex-shrink-0" />
+                          <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-md" style={{ background: INK }} aria-hidden="true"><study.icon className="h-3.5 w-3.5" style={{ color: LIME }} /></span>
                           {study.title}
                         </Link>
                       ))}
                     </div>
                   )}
 
-                  <div className="h-px bg-border/50 my-2" />
+                  <div className="my-2 h-px bg-black/10" />
 
                   {/* Blog / Pricing / Folio */}
                   {navLinks.map((link) => (
                     <Link
                       key={link.href}
                       to={link.href}
-                      className="flex items-center px-3 py-2.5 text-sm font-medium text-muted-foreground hover:text-primary hover:bg-muted/40 rounded-lg transition-colors"
+                      className={`flex items-center rounded-xl px-3 py-2.5 text-sm font-bold transition-colors hover:bg-white/70 ${focusLight}`}
                     >
                       {link.label}
                     </Link>
@@ -387,10 +387,11 @@ const Navigation = ({ variant = "default" }: { variant?: "default" | "blog" }) =
                 </nav>
 
                 {/* CTA */}
-                <div className="px-4 py-5 border-t border-border/50">
+                <div className="border-t border-black/10 px-4 py-5">
                   <Link
                     to="/book"
-                    className="block w-full text-center bg-primary hover:bg-primary/90 text-primary-foreground text-sm font-semibold px-4 py-3 rounded-full transition-colors"
+                    className={`block w-full rounded-full px-4 py-3 text-center text-sm font-bold text-white transition-transform hover:-translate-y-0.5 ${focusLight}`}
+                    style={{ background: INK }}
                   >
                     Book a GTM Audit
                   </Link>

@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import GrowthCaseStudyPage from "@/components/case-study/GrowthCaseStudyPage";
 import ResponsiveImage from "@/components/ResponsiveImage";
+import { CREAM, INK, LIME } from "@/components/creative2/style";
+import { focusLight } from "@/components/creative2/kit";
 import oldLanding from "@/assets/screenplay-old-landing.jpg";
 import newLanding from "@/assets/screenplay-hero-screenshot.png";
 import oldUpload from "@/assets/screenplay-old-pricing.webp";
@@ -12,19 +14,19 @@ import newCasting from "@/assets/screenplay-new-casting.webp";
 import newStudio from "@/assets/screenplay-new-studio.webp";
 
 const Slider = ({ title, images }: { title: string; images: { label: string; src: string }[] }) => (
-  <section className="py-20">
-    <div className="container mx-auto px-6">
-      <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">{title}</p>
+  <section className="py-16 md:py-20" style={{ background: INK, color: CREAM }}>
+    <div className="container mx-auto max-w-6xl px-4 md:px-6">
+      <p className="mb-6 text-sm font-bold uppercase tracking-widest" style={{ color: LIME }}>{title}</p>
       <div className="grid auto-cols-[86%] grid-flow-col gap-5 overflow-x-auto pb-5 md:auto-cols-[54%]">
         {images.map((image) => (
-          <figure key={image.label} className="rounded-2xl border border-border/60 bg-card/70 p-4">
-            <figcaption className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
+          <figure key={image.label} className="rounded-2xl border border-white/10 bg-white/[0.04] p-4">
+            <figcaption className="mb-3 text-sm font-bold uppercase tracking-[0.12em] text-white/80">
               {image.label}
             </figcaption>
             <ResponsiveImage
               src={image.src}
               alt={image.label}
-              className="h-[420px] w-full rounded-xl border border-border bg-white object-contain object-top"
+              className="h-[420px] w-full rounded-xl bg-white object-contain object-top"
               loading="lazy"
               decoding="async"
               sizes="(min-width: 768px) 54vw, 86vw"
@@ -116,9 +118,9 @@ const CaseStudyScreenplay = () => (
             { label: "Perform", src: newStudio },
           ]}
         />
-        <section className="border-y border-border/60 bg-card/40 py-16">
-          <div className="container mx-auto max-w-4xl px-6">
-            <p className="mb-6 text-sm font-semibold uppercase tracking-[0.22em] text-primary">Related services</p>
+        <section className="py-16" style={{ background: CREAM, color: INK }}>
+          <div className="container mx-auto max-w-4xl px-4 md:px-6">
+            <p className="mb-6 text-sm font-bold uppercase tracking-widest">Related services</p>
             <ul className="grid gap-4 sm:grid-cols-2">
               {(
                 [
@@ -131,9 +133,11 @@ const CaseStudyScreenplay = () => (
                 <li key={to}>
                   <Link
                     to={to}
-                    className="flex items-center gap-3 rounded-2xl border border-border/60 bg-card/70 p-5 text-sm font-semibold transition-colors hover:border-primary/40 hover:text-primary"
+                    className={`group flex items-center gap-3 rounded-2xl border border-black/10 bg-white/60 p-5 text-sm font-bold transition-colors hover:bg-white ${focusLight}`}
                   >
-                    <ArrowRight className="h-4 w-4 flex-none text-primary" />
+                    <span className="flex h-7 w-7 flex-none items-center justify-center rounded-full" style={{ background: INK }} aria-hidden="true">
+                      <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" style={{ color: LIME }} />
+                    </span>
                     {label}
                   </Link>
                 </li>
