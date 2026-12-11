@@ -25,7 +25,6 @@ const CaseStudyShipzzer = () => (
     builtTitle="From “software website” to buyer-intent demand system"
     built={[
       {
-        icon: "🎯",
         title: "Positioning audit",
         description: (
           <>
@@ -36,7 +35,6 @@ const CaseStudyShipzzer = () => (
         ),
       },
       {
-        icon: "🔍",
         title: "SEO architecture by buyer intent",
         description: (
           <>
@@ -47,7 +45,6 @@ const CaseStudyShipzzer = () => (
         ),
       },
       {
-        icon: "📧",
         title: "Cold email engine",
         description: (
           <>
@@ -58,7 +55,6 @@ const CaseStudyShipzzer = () => (
         ),
       },
       {
-        icon: "📊",
         title: "On-brand messaging system",
         description: (
           <>

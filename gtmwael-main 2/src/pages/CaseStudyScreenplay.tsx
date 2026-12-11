@@ -60,25 +60,21 @@ const CaseStudyScreenplay = () => (
     builtTitle="From “AI audio tool” to guided screenplay performance system"
     built={[
       {
-        icon: "🎯",
         title: "Product positioning",
         description:
           "Shifted the message from a broad AI audio tool to a specific screenplay performance workflow.",
       },
       {
-        icon: "🧭",
         title: "User journey architecture",
         description:
           "Mapped the full product flow from first action to final outcome: Upload, Casting, Perform, Paywall, Export.",
       },
       {
-        icon: "📝",
         title: "Landing page narrative",
         description:
           "Rebuilt the page around the user’s real question: how do I turn my script into something I can hear?",
       },
       {
-        icon: "💳",
         title: "Funnel and paywall logic",
         description:
           "Repositioned monetization later in the journey, after users engaged with the product and understood the value.",

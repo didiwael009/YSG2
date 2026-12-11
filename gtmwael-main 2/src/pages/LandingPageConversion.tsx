@@ -439,7 +439,7 @@ const LandingPageConversion = () => {
                 <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full" style={{ background: LIME, color: INK }}>
                   <Check className="h-8 w-8" aria-hidden="true" />
                 </div>
-                <h3 className="mb-2 text-3xl" style={HEAVY}>You're in 🎯</h3>
+                <h3 className="mb-2 text-3xl" style={HEAVY}>You're in</h3>
                 <p className="mb-6 text-white/75">Click below to download your playbook.</p>
                 <a
                   href="/wael-landing-page-playbook-2026.pdf"
@@ -582,7 +582,7 @@ const LandingPageConversion = () => {
                 <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full" style={{ background: INK, color: LIME }}>
                   <Check className="h-8 w-8" aria-hidden="true" />
                 </div>
-                <h3 className="mb-2 text-3xl" style={HEAVY}>You're in 🎯</h3>
+                <h3 className="mb-2 text-3xl" style={HEAVY}>You're in</h3>
                 <p className="mb-6" style={BODY_LIGHT}>Click below to download your playbook.</p>
                 <div className="flex flex-col gap-3">
                   <a

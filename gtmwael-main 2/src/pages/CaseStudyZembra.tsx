@@ -25,7 +25,6 @@ const CaseStudyZembra = () => (
     builtTitle="From “review scraping API” to “data intelligence platform”"
     built={[
       {
-        icon: "🎯",
         title: "Full SaaS rebrand",
         description: (
           <>
@@ -36,7 +35,6 @@ const CaseStudyZembra = () => (
         ),
       },
       {
-        icon: "🌐",
         title: "Website rebuild",
         description: (
           <>
@@ -47,7 +45,6 @@ const CaseStudyZembra = () => (
         ),
       },
       {
-        icon: "📧",
         title: "Outbound email engine",
         description: (
           <>
@@ -58,7 +55,6 @@ const CaseStudyZembra = () => (
         ),
       },
       {
-        icon: "📊",
         title: "Content & messaging system",
         description:
           "Created a unified content library: case studies, use case pages, technical docs, and email templates aligned to the new positioning.",

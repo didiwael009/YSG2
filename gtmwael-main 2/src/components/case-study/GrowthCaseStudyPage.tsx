@@ -9,7 +9,7 @@ import { BOOKING_URL } from "@/lib/constants";
 import { ArrowRight, Check, X } from "lucide-react";
 
 type Metric = { value: string; label: string };
-type TextBlock = { icon: string; title: string; description: ReactNode };
+type TextBlock = { title: string; description: ReactNode };
 type ProofSide = { label: string; title: string; image: string; alt: string; points: string[] };
 type Result = { number: string; title: string; description: string };
 
@@ -205,12 +205,7 @@ const GrowthCaseStudyPage = ({
             <ul className="mt-12 grid gap-6 md:grid-cols-2">
               {built.map((item, i) => (
                 <li key={item.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
-                  <div className="flex items-center justify-between">
-                    <span className="text-4xl leading-none" style={{ ...HEAVY, color: LIME }}>{String(i + 1).padStart(2, "0")}</span>
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full text-2xl" style={{ background: LIME }} aria-hidden="true">
-                      {item.icon}
-                    </span>
-                  </div>
+                  <span className="block text-4xl leading-none" style={{ ...HEAVY, color: LIME }}>{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="mt-5 text-2xl leading-tight" style={HEAVY}>{item.title}</h3>
                   <p className={`mt-3 text-base leading-relaxed text-white/75 ${linksOnInk}`}>{item.description}</p>
                 </li>
