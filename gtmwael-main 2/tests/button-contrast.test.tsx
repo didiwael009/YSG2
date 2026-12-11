@@ -27,7 +27,8 @@ import { AppRoutes } from "@/App";
 describe("desktop nav links stay readable over the light half of the hero", () => {
   it("uses a 95% opaque pill so grey links keep 4.5:1 even over white", () => {
     const html = renderToString(<MemoryRouter initialEntries={["/"]}><AppRoutes /></MemoryRouter>);
-    expect(html).toMatch(/class="[^"]*bg-card\/95[^"]*rounded-full/);
+    // Creative-2 charte (11 Dec 2026): ink pill at 95%, links white/70 on ink.
+    expect(html).toMatch(/class="[^"]*rounded-full[^"]*bg-\[#0e0e0e\]\/95/);
     expect(html).not.toMatch(/bg-card\/80 backdrop-blur-xl rounded-full/);
   });
 });

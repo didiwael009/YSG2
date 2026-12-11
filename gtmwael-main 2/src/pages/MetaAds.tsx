@@ -683,7 +683,7 @@ const MetaAds = () => {
                 <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full" style={{ background: LIME, color: INK }}>
                   <Check className="h-8 w-8" aria-hidden="true" />
                 </div>
-                <h3 className="mb-2 text-3xl leading-tight" style={HEAVY}>You're in 🎯</h3>
+                <h3 className="mb-2 text-3xl leading-tight" style={HEAVY}>You're in</h3>
                 <p className="mb-6" style={{ color: "#333" }}>
                   Click below to download your playbook.
                 </p>

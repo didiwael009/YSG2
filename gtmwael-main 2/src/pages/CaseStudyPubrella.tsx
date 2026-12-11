@@ -61,7 +61,6 @@ const CaseStudyPubrella = () => (
     builtTitle="From confusing landing page to conversion-optimized demand system"
     built={[
       {
-        icon: "🎯",
         title: "Messaging clarity audit",
         description: (
           <>
@@ -72,7 +71,6 @@ const CaseStudyPubrella = () => (
         ),
       },
       {
-        icon: "🔍",
         title: "Friction removal",
         description: (
           <>
@@ -83,7 +81,6 @@ const CaseStudyPubrella = () => (
         ),
       },
       {
-        icon: "🏆",
         title: "Trust signal architecture",
         description: (
           <>
@@ -94,7 +91,6 @@ const CaseStudyPubrella = () => (
         ),
       },
       {
-        icon: "📊",
         title: "CTA hierarchy & flow optimization",
         description: (
           <>

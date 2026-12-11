@@ -142,14 +142,14 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
       ],
       align: [0, 2, 3, 4],
       rows: [
-        ["1", "Vyral", "7.38", "0.50", "0 of 3", "[▶\u00a0watch](#video-1)"],
+        ["1", "Vyral", "7.38", "0.50", "0 of 3", "[▶\uFE0E\u00a0watch](#video-1)"],
         [
           "2",
           "Chain A (hook-anatomy, then short-form-video-script)",
           "7.19",
           "1.21",
           "1 of 3",
-          "[▶\u00a0watch](#video-2)",
+          "[▶\uFE0E\u00a0watch](#video-2)",
         ],
         [
           "3",
@@ -157,7 +157,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "7.17",
           "0.93",
           "1 of 3",
-          "[▶\u00a0watch](#video-3)",
+          "[▶\uFE0E\u00a0watch](#video-3)",
         ],
         [
           "4",
@@ -165,7 +165,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "7.07",
           "1.93",
           "2 of 3",
-          "[▶\u00a0watch](#video-4)",
+          "[▶\uFE0E\u00a0watch](#video-4)",
         ],
         [
           "5",
@@ -173,7 +173,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "6.98",
           "2.00",
           "1 of 3",
-          "[▶\u00a0watch](#video-5)",
+          "[▶\uFE0E\u00a0watch](#video-5)",
         ],
         [
           "6",
@@ -181,7 +181,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "6.95",
           "1.29",
           "1 of 3",
-          "[▶\u00a0watch](#video-6)",
+          "[▶\uFE0E\u00a0watch](#video-6)",
         ],
         [
           "7",
@@ -189,7 +189,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "6.83",
           "1.43",
           "1 of 3",
-          "[▶\u00a0watch](#video-7)",
+          "[▶\uFE0E\u00a0watch](#video-7)",
         ],
         [
           "8",
@@ -197,7 +197,7 @@ export const aiVideoScriptSkillsBenchmark: BlogPost = {
           "6.10",
           "0.86",
           "3 of 3",
-          "[▶\u00a0watch](#video-8)",
+          "[▶\uFE0E\u00a0watch](#video-8)",
         ],
       ],
     },
