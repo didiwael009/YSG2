@@ -1,8 +1,9 @@
-import { Link } from "react-router-dom";
-import { Button } from "@/components/ui/button";
+import { ArrowRight } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ResponsiveImage from "@/components/ResponsiveImage";
+import { CREAM, HEAVY, INK, LIME, SERIF } from "@/components/creative2/style";
+import { focusDark } from "@/components/creative2/kit";
 
 import cmShipzzerCollage from "@/assets/cm-shipzzer-collage.jpg";
 import cmShipzzerRow from "@/assets/cm-shipzzer-row.png";
@@ -58,23 +59,23 @@ const clients = [
 
 const CommunityManagement = () => {
   return (
-    <div className="min-h-screen bg-background">
+    <main id="main" className="min-h-screen overflow-x-clip" style={{ background: INK }}>
       <Navigation />
 
       {/* Hero */}
-      <section className="pt-32 pb-16 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-background to-accent/10" />
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary/20 via-transparent to-transparent" />
-
-        <div className="container relative z-10 mx-auto px-6 text-center">
-          <p className="text-primary font-medium text-sm uppercase tracking-widest mb-4">
+      <section aria-labelledby="cm-title" className="relative overflow-hidden font-body" style={{ background: CREAM, color: INK }}>
+        <div className="container mx-auto px-4 pb-20 pt-32 text-center md:pb-28 md:pt-40">
+          <p
+            className="mb-6 inline-flex rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-[0.06em]"
+            style={{ background: LIME, color: INK }}
+          >
             B2B Content Creation
           </p>
-          <h1 className="font-display font-bold mb-6">
-            <span className="block text-5xl md:text-6xl lg:text-7xl text-foreground">Content That</span>
-            <span className="block text-6xl md:text-7xl lg:text-8xl text-gradient">Builds Trust</span>
+          <h1 id="cm-title" className="leading-[0.95] tracking-[-0.03em]">
+            <span className="block text-[clamp(3rem,7vw,5.75rem)] leading-[0.95]" style={HEAVY}>Content That</span>
+            <span className="mt-2 block text-[clamp(2.4rem,5.2vw,4.75rem)] leading-[1.02]" style={SERIF}>Builds Trust</span>
           </h1>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <p className="mx-auto mt-7 max-w-2xl text-lg leading-relaxed md:text-xl" style={{ color: "#333" }}>
             B2B social content that educates, builds credibility, and drives pipeline — designed for SaaS founders who need their LinkedIn and socials to actually work.
           </p>
         </div>
@@ -82,94 +83,108 @@ const CommunityManagement = () => {
 
       {/* Client Sections */}
       {clients.map((client, ci) => {
-        const isLight = ci % 2 === 0;
+        const dark = ci % 2 === 0;
+        const frame = `overflow-hidden rounded-2xl border ${dark ? "border-white/10 bg-white/[0.04]" : "border-black/10 bg-white/60"}`;
+        const headingId = `cm-client-${ci}`;
         return (
           <section
             key={client.name}
-            className={`py-16 md:py-24 ${isLight ? "bg-section-light" : ""}`}
+            aria-labelledby={headingId}
+            className="section-padding font-body"
+            style={dark ? { background: INK, color: CREAM } : { background: CREAM, color: INK }}
           >
-            <div className="container mx-auto px-6">
-              {/* Client header */}
-              <div className="mb-10">
-                <span className="text-xs font-semibold uppercase tracking-widest text-primary mb-2 block">
-                  {client.category}
-                </span>
-                <h2 className={`text-3xl md:text-4xl font-display font-bold mb-3 ${isLight ? "text-[hsl(240,20%,15%)]" : "text-foreground"}`}>
-                  {client.name}
-                </h2>
-                <p className={`text-lg max-w-2xl ${isLight ? "text-[hsl(240,10%,40%)]" : "text-muted-foreground"}`}>
-                  {client.description}
-                </p>
-              </div>
+            <div className="container mx-auto px-4">
+              <div className="mx-auto max-w-6xl">
+                {/* Client header */}
+                <div className="mb-10 md:mb-12">
+                  <span
+                    className="mb-4 block text-sm font-bold uppercase tracking-widest"
+                    style={dark ? { color: LIME } : undefined}
+                  >
+                    {client.category}
+                  </span>
+                  <h2 id={headingId} className="text-5xl leading-[0.95] tracking-[-0.03em] md:text-6xl" style={HEAVY}>
+                    {client.name}
+                  </h2>
+                  <p
+                    className={`mt-5 max-w-2xl text-base leading-relaxed md:text-lg ${dark ? "text-white/75" : ""}`}
+                    style={dark ? undefined : { color: "#333" }}
+                  >
+                    {client.description}
+                  </p>
+                </div>
 
-              {/* Images grid */}
-              {client.name === "Shipzzer" ? (
-                <div className="space-y-6">
-                  {/* Wide collage images */}
-                  <div className="rounded-2xl overflow-hidden border border-border/30">
-                    <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-auto" loading="lazy" decoding="async" sizes="100vw" />
+                {/* Images grid */}
+                {client.name === "Shipzzer" ? (
+                  <div className="space-y-6">
+                    {/* Wide collage images */}
+                    <div className={frame}>
+                      <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-auto" loading="lazy" decoding="async" sizes="100vw" />
+                    </div>
+                    <div className={frame}>
+                      <ResponsiveImage src={client.images[1].src} alt={client.images[1].alt} className="w-full h-auto" loading="lazy" decoding="async" sizes="100vw" />
+                    </div>
+                    {/* Square grid */}
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                      {client.images.slice(2).map((img, i) => (
+                        <div key={i} className={`${frame} aspect-square`}>
+                          <ResponsiveImage src={img.src} alt={img.alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 640px) 33vw, 100vw" />
+                        </div>
+                      ))}
+                    </div>
                   </div>
-                  <div className="rounded-2xl overflow-hidden border border-border/30">
-                    <ResponsiveImage src={client.images[1].src} alt={client.images[1].alt} className="w-full h-auto" loading="lazy" decoding="async" sizes="100vw" />
-                  </div>
-                  {/* Square grid */}
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                    {client.images.slice(2).map((img, i) => (
-                      <div key={i} className="rounded-2xl overflow-hidden border border-border/30 aspect-square">
-                        <ResponsiveImage src={img.src} alt={img.alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 640px) 33vw, 100vw" />
+                ) : client.name === "Pubrella" ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl">
+                    {client.images.map((img, i) => (
+                      <div key={i} className={`${frame} aspect-[3/4]`}>
+                        <ResponsiveImage src={img.src} alt={img.alt} className="w-full h-full object-cover object-top" loading="lazy" decoding="async" sizes="(min-width: 640px) 50vw, 100vw" />
                       </div>
                     ))}
                   </div>
-                </div>
-              ) : client.name === "Pubrella" ? (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-3xl">
-                  {client.images.map((img, i) => (
-                    <div key={i} className="rounded-2xl overflow-hidden border border-border/30 aspect-[3/4]">
-                      <ResponsiveImage src={img.src} alt={img.alt} className="w-full h-full object-cover object-top" loading="lazy" decoding="async" sizes="(min-width: 640px) 50vw, 100vw" />
+                ) : client.name === "Clarrio.ai" ? (
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div className={`${frame} aspect-square`}>
+                      <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" />
                     </div>
-                  ))}
-                </div>
-              ) : client.name === "Clarrio.ai" ? (
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                  <div className="rounded-2xl overflow-hidden border border-border/30 aspect-square">
-                    <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" />
+                    <div className={`${frame} aspect-square md:aspect-auto`}>
+                      <ResponsiveImage src={client.images[1].src} alt={client.images[1].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" />
+                    </div>
                   </div>
-                  <div className="rounded-2xl overflow-hidden border border-border/30 aspect-square md:aspect-auto">
-                    <ResponsiveImage src={client.images[1].src} alt={client.images[1].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 768px) 50vw, 100vw" />
+                ) : (
+                  <div className="max-w-lg">
+                    <div className={`${frame} aspect-square`}>
+                      <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 640px) 512px, 100vw" />
+                    </div>
                   </div>
-                </div>
-              ) : (
-                <div className="max-w-lg">
-                  <div className="rounded-2xl overflow-hidden border border-border/30 aspect-square">
-                    <ResponsiveImage src={client.images[0].src} alt={client.images[0].alt} className="w-full h-full object-cover" loading="lazy" decoding="async" sizes="(min-width: 640px) 512px, 100vw" />
-                  </div>
-                </div>
-              )}
+                )}
+              </div>
             </div>
           </section>
         );
       })}
 
       {/* CTA */}
-      <section className="py-20 relative">
-        <div className="container mx-auto px-6">
-          <div className="relative rounded-3xl overflow-hidden bg-gradient-to-br from-primary/20 via-accent/10 to-primary/20 border border-primary/20 p-12 text-center">
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4">
-              Need B2B Content That Converts?
-            </h2>
-            <p className="text-lg text-muted-foreground mb-8 max-w-xl mx-auto">
-              Let's build a content engine that positions your brand and drives pipeline.
-            </p>
-            <Button asChild variant="hero" size="lg">
-              <a href="/book">
-                Book a Call
-              </a>
-            </Button>
-          </div>
+      <section aria-labelledby="cm-cta-title" className="section-padding-sm font-body" style={{ background: INK, color: CREAM }}>
+        <div className="container mx-auto flex flex-col items-center px-4 text-center">
+          <h2 id="cm-cta-title" className="leading-[0.95] tracking-[-0.03em]">
+            <span className="block text-4xl md:text-5xl lg:text-6xl" style={HEAVY}>Need B2B Content</span>
+            <span className="mt-1 block text-4xl md:text-5xl lg:text-6xl" style={SERIF}>That Converts?</span>
+          </h2>
+          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/75">
+            Let's build a content engine that positions your brand and drives pipeline.
+          </p>
+          <a
+            href="/book"
+            className={`group mt-8 inline-flex min-h-12 items-center gap-2 rounded-full px-7 py-3 text-base font-bold hover:brightness-95 ${focusDark}`}
+            style={{ background: LIME, color: INK }}
+          >
+            Book a Call
+            <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+          </a>
         </div>
       </section>
       <Footer />
-    </div>
+    </main>
   );
 };
 

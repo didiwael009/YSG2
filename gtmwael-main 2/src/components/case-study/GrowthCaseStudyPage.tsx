@@ -3,7 +3,8 @@ import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import ResponsiveImage from "@/components/ResponsiveImage";
-import { Button } from "@/components/ui/button";
+import { CREAM, HEAVY, INK, LIME, SERIF } from "@/components/creative2/style";
+import { focusDark, focusLight } from "@/components/creative2/kit";
 import { BOOKING_URL } from "@/lib/constants";
 import { ArrowRight, Check, X } from "lucide-react";
 
@@ -87,9 +88,16 @@ const useDocumentMeta = (title: string, description: string, canonical: string) 
   }, [title, description, canonical]);
 };
 
-const SectionLabel = ({ children }: { children: ReactNode }) => (
-  <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">{children}</p>
+/* Creative-2 charte: sections alternate cream and ink, lime accents, heavy + serif italic headings. */
+const Eyebrow = ({ children, dark }: { children: ReactNode; dark: boolean }) => (
+  <p className="mb-4 text-sm font-bold uppercase tracking-widest" style={dark ? { color: LIME } : undefined}>{children}</p>
 );
+
+/** Links passed in as copy keep their words; only their colour follows the section. */
+const linksOnInk = "[&_a]:!text-[#c6f432] [&_a]:underline [&_a]:decoration-[#c6f432]/50 [&_a]:underline-offset-4";
+const linksOnCream = "[&_a]:!text-[#0e0e0e] [&_a]:underline [&_a]:decoration-[#c6f432] [&_a]:decoration-2 [&_a]:underline-offset-4";
+
+const section = (dark: boolean) => ({ background: dark ? INK : CREAM, color: dark ? CREAM : INK });
 
 const GrowthCaseStudyPage = ({
   client,
@@ -118,54 +126,70 @@ const GrowthCaseStudyPage = ({
 }: Props) => {
   useDocumentMeta(metaTitle, metaDescription, canonical);
 
+  // With a testimonial (ink), results go cream; without one, results go ink. The CTA takes the other tone.
+  const resultsDark = !testimonial;
+  const ctaDark = !resultsDark;
+  const ctaClass = ctaDark
+    ? `group mt-8 inline-flex min-h-12 items-center gap-2 rounded-full px-7 py-3 text-base font-bold hover:brightness-95 ${focusDark}`
+    : `group mt-8 inline-flex min-h-12 items-center gap-2 rounded-xl px-7 py-3 font-bold text-white transition-transform hover:-translate-y-0.5 ${focusLight}`;
+  const ctaStyle = ctaDark ? { background: LIME, color: INK } : { background: INK };
+
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip font-body" style={{ background: INK }}>
       <Navigation />
 
       <main>
-        <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_72%_18%,hsl(var(--primary)/0.18),transparent_34%),radial-gradient(circle_at_16%_34%,hsl(var(--accent)/0.1),transparent_28%)]" />
-          <div className="container relative z-10 mx-auto px-6">
+        {/* Hero, cream */}
+        <section className="relative overflow-hidden pb-16 pt-32 md:pb-24 md:pt-40" style={section(false)}>
+          <div className="absolute -right-24 top-10 h-80 w-80 rounded-full" style={{ background: LIME, opacity: 0.35, filter: "blur(90px)" }} aria-hidden="true" />
+          <div className="container relative mx-auto max-w-6xl px-4 md:px-6">
             <Link
               to="/case-studies"
-              className="mb-10 inline-flex text-sm font-semibold text-muted-foreground transition-colors hover:text-primary"
+              className={`mb-10 inline-flex rounded-sm text-sm font-semibold underline-offset-4 hover:underline ${focusLight}`}
+              style={{ color: "#333" }}
             >
               ← Back to case studies
             </Link>
-            <SectionLabel>{client}</SectionLabel>
-            <h1 className="font-display max-w-5xl text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl">
+            <div>
+              <p className="mb-6 inline-flex rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-[0.06em]" style={{ background: LIME, color: INK }}>
+                {client}
+              </p>
+            </div>
+            <h1 className="max-w-5xl text-[clamp(2.5rem,6vw,5rem)] leading-[0.98] tracking-[-0.03em]" style={HEAVY}>
               {title}
             </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+            <p className="mt-7 max-w-3xl text-lg leading-relaxed md:text-xl" style={{ color: "#333" }}>
               {description}
             </p>
           </div>
         </section>
 
-        <section className="py-10">
-          <div className="container mx-auto px-6">
-            <div className="grid gap-4 md:grid-cols-3">
-              {metrics.map((metric) => (
-                <article key={metric.label} className="rounded-2xl border border-border/60 bg-card/70 p-6 shadow-lg shadow-background/20">
-                  <strong className="block font-display text-5xl font-bold leading-none text-primary">
+        {/* Metrics, ink */}
+        <section className="py-14 md:py-20" style={section(true)}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <ul className="grid gap-4 md:grid-cols-3">
+              {metrics.map((metric, i) => (
+                <li
+                  key={metric.label}
+                  className={i === 0 ? "rounded-2xl p-6 md:p-7" : "rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-7"}
+                  style={i === 0 ? { background: LIME, color: INK } : undefined}
+                >
+                  <strong className="block text-5xl leading-none tracking-tight" style={{ ...HEAVY, color: i === 0 ? INK : LIME }}>
                     {metric.value}
                   </strong>
-                  <span className="mt-4 block text-sm uppercase tracking-[0.16em] text-muted-foreground">
-                    {metric.label}
-                  </span>
-                </article>
+                  <span className={`mt-4 block text-base leading-snug ${i === 0 ? "" : "text-white/75"}`}>{metric.label}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
-        <section className="border-y border-border/60 bg-card/40 py-20">
-          <div className="container mx-auto max-w-4xl px-6">
-            <SectionLabel>The problem</SectionLabel>
-            <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-              {problemTitle}
-            </h2>
-            <div className="mt-8 grid gap-6 text-lg leading-relaxed text-muted-foreground">
+        {/* Problem, cream */}
+        <section className="section-padding" style={section(false)}>
+          <div className="container mx-auto max-w-4xl px-4 md:px-6">
+            <Eyebrow dark={false}>The problem</Eyebrow>
+            <h2 className="text-4xl leading-[1] tracking-[-0.02em] md:text-6xl" style={HEAVY}>{problemTitle}</h2>
+            <div className="mt-8 grid gap-6 text-lg leading-relaxed" style={{ color: "#333" }}>
               {problemParagraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
@@ -173,46 +197,58 @@ const GrowthCaseStudyPage = ({
           </div>
         </section>
 
-        <section className="py-20 md:py-28">
-          <div className="container mx-auto px-6">
-            <SectionLabel>What I built</SectionLabel>
-            <h2 className="font-display max-w-4xl text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-              {builtTitle}
-            </h2>
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
-              {built.map((item) => (
-                <article key={item.title} className="rounded-2xl border border-border/60 bg-card/70 p-7 shadow-lg shadow-background/20">
-                  <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-2xl">
-                    {item.icon}
-                  </span>
-                  <h3 className="font-display text-xl font-semibold">{item.title}</h3>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">{item.description}</p>
-                </article>
+        {/* What I built, ink */}
+        <section className="section-padding" style={section(true)}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <Eyebrow dark>What I built</Eyebrow>
+            <h2 className="max-w-4xl text-4xl leading-[1] tracking-[-0.02em] md:text-6xl" style={HEAVY}>{builtTitle}</h2>
+            <ul className="mt-12 grid gap-6 md:grid-cols-2">
+              {built.map((item, i) => (
+                <li key={item.title} className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-8">
+                  <div className="flex items-center justify-between">
+                    <span className="text-4xl leading-none" style={{ ...HEAVY, color: LIME }}>{String(i + 1).padStart(2, "0")}</span>
+                    <span className="flex h-12 w-12 items-center justify-center rounded-full text-2xl" style={{ background: LIME }} aria-hidden="true">
+                      {item.icon}
+                    </span>
+                  </div>
+                  <h3 className="mt-5 text-2xl leading-tight" style={HEAVY}>{item.title}</h3>
+                  <p className={`mt-3 text-base leading-relaxed text-white/75 ${linksOnInk}`}>{item.description}</p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
-        <section className="border-y border-border/60 bg-card/30 py-20 md:py-28">
-          <div className="container mx-auto px-6">
-            <SectionLabel>Visual proof</SectionLabel>
-            <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-              The before/after transformation
-            </h2>
-            <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted-foreground">{proofIntro}</p>
+        {/* Visual proof, cream */}
+        <section className="section-padding" style={section(false)}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <div className="mb-12 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+              <div>
+                <Eyebrow dark={false}>Visual proof</Eyebrow>
+                <h2 className="leading-[0.95] tracking-[-0.03em]">
+                  <span className="block text-5xl md:text-6xl" style={HEAVY}>The before/after</span>
+                  <span className="mt-1 block text-5xl md:text-6xl" style={SERIF}>transformation</span>
+                </h2>
+              </div>
+              <p className="max-w-md text-base leading-relaxed md:text-lg" style={{ color: "#333" }}>{proofIntro}</p>
+            </div>
 
-            <div className="mt-10 grid items-start gap-6 lg:grid-cols-[1fr_auto_1fr]">
+            <div className="grid items-start gap-6 lg:grid-cols-[1fr_auto_1fr]">
               {[before, after].map((side, index) => {
                 const isAfter = index === 1;
                 return (
-                  <article key={side.label} className="rounded-2xl border border-border/60 bg-background/70 p-4 shadow-xl shadow-background/30">
-                    <div className="mb-4 flex items-center justify-between gap-4">
-                      <span className={`rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] ${isAfter ? "bg-primary text-primary-foreground" : "bg-muted text-muted-foreground"}`}>
+                  <article key={side.label} className="relative overflow-hidden rounded-2xl border border-black/10 bg-white/60 p-4 md:p-5">
+                    <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: isAfter ? LIME : INK }} aria-hidden="true" />
+                    <div className="mb-4 mt-1 flex items-center justify-between gap-4">
+                      <span
+                        className="rounded-full px-3 py-1 text-xs font-bold uppercase tracking-[0.12em]"
+                        style={isAfter ? { background: LIME, color: INK } : { background: INK, color: CREAM }}
+                      >
                         {side.label}
                       </span>
-                      <strong className="text-sm text-foreground">{side.title}</strong>
+                      <span className="text-right text-sm font-bold">{side.title}</span>
                     </div>
-                    <div className="overflow-hidden rounded-xl border border-border bg-white">
+                    <div className="overflow-hidden rounded-xl border border-black/10 bg-white">
                       <ResponsiveImage
                         src={side.image}
                         alt={side.alt}
@@ -224,8 +260,14 @@ const GrowthCaseStudyPage = ({
                     </div>
                     <ul className="mt-5 grid gap-3">
                       {side.points.map((point) => (
-                        <li key={point} className="flex items-start gap-3 text-sm leading-relaxed text-muted-foreground">
-                          {isAfter ? <Check className="mt-0.5 h-4 w-4 flex-none text-primary" /> : <X className="mt-0.5 h-4 w-4 flex-none text-muted-foreground" />}
+                        <li key={point} className="flex items-start gap-3 text-sm leading-relaxed" style={{ color: "#333" }}>
+                          {isAfter ? (
+                            <span className="mt-0.5 flex h-4 w-4 flex-none items-center justify-center rounded-full" style={{ background: INK }}>
+                              <Check className="h-3 w-3" style={{ color: LIME }} aria-hidden="true" />
+                            </span>
+                          ) : (
+                            <X className="mt-0.5 h-4 w-4 flex-none" style={{ color: "#777" }} aria-hidden="true" />
+                          )}
                           <span>{point}</span>
                         </li>
                       ))}
@@ -233,71 +275,91 @@ const GrowthCaseStudyPage = ({
                   </article>
                 );
               })}
-              <div className="hidden h-11 w-11 items-center justify-center rounded-full bg-primary font-display text-2xl font-bold text-primary-foreground shadow-lg shadow-primary/20 lg:flex">
+              <div
+                className="order-none hidden h-12 w-12 items-center justify-center self-center rounded-full text-2xl lg:col-start-2 lg:row-start-1 lg:flex"
+                style={{ ...HEAVY, background: INK, color: LIME }}
+                aria-hidden="true"
+              >
                 →
               </div>
             </div>
-            <p className="mt-5 text-center text-sm text-muted-foreground">{proofCaption}</p>
+            <p className="mt-5 text-center text-sm" style={{ color: "#555" }}>{proofCaption}</p>
           </div>
         </section>
 
         {extra}
 
         {testimonial && (
-          <section className="py-20">
-            <div className="container mx-auto max-w-4xl px-6">
-              <SectionLabel>Client testimonial</SectionLabel>
-              <figure className="rounded-2xl border border-border/60 border-l-primary bg-card/70 p-8 shadow-lg shadow-background/20">
-                <blockquote className="text-xl italic leading-relaxed text-foreground">
+          <section className="section-padding" style={section(true)}>
+            <div className="container mx-auto max-w-4xl px-4 md:px-6">
+              <Eyebrow dark>Client testimonial</Eyebrow>
+              <figure>
+                <blockquote className="text-3xl leading-snug md:text-4xl" style={SERIF}>
                   “{testimonial.quote}”
                 </blockquote>
-                <figcaption className="mt-6 text-sm text-muted-foreground">
-                  <strong>{testimonial.author}</strong>
-                  <span className="block text-muted-foreground/70">{testimonial.role}</span>
+                <figcaption className="mt-8 flex items-center gap-3 text-sm">
+                  <span className="h-px w-10" style={{ background: LIME }} aria-hidden="true" />
+                  <span>
+                    <span className="block font-bold">{testimonial.author}</span>
+                    <span className="block text-white/60">{testimonial.role}</span>
+                  </span>
                 </figcaption>
               </figure>
             </div>
           </section>
         )}
 
-        <section className="border-y border-border/60 bg-card/40 py-20 md:py-28">
-          <div className="container mx-auto px-6">
-            <SectionLabel>Results summary</SectionLabel>
-            <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight md:text-5xl">
-              What it produced
+        {/* Results */}
+        <section className="section-padding" style={section(resultsDark)}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <Eyebrow dark={resultsDark}>Results summary</Eyebrow>
+            <h2 className="leading-[0.95] tracking-[-0.03em]">
+              <span className="block text-5xl md:text-6xl" style={HEAVY}>What it</span>
+              <span className="mt-1 block text-5xl md:text-6xl" style={SERIF}>produced</span>
             </h2>
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
+            <ul className="mt-12 grid gap-6 md:grid-cols-3">
               {results.map((result) => (
-                <article key={result.number} className="rounded-2xl border border-border/60 bg-background/70 p-7 shadow-lg shadow-background/20">
-                  <span className="font-display text-2xl font-bold text-primary">{result.number}</span>
-                  <h3 className="mt-3 font-display text-xl font-semibold">{result.title}</h3>
-                  <p className="mt-3 text-base leading-relaxed text-muted-foreground">{result.description}</p>
-                </article>
+                <li
+                  key={result.number}
+                  className={
+                    resultsDark
+                      ? "rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-7"
+                      : "relative overflow-hidden rounded-2xl border border-black/10 bg-white/60 p-6 md:p-7"
+                  }
+                >
+                  {!resultsDark && <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: INK }} aria-hidden="true" />}
+                  <span className="text-4xl leading-none" style={{ ...HEAVY, color: resultsDark ? LIME : INK }}>{result.number}</span>
+                  <h3 className="mt-4 text-2xl leading-tight" style={HEAVY}>{result.title}</h3>
+                  <p className={`mt-3 text-base leading-relaxed ${resultsDark ? "text-white/75" : ""}`} style={resultsDark ? undefined : { color: "#333" }}>
+                    {result.description}
+                  </p>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         </section>
 
-        <section className="py-20 text-center md:py-28">
-          <div className="container mx-auto max-w-3xl px-6">
+        {/* Closing call to action */}
+        <section className="section-padding-sm text-center" style={section(ctaDark)}>
+          <div className="container mx-auto flex max-w-3xl flex-col items-center px-4 md:px-6">
             {ctaPreamble && (
-              <p className="mb-6 text-base leading-relaxed text-muted-foreground">{ctaPreamble}</p>
+              <p className={`mb-6 text-base leading-relaxed ${ctaDark ? `text-white/75 ${linksOnInk}` : linksOnCream}`} style={ctaDark ? undefined : { color: "#333" }}>
+                {ctaPreamble}
+              </p>
             )}
-            <h2 className="font-display text-3xl font-bold leading-tight tracking-tight md:text-5xl">{ctaTitle}</h2>
-            <Button className="mt-8" variant="hero" size="lg" asChild>
-              {ctaHref ? (
-                <Link to={ctaHref}>
-                  {ctaLabel}
-                  <ArrowRight className="ml-1 h-4 w-4" />
-                </Link>
-              ) : (
-                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                  {ctaLabel}
-                  <ArrowRight className="ml-1 h-4 w-4" />
-                </a>
-              )}
-            </Button>
-            <p className="mt-4 text-sm text-muted-foreground">{ctaSubtext}</p>
+            <h2 className="text-4xl leading-tight md:text-5xl" style={SERIF}>{ctaTitle}</h2>
+            {ctaHref ? (
+              <Link to={ctaHref} className={ctaClass} style={ctaStyle}>
+                {ctaLabel}
+                <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </Link>
+            ) : (
+              <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={ctaClass} style={ctaStyle}>
+                {ctaLabel}
+                <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </a>
+            )}
+            <p className={`mt-3 text-sm italic ${ctaDark ? "text-white/60" : ""}`} style={ctaDark ? undefined : { color: "#555" }}>{ctaSubtext}</p>
           </div>
         </section>
       </main>

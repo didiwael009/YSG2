@@ -2,7 +2,8 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BarChart3, Mail, Route, Sparkles } from "lucide-react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import { Button } from "@/components/ui/button";
+import { CREAM, HEAVY, INK, LIME, SERIF } from "@/components/creative2/style";
+import { Heading, focusDark, focusLight } from "@/components/creative2/kit";
 import { BOOKING_URL } from "@/lib/constants";
 
 const stats = [
@@ -64,125 +65,7 @@ const caseStudies = [
   },
 ];
 
-const CaseStudies = () => {
-  return (
-    <div className="min-h-screen bg-background text-foreground">
-      <Navigation />
-
-      <main>
-        <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_72%_18%,hsl(var(--primary)/0.18),transparent_34%),radial-gradient(circle_at_16%_34%,hsl(var(--accent)/0.11),transparent_28%)]" />
-          <div className="container relative z-10 mx-auto px-6">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
-              Portfolio
-            </p>
-            <h1 className="font-display max-w-4xl text-5xl font-bold leading-[1.05] tracking-tight md:text-7xl">
-              SaaS Growth Case Studies
-            </h1>
-            <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Real results from B2B SaaS marketing and growth projects. Rebrands, landing page
-              optimization, cold email systems, SEO architecture, and full GTM rebuilds.
-            </p>
-
-            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
-              <Button variant="hero" size="lg" asChild>
-                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
-                  Book a 20-min GTM Audit
-                  <ArrowRight className="ml-1 h-4 w-4" />
-                </a>
-              </Button>
-              <Button variant="glass" size="lg" asChild>
-                <a href="#featured-work">View case studies</a>
-              </Button>
-            </div>
-          </div>
-        </section>
-
-        <section className="py-10">
-          <div className="container mx-auto px-6">
-            <div className="grid gap-4 md:grid-cols-3">
-              {stats.map((stat) => (
-                <div
-                  key={stat.label}
-                  className="rounded-2xl border border-border/60 bg-card/60 p-6 text-center shadow-lg shadow-background/20"
-                >
-                  <strong className="block font-display text-4xl font-bold text-primary">
-                    {stat.value}
-                  </strong>
-                  <span className="mt-2 block text-sm uppercase tracking-[0.16em] text-muted-foreground">
-                    {stat.label}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section id="featured-work" className="py-20 md:py-28">
-          <div className="container mx-auto px-6">
-            <div className="mb-12">
-              <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
-                Featured work
-              </p>
-              <h2 className="font-display max-w-3xl text-3xl font-bold leading-tight tracking-tight md:text-5xl">
-                Four different growth problems, one connected GTM lens
-              </h2>
-            </div>
-
-            <div className="grid gap-6 lg:grid-cols-2">
-              {caseStudies.map((item) => (
-                <Link
-                  key={item.client}
-                  to={item.href}
-                  className="group rounded-2xl border border-border/60 bg-card/70 p-7 text-left shadow-lg shadow-background/20 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60 hover:shadow-primary/10"
-                >
-                  <div className="mb-6 flex items-center justify-between gap-4">
-                    <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-                      {item.client}
-                    </p>
-                    <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/15 text-primary">
-                      <item.icon className="h-5 w-5" />
-                    </span>
-                  </div>
-                  <h3 className="font-display text-2xl font-semibold leading-snug tracking-tight text-foreground">
-                    {item.title}
-                  </h3>
-                  <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                    {item.description}
-                  </p>
-                  <div className="mt-7 border-t border-border/60 pt-6">
-                    <strong className="block font-display text-4xl font-bold text-primary">
-                      {item.metric}
-                    </strong>
-                    <span className="mt-1 block text-sm text-muted-foreground">{item.label}</span>
-                  </div>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-primary">
-                    View case study
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-16 md:py-20">
-          <div className="container mx-auto px-6">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
-              How the work connects
-            </p>
-            <h2 className="font-display max-w-3xl text-3xl font-bold leading-tight tracking-tight md:text-5xl">
-              Every case study maps back to a repeatable GTM system
-            </h2>
-            <p className="mt-6 max-w-4xl text-lg leading-relaxed text-muted-foreground">
-              Each project starts from the same diagnostic: what is the highest-leverage problem stopping this SaaS from generating qualified pipeline? The answer shapes everything — whether the work starts with positioning, a landing page rebuild, cold email infrastructure, or paid traffic alignment.
-            </p>
-            <p className="mt-4 max-w-4xl text-base leading-relaxed text-muted-foreground">
-              Shipzzer needed SEO architecture and a cold outbound engine. Screenplay needed funnel clarity before users could complete a workflow. Zembra needed repositioning before the messaging could drive revenue. Pubrella needed conversion fixes before more traffic would produce better results. Different starting points, one connected approach.
-            </p>
-            <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {(
-                [
+const connects: { to: string; label: string; description: string }[] = [
                   {
                     to: "/saas-marketing-agency",
                     label: "GTM strategy and positioning",
@@ -202,34 +85,150 @@ const CaseStudies = () => {
                     to: "/cold-email-for-saas",
                     label: "Cold email for SaaS",
                     description: "Build a repeatable outbound system with proper infrastructure, sequencing, and qualified pipeline weekly.",
-                  },
-                ] as { to: string; label: string; description: string }[]
-              ).map((item) => (
-                <Link
-                  key={item.to}
-                  to={item.to}
-                  className="group rounded-2xl border border-border/60 bg-card/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-primary/60"
-                >
-                  <h3 className="font-display text-base font-semibold group-hover:text-primary">{item.label}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.description}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-primary">
-                    Learn more <ArrowRight className="h-3 w-3" />
-                  </span>
-                </Link>
-              ))}
+                  }];
+
+const CaseStudies = () => {
+  return (
+    <div className="min-h-screen overflow-x-clip font-body" style={{ background: INK }}>
+      <Navigation />
+
+      <main>
+        {/* Hero, cream */}
+        <section className="relative overflow-hidden pb-20 pt-32 md:pb-28 md:pt-40" style={{ background: CREAM, color: INK }}>
+          <div className="absolute -right-24 top-16 h-80 w-80 rounded-full" style={{ background: LIME, opacity: 0.35, filter: "blur(90px)" }} aria-hidden="true" />
+          <div className="container relative mx-auto max-w-6xl px-4 md:px-6">
+            <p className="mb-6 inline-flex rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-[0.06em]" style={{ background: LIME, color: INK }}>
+              Portfolio
+            </p>
+            <h1 className="leading-[0.95] tracking-[-0.03em]">
+              <span className="block text-[clamp(3rem,7vw,5.75rem)] leading-[0.95]" style={HEAVY}>SaaS Growth</span>
+              <span className="mt-2 block text-[clamp(2.6rem,5.6vw,5rem)] leading-[1.02]" style={SERIF}>Case Studies</span>
+            </h1>
+            <p className="mt-7 max-w-3xl text-lg leading-relaxed md:text-xl" style={{ color: "#333" }}>
+              Real results from B2B SaaS marketing and growth projects. Rebrands, landing page
+              optimization, cold email systems, SEO architecture, and full GTM rebuilds.
+            </p>
+
+            <div className="mt-9 flex flex-col gap-4 sm:flex-row">
+              <a
+                href={BOOKING_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`group inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-7 py-3 font-bold text-white transition-transform hover:-translate-y-0.5 ${focusLight}`}
+                style={{ background: INK }}
+              >
+                Book a 20-min GTM Audit
+                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+              </a>
+              <a
+                href="#featured-work"
+                className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-7 py-3 font-semibold transition-colors hover:bg-black/5 ${focusLight}`}
+                style={{ border: `1.5px solid ${INK}` }}
+              >
+                View case studies
+              </a>
             </div>
           </div>
         </section>
 
-        <section className="border-y border-border/60 bg-card/30 py-20">
-          <div className="container mx-auto px-6">
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-primary">
-              About
+        {/* Stats, ink */}
+        <section className="py-14 md:py-20" style={{ background: INK, color: CREAM }}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <ul className="grid gap-4 md:grid-cols-3">
+              {stats.map((stat, i) => (
+                <li
+                  key={stat.label}
+                  className={i === 0 ? "rounded-2xl p-6 md:p-7" : "rounded-2xl border border-white/10 bg-white/[0.04] p-6 md:p-7"}
+                  style={i === 0 ? { background: LIME, color: INK } : undefined}
+                >
+                  <strong className="block text-5xl leading-none tracking-tight md:text-6xl" style={{ ...HEAVY, color: i === 0 ? INK : LIME }}>
+                    {stat.value}
+                  </strong>
+                  <span className={`mt-3 block text-base ${i === 0 ? "" : "text-white/75"}`}>{stat.label}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* Featured work, cream */}
+        <section id="featured-work" className="section-padding scroll-mt-20" style={{ background: CREAM, color: INK }}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <div className="mb-12 md:mb-16">
+              <Heading id="featured-work-title" eyebrow="Featured work" line1="Four different growth problems," line2="one connected GTM lens" dark={false} />
+            </div>
+
+            <ul className="grid gap-6 lg:grid-cols-2 lg:gap-8">
+              {caseStudies.map((item) => (
+                <li key={item.client}>
+                  <Link
+                    to={item.href}
+                    className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border border-black/10 bg-white/60 px-6 pb-6 pt-7 text-left transition-transform duration-300 hover:-translate-y-1 md:px-8 ${focusLight}`}
+                  >
+                    <span className="absolute inset-x-0 top-0 h-1.5" style={{ background: INK }} aria-hidden="true" />
+                    <div className="mb-5 flex items-center justify-between gap-4">
+                      <p className="text-sm font-bold uppercase tracking-widest">{item.client}</p>
+                      <span className="flex h-10 w-10 items-center justify-center rounded-xl" style={{ background: INK }} aria-hidden="true">
+                        <item.icon className="h-5 w-5" style={{ color: LIME }} />
+                      </span>
+                    </div>
+                    <h3 className="text-2xl leading-tight tracking-tight md:text-3xl" style={HEAVY}>
+                      {item.title}
+                    </h3>
+                    <p className="mt-4 text-base leading-relaxed" style={{ color: "#333" }}>
+                      {item.description}
+                    </p>
+                    <div className="mt-7 flex items-end gap-4 border-t border-black/10 pt-6">
+                      <strong className="rounded-xl px-3 py-1 text-3xl leading-none tracking-tight md:text-4xl" style={{ ...HEAVY, background: LIME }}>
+                        {item.metric}
+                      </strong>
+                      <span className="pb-1 text-sm" style={{ color: "#333" }}>{item.label}</span>
+                    </div>
+                    <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-bold underline-offset-4 group-hover:underline">
+                      View case study
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* How the work connects, ink */}
+        <section className="section-padding" style={{ background: INK, color: CREAM }}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <Heading id="connects-title" eyebrow="How the work connects" line1="Every case study maps back" line2="to a repeatable GTM system" dark />
+            <p className="mt-8 max-w-4xl text-lg leading-relaxed text-white/75">
+              Each project starts from the same diagnostic: what is the highest-leverage problem stopping this SaaS from generating qualified pipeline? The answer shapes everything — whether the work starts with positioning, a landing page rebuild, cold email infrastructure, or paid traffic alignment.
             </p>
-            <h2 className="font-display max-w-3xl text-3xl font-bold leading-tight tracking-tight md:text-5xl">
-              Built by a 2× SaaS founder who's been in your shoes
-            </h2>
-            <p className="mt-6 max-w-4xl text-lg leading-relaxed text-muted-foreground">
+            <p className="mt-4 max-w-4xl text-base leading-relaxed text-white/75">
+              Shipzzer needed SEO architecture and a cold outbound engine. Screenplay needed funnel clarity before users could complete a workflow. Zembra needed repositioning before the messaging could drive revenue. Pubrella needed conversion fixes before more traffic would produce better results. Different starting points, one connected approach.
+            </p>
+            <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {connects.map((item) => (
+                <li key={item.to}>
+                  <Link
+                    to={item.to}
+                    className={`group flex h-full flex-col rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-colors hover:bg-white/[0.08] ${focusDark}`}
+                  >
+                    <h3 className="text-lg leading-snug" style={HEAVY}>{item.label}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-white/70">{item.description}</p>
+                    <span className="mt-auto inline-flex items-center gap-1 pt-4 text-sm font-bold" style={{ color: LIME }}>
+                      Learn more <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* About, cream */}
+        <section className="section-padding" style={{ background: CREAM, color: INK }}>
+          <div className="container mx-auto max-w-6xl px-4 md:px-6">
+            <Heading id="about-title" eyebrow="About" line1="Built by a 2× SaaS founder" line2="who's been in your shoes" dark={false} />
+            <p className="mt-8 max-w-4xl text-lg leading-relaxed" style={{ color: "#333" }}>
               I've founded, scaled, and sold SaaS products. I've run positioning, messaging, landing
               pages, SEO, cold email, paid ads, and analytics. These case studies represent real
               client work, not theory or templates.
