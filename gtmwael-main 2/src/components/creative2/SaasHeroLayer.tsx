@@ -45,7 +45,7 @@ const SaasHeroLayer = () => (
                   <PrimaryCTA href="/book">Book a free 20-min audit</PrimaryCTA>
                   <p className={`${L.freeNote} text-muted-foreground`}>Free · no commitment</p>
                 </div>
-                <SecondaryCTA href="/pricing">See Offers</SecondaryCTA>
+                <SecondaryCTA href="/tools/channel-finder">Find your growth channel</SecondaryCTA>
               </div>
               <div data-block="cards" className={L.cards}>
                 {[
