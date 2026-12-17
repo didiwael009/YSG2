@@ -5,6 +5,7 @@ import { createServer } from "vite";
 import { createHtmlBuilder } from "./build-blog-html.mjs";
 import { buildRobots } from "./build-robots.mjs";
 import { buildSitemap } from "./build-sitemap.mjs";
+import { staticSitemapPages } from "./static-pages.mjs";
 import {
   distDir,
   projectRoot,
@@ -94,7 +95,7 @@ for (const route of seoRoutes) {
   await writeFile(path.join(routeDir, "index.html"), await buildHtml(route));
 }
 
-const sitemap = buildSitemap({ seoRoutes, siteUrl: SITE_URL, lastmod });
+const sitemap = buildSitemap({ seoRoutes: [...seoRoutes, ...staticSitemapPages], siteUrl: SITE_URL, lastmod });
 const robots = buildRobots(SITE_URL);
 
 await writeFile(path.join(distDir, "sitemap.xml"), sitemap);

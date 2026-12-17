@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS Acquisition Channel Finder: Free 11-Question Quiz | Your SaaS Growth</title>
+<meta name="description" content="Find the acquisition channel your SaaS should start with. 11 questions on buyers, traction, deal size and budget, then your top channel and a 30-day plan.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.yoursaasgrowth.com/tools/channel-finder">
+<link rel="icon" href="/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Your SaaS Growth">
+<meta property="og:title" content="SaaS Acquisition Channel Finder">
+<meta property="og:description" content="Find the acquisition channel your SaaS should start with. 11 questions, a 30-day plan.">
+<meta property="og:url" content="https://www.yoursaasgrowth.com/tools/channel-finder">
+<meta property="og:image" content="https://www.yoursaasgrowth.com/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="claude:search" content="A step-by-step quiz for SaaS founders: eleven questions, one per screen, about buyers, traction, deal size, demand, budget and timeline, then a result screen with the acquisition channel to start with, a 30-day plan, two channels to add next, one to avoid and a ranked chart of eleven channels. Light cream app with black type and lime highlights and a progress bar. Also known as a go-to-market channel selector or growth channel scorecard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2f0eb;--ink:#111111;--text:#313330;--mute:#5c5e58;--line:rgba(17,17,17,.18);--lime:#c5f32f;--lime-d:#b3e01c;--card:#faf9f7}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;position:relative}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0;letter-spacing:-.015em}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #111;outline-offset:3px}
+/* blobs */
+.blobs{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.blobs svg{position:absolute}
+.b1{width:min(46vw,460px);top:-12%;left:-14%}
+.b2{width:min(34vw,340px);top:-10%;right:-12%;opacity:.9}
+.b3{width:min(44vw,440px);bottom:-18%;right:-14%}
+.b4{width:min(26vw,260px);bottom:-14%;left:-10%;opacity:.8}
+@media(max-width:700px){.b1{width:260px;top:-90px;left:-110px}.b2{width:180px;top:-70px;right:-90px}.b3{width:240px;bottom:-110px;right:-110px}.b4{display:none}}
+/* chrome */
+.top{position:relative;z-index:2;display:flex;justify-content:flex-end;gap:10px;padding:18px max(4vw,16px) 0}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;font-size:14px;font-weight:600;text-decoration:none;background:var(--lime)}
+.pill:hover{background:var(--lime-d)}
+main{position:relative;z-index:1;min-height:calc(100vh - 120px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px max(5vw,18px) 40px}
+.col{width:100%;max-width:600px;text-align:center}
+.in{animation:in .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.logo{display:inline-flex;align-items:center;gap:8px;font:700 17px Sora,Inter,sans-serif;text-decoration:none;margin-bottom:14px}
+.logo i{width:20px;height:20px;border-radius:6px;background:var(--lime);border:1.5px solid var(--ink)}
+.logo small{font:700 10px Inter,sans-serif;letter-spacing:.06em;background:var(--ink);color:var(--lime);border-radius:4px;padding:2px 5px}
+.big{font-size:clamp(34px,6vw,54px);font-weight:800}
+.big sup{font-size:.4em;vertical-align:super}
+.lede{font-size:17px;color:var(--mute);margin:14px auto 0;max-width:46ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 28px;border-radius:8px;border:0;background:var(--ink);color:#fff;font-weight:700;font-size:16px;text-decoration:none;transition:background .15s,transform .15s}
+.btn:hover{background:#2a2a2a}
+.btn svg{width:16px;height:16px}
+.link{background:none;border:0;color:var(--mute);font-weight:600;font-size:15px;min-height:44px;padding:0 6px;text-decoration:underline;text-underline-offset:4px}
+.link:hover{color:var(--ink)}
+.fine{font-size:12.5px;color:var(--mute);max-width:44ch;margin:22px auto 0;line-height:1.5}
+.facts{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-size:14px;color:var(--mute)}
+.facts b{display:block;font:800 22px Sora,Inter,sans-serif;color:var(--ink)}
+/* progress */
+.prog{width:100%;max-width:600px;display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.prog .t{flex:1;height:6px;border-radius:3px;background:rgba(17,17,17,.14);overflow:hidden}
+.prog .f{height:100%;border-radius:3px;background:var(--ink);transition:width .35s ease}
+.prog span{font-size:13.5px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* question */
+.q:focus,.big:focus{outline:none}
+.q{font-size:clamp(26px,4.4vw,38px);font-weight:700}
+.sub{color:var(--mute);font-size:16px;margin:10px 0 0}
+.opts{display:grid;gap:10px;margin:30px auto 0;max-width:480px;text-align:left}
+.opt{text-align:left;display:flex;align-items:center;gap:14px;width:100%;min-height:56px;padding:12px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-size:16.5px;font-weight:500;transition:border-color .15s,background .15s}
+.opt:hover{border-color:rgba(17,17,17,.6);background:rgba(17,17,17,.11)}
+.opt .k{flex:none;width:28px;height:28px;border-radius:6px;display:grid;place-items:center;border:1.5px solid var(--line);font:700 13px Inter,sans-serif;color:var(--mute)}
+.opt[aria-pressed=true]{border-color:var(--ink);background:var(--lime)}
+.opt[aria-pressed=true] .k{background:var(--ink);border-color:var(--ink);color:var(--lime)}
+.opt .c{margin-left:auto;flex:none;width:20px;height:20px;opacity:0}
+.opt[aria-pressed=true] .c{opacity:1}
+.nav{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:28px;flex-wrap:wrap}
+.hint{font-size:13px;color:var(--mute);margin-top:18px}
+@media(hover:none){.hint{display:none}}
+/* result */
+.res{max-width:680px}
+.ring{width:150px;height:150px;position:relative;margin:0 auto 18px}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring div{position:absolute;inset:0;display:grid;place-content:center}
+.ring b{font:800 36px Sora,Inter,sans-serif;line-height:1}
+.ring small{color:var(--mute);font-size:13px}
+.kick{font-size:14px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
+.res .big{color:var(--ink)}
+.res .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 16px;margin-top:22px}
+.card{background:var(--card);border:1px solid rgba(17,17,17,.12);border-radius:16px;padding:24px;margin-top:16px;text-align:left}
+.card:first-of-type{margin-top:34px}
+.card h3{font-size:18px;margin-bottom:12px}
+.warn{border:1.5px solid var(--ink);background:#ecf8c4}
+.warn h3{color:var(--ink)}
+.card p{margin:0;color:var(--text)}
+.days{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.days li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px}
+@media(max-width:480px){.days li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.days .w{font-weight:700;font-size:13.5px;color:var(--ink);padding-top:2px}
+.days p{font-size:15.5px}
+.kpi{margin-top:16px;padding-top:14px;border-top:1px solid rgba(17,17,17,.12);font-size:15px}
+.kpi span{color:var(--mute)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.next div{border:1px solid rgba(17,17,17,.12);border-radius:10px;padding:14px}
+.next strong{display:block;font-family:Sora,Inter,sans-serif;margin-bottom:4px}
+.next p{font-size:14.5px;color:var(--mute)}
+.avoid{margin-top:12px;font-size:14.5px;color:var(--mute)}
+.avoid strong{color:var(--ink)}
+.bars{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.bars li{font-size:14px}
+.bars .h{display:flex;justify-content:space-between;gap:10px;margin-bottom:4px}
+.bars .p{font-variant-numeric:tabular-nums;color:var(--mute)}
+.bars .t{height:8px;border-radius:4px;background:rgba(17,17,17,.1);overflow:hidden}
+.bars .f{height:100%;border-radius:4px;background:rgba(17,17,17,.32)}
+.bars li:nth-child(1){font-weight:700}
+.bars li:nth-child(1) .f{background:var(--ink)}
+.bars li:nth-child(2) .f,.bars li:nth-child(3) .f{background:var(--lime-d)}
+.edit{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{text-align:left;font-size:13px;padding:0 10px;min-height:32px;border-radius:999px;background:transparent;border:1px solid rgba(17,17,17,.25);color:var(--mute)}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.sell{text-align:center;padding:30px 24px;background:var(--ink);border-color:var(--ink);color:#fff}.sell p,.sell .proof{color:#d6d6d0}.sell .proof b{color:var(--lime)}.sell .btn{background:var(--lime);color:var(--ink)}.sell .btn:hover{background:var(--lime-d)}
+.sell h3{font-size:22px}
+.sell p{color:#d6d6d0;margin:8px auto 0;max-width:50ch}
+.proof{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 26px;margin:16px 0 20px;font-size:14.5px;color:#d6d6d0}
+.proof b{font:800 22px Sora,Inter,sans-serif;color:var(--lime);margin-right:6px}
+footer{position:relative;z-index:1;text-align:center;font-size:12.5px;color:var(--mute);padding:0 18px 22px}
+footer a{font-weight:700;color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="blobs" aria-hidden="true">
+ <svg class="b1" viewBox="0 0 200 200"><defs><linearGradient id="l1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d8f76a"/><stop offset=".55" stop-color="#c5f32f"/><stop offset="1" stop-color="#b3e01c"/></linearGradient></defs><path fill="url(#l1)" d="M52,-60C66,-45,74,-23,74,0C73,22,63,45,47,58C30,72,8,77,-15,74C-38,70,-61,59,-71,40C-81,21,-78,-5,-68,-27C-58,-50,-40,-68,-19,-73C2,-78,37,-74,52,-60Z" transform="translate(100 100)"/></svg>
+ <svg class="b2" viewBox="0 0 200 200"><defs><linearGradient id="l2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2dfd6"/><stop offset="1" stop-color="#d3cfc4"/></linearGradient></defs><path fill="url(#l2)" d="M45,-53C58,-43,67,-28,70,-11C73,6,69,24,58,38C47,52,30,62,11,66C-8,70,-29,68,-45,57C-61,46,-72,26,-73,6C-74,-14,-65,-34,-51,-46C-37,-58,-19,-62,-1,-61C17,-60,32,-63,45,-53Z" transform="translate(100 100)"/></svg>
+ <svg class="b3" viewBox="0 0 200 200"><defs><linearGradient id="l3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5f32f"/><stop offset=".5" stop-color="#c5f32f"/><stop offset="1" stop-color="#e4f9a0"/></linearGradient></defs><path fill="url(#l3)" d="M40,-48C54,-38,68,-27,72,-12C76,4,70,22,59,36C48,50,31,60,12,65C-7,70,-28,70,-44,60C-60,50,-71,30,-73,10C-75,-10,-68,-30,-55,-42C-42,-54,-21,-58,-3,-55C15,-51,27,-58,40,-48Z" transform="translate(100 100)"/></svg>
+ <svg class="b4" viewBox="0 0 200 200"><path fill="#c5f32f" d="M38,-45C50,-35,61,-24,65,-10C69,5,66,22,56,35C46,48,29,57,10,62C-9,67,-30,68,-45,58C-60,48,-69,27,-70,7C-71,-13,-64,-33,-50,-44C-36,-55,-18,-57,-2,-55C14,-53,27,-55,38,-45Z" transform="translate(100 100)"/></svg>
+</div>
+<header class="top"><a class="pill" href="https://www.yoursaasgrowth.com/">yoursaasgrowth.com</a></header>
+<main id="app" aria-live="polite"><div class="col"><h1 class="big">SaaS Channel Finder</h1></div></main>
+<footer>Built on go-to-market frameworks: traction stage, unit economics, demand types, ABM, hub-and-spoke, positioning. Test your top channel for 30 days before you commit budget.<br>By <a href="https://www.yoursaasgrowth.com/">YourSaaSGrowth</a></footer>
+
+<script>
+{
+const CH={
+ seo:{n:'SEO & content',d:'Rank for the searches your buyers already make, and let each page bring signups for years.',p:['List 20 searches buyers type: "best X for Y", "X alternative", "how to Y".','Publish one bottom-of-funnel comparison or alternative page a week before any top-of-funnel blog post.','Cut each page into short posts and clips so it gets distribution on day one (hub and spoke).'],k:'Signups from organic search, not traffic'},
+ ppc:{n:'Google search ads',d:'Pay to show up the moment someone searches for a tool like yours. The fastest way to test demand.',p:['Start with exact-match competitor, "alternative" and problem keywords only.','Build one landing page per search intent, with the keyword in the headline.','Run 2 to 4 weeks, then judge on cost per qualified trial or demo, not clicks.'],k:'Cost per qualified signup vs. first-year customer value'},
+ outbound:{n:'Cold outbound',d:'Email and LinkedIn messages to accounts showing a buying trigger. Predictable pipeline when deals are worth a conversation.',p:['Build a list of 200 accounts with a trigger: hiring for the role, new funding, a tool change.','Write a 3-step sequence that opens with their trigger, not your product.','Send 20 hand-written messages first, then scale only the angle that gets replies.'],k:'Positive replies per 100 messages sent'},
+ abm:{n:'Account-based marketing',d:'Treat each high-value account as a market of one, with personal touches across the buying committee.',p:['Pick 25 to 100 named accounts and give each one a sales owner.','Map 3 to 5 people on each buying committee and what each one cares about.','Send each top account something made for them: a teardown, a custom page, a short audit.'],k:'Pipeline created from target accounts'},
+ linkedin:{n:'Founder-led LinkedIn',d:'The founder posts a clear point of view from real customer conversations, and buyers come to the DMs.',p:['Post 3 times a week, each post from a real customer conversation or number.','Pick one belief your category gets wrong and argue it consistently.','Reply to and DM the people in your ICP who engage, with something useful, not a pitch.'],k:'Inbound DMs and demo requests from your ICP'},
+ video:{n:'Short-form video',d:'TikTok, Reels and Shorts that show the pain and the product fixing it in seconds. Reach people who don’t search yet.',p:['Write 30 hooks in your buyers’ exact words about the pain.','Post one video a day; show the product solving it in the first 3 seconds.','Double down on the top 10% of formats and recut them, drop the rest.'],k:'Signups per 1,000 views, tracked by link'},
+ paidsocial:{n:'Paid social ads',d:'Meta and LinkedIn ads that create demand with sharp creative and catch visitors again with retargeting.',p:['Start with retargeting site visitors before any cold audience.','Test 5 creatives that each name a different pain, not 5 colour variants.','Send clicks to a free tool or trial, never to the homepage.'],k:'Cost per activated trial'},
+ partners:{n:'Integrations & marketplaces',d:'Get listed where your buyers already work: the app store of the platform you plug into.',p:['Publish or polish your listing in the platform’s marketplace.','Treat the listing like a landing page: clear headline, screenshots, first reviews.','Co-market with 2 complementary apps that serve the same users.'],k:'Installs from the listing'},
+ founder:{n:'Founder-led sales',d:'Sell the first customers yourself. Direct conversations find the message, the buyer and the price before you pay to scale any channel.',p:['List 50 people who match your best customer and message each one personally.','Run 15 calls: ask how they handle the pain today, then show the product and ask for the sale.','Write down the exact words buyers use, and put the best ones in your headline and outreach.'],k:'Paying customers, and the words they used to say yes'},
+ community:{n:'Communities & partners',d:'Show up where your buyers already gather: Slack groups, forums, newsletters, and partners who serve the same customer.',p:['List 10 communities, newsletters or agencies your buyers trust.','Answer questions there for 2 weeks with real help and no links.','Offer one partner a co-hosted webinar, a guest post or a referral deal.'],k:'Signups and intros from each community or partner'},
+ plg:{n:'Product-led loops',d:'Let the product spread itself: shared outputs, team invites and referrals that bring the next user.',p:['Put your brand and a signup link on everything users share or export.','Ask for invites right after the moment of value, not at signup.','Reward referrals with product (more seats, credits), not cash.'],k:'Share of new signups that come from invites'}
+};
+const Q=[
+ {id:'buyer',t:'Who buys your product?',o:[
+  ['solo','Freelancers & solo pros','you sell to individuals','video:3 paidsocial:2 seo:2 plg:2 community:2 outbound:-2 abm:-3'],
+  ['smb','Small businesses (under 50 staff)','your buyers are small businesses','seo:2 ppc:2 video:2 partners:2 community:1 paidsocial:1 abm:-2'],
+  ['mid','Mid-market (50 to 1,000 staff)','you sell to mid-market companies','outbound:2 linkedin:2 ppc:1 seo:1 abm:1 founder:1'],
+  ['ent','Enterprise (1,000+ staff)','you sell to enterprises','abm:4 outbound:2 linkedin:2 founder:1 video:-2 paidsocial:-2 plg:-1']]},
+ {id:'stage',t:'How many paying customers do you have?',o:[
+  ['c0','None yet','you have no paying customers yet','founder:10 community:1 linkedin:1 ppc:-3 paidsocial:-4 seo:-2 abm:-3 partners:-1 plg:-1'],
+  ['c1','1 to 10','you only have a handful of customers','founder:6 community:2 outbound:1 ppc:-1 paidsocial:-3 seo:-1 abm:-1'],
+  ['c2','10 to 100','you have early traction','outbound:1 seo:1 ppc:1 partners:1 community:1 founder:-1'],
+  ['c3','Over 100','you already have a base to scale from','ppc:2 paidsocial:2 seo:1 abm:1 plg:1 founder:-5']]},
+ {id:'acv',t:'What is one customer worth per year?',s:'Your average contract value.',o:[
+  ['xs','Under $500','a customer is worth under $500 a year','plg:3 seo:2 video:2 community:1 outbound:-3 abm:-4 ppc:-4 paidsocial:-3 founder:-1'],
+  ['s','$500 to $5k','a customer is worth $500 to $5k a year','seo:2 ppc:2 video:1 partners:1 linkedin:1 abm:-2'],
+  ['m','$5k to $25k','a customer is worth $5k to $25k a year','outbound:3 linkedin:2 founder:2 ppc:1 abm:1 video:-1 plg:-1'],
+  ['l','Over $25k','a customer is worth over $25k a year','abm:4 outbound:3 founder:2 linkedin:1 plg:-2 paidsocial:-2 video:-2']]},
+ {id:'demand',t:'Do buyers already look for a tool like yours?',o:[
+  ['exist','Yes, they search for it','buyers already search for your category','seo:3 ppc:3 partners:1'],
+  ['latent','They feel the pain but don’t look for a tool','buyers feel the pain but don’t search for a tool','video:3 linkedin:2 outbound:2 paidsocial:2 community:1 ppc:-2'],
+  ['new','No, it’s a new category','you are creating a new category','linkedin:3 video:2 community:2 founder:2 outbound:1 abm:1 seo:-1 ppc:-3']]},
+ {id:'motion',t:'How do customers buy?',o:[
+  ['self','They sign up and pay on their own','customers sign up and pay on their own','plg:3 seo:1 video:1 paidsocial:1 ppc:1 abm:-2'],
+  ['hybrid','Free trial, then sales for bigger plans','you mix self-serve with sales','plg:1 outbound:1 ppc:1'],
+  ['sales','Demo first, then a contract','you sell through demos and contracts','outbound:2 abm:2 founder:1 linkedin:1 plg:-2']]},
+ {id:'size',t:'How many companies could buy it?',o:[
+  ['few','Under 1,000 I could name','your market is under 1,000 nameable accounts','abm:4 outbound:2 community:1 seo:-2 paidsocial:-3 video:-2'],
+  ['k','Thousands','your market is thousands of companies','outbound:2 linkedin:1 ppc:1'],
+  ['huge','Hundreds of thousands or more','your market is very large','seo:2 video:2 paidsocial:2 plg:2 abm:-3']]},
+ {id:'budget',t:'What can you spend per month on ads and tools?',o:[
+  ['b0','Under $1k','your budget is under $1k a month','seo:1 linkedin:2 video:2 community:2 outbound:1 plg:1 ppc:-3 paidsocial:-3 abm:-1'],
+  ['b1','$1k to $5k','your budget is $1k to $5k a month','outbound:1 ppc:1 video:1'],
+  ['b2','$5k to $20k','your budget is $5k to $20k a month','ppc:2 paidsocial:2 abm:1'],
+  ['b3','Over $20k','your budget is over $20k a month','ppc:2 paidsocial:3 abm:2']]},
+ {id:'time',t:'When do you need results?',o:[
+  ['t1','Within 30 days','you need results within 30 days','ppc:3 outbound:3 founder:1 paidsocial:1 seo:-3 linkedin:-1 abm:-3'],
+  ['t3','In about 3 months','you can wait about 3 months','outbound:1 video:1 linkedin:1 partners:1 community:1'],
+  ['t12','I can invest 6 to 12 months','you can invest 6 to 12 months','seo:3 linkedin:1 video:1 plg:1']]},
+ {id:'voice',t:'Will the founder show up in public?',o:[
+  ['cam','Yes, on camera','the founder is happy on camera','video:3 linkedin:1'],
+  ['write','Yes, in writing','the founder likes to write','linkedin:3 seo:1 community:2 video:-1'],
+  ['no','I’d rather not','the founder prefers to stay out of sight','linkedin:-3 video:-2 ppc:1 outbound:1']]},
+ {id:'traits',t:'What is true about your product?',s:'Pick all that apply, or none.',m:1,o:[
+  ['visual','It shows its value on screen in 30 seconds','it shows its value on screen in seconds','video:3 paidsocial:1'],
+  ['plat','It plugs into a platform (Shopify, HubSpot, Slack, Notion…)','it plugs into a platform your buyers use','partners:8'],
+  ['collab','Users invite teammates or share what they make','users invite others or share what they make','plg:7']]},
+ {id:'clear',t:'Can a stranger tell what you do from your homepage headline?',s:'Be honest: read it as if you had never heard of your product.',o:[
+  ['yes','Yes, instantly','',''],
+  ['kinda','Sort of','your message still needs testing','outbound:1 linkedin:1 founder:1 ppc:-2 paidsocial:-2'],
+  ['no','Not really','your message is not clear yet','outbound:1 linkedin:1 founder:2 ppc:-4 paidsocial:-3']]}
+];
+Q.forEach(q=>q.o=q.o.map(([v,l,r,w])=>({v,l,r,w:Object.fromEntries(w.split(' ').filter(Boolean).map(x=>{const[a,b]=x.split(':');return[a,+b]}))})));
+const KEY='ysg-channel-quiz-v2',L='ABCD';
+const $=i=>document.getElementById(i);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const list=xs=>xs.length<2?xs.join(''):xs.slice(0,-1).join(', ')+' and '+xs[xs.length-1];
+const arrow='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12M11 5l5 5-5 5"/></svg>';
+const tick='<svg class="c" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="11" fill="#111"/><path d="M6.5 11.5l3 3 6-6.5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+let S={v:'intro',i:0,a:{}},timer=0;
+
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+
+const MAX={};Object.keys(CH).forEach(k=>MAX[k]=Q.reduce((t,q)=>{const ws=q.o.map(o=>o.w[k]||0);return t+(q.m?ws.filter(w=>w>0).reduce((a,b)=>a+b,0):Math.max(0,...ws))},0)||1);
+const TOP=Object.values(MAX).sort((a,b)=>a-b)[Math.floor(Object.keys(MAX).length/2)]*.8;
+function score(a){
+ const T={},R={};
+ Object.keys(CH).forEach(k=>{T[k]=0;R[k]=[]});
+ Q.forEach(q=>{
+  const v=a[q.id];if(v==null)return;
+  [].concat(v).forEach(val=>{
+   const o=q.o.find(x=>x.v===val);if(!o)return;
+   for(const k in o.w){T[k]+=o.w[k];if(o.r)R[k].push({r:o.r,w:o.w[k]})}
+  });
+ });
+ return Object.keys(CH).map(k=>({k,s:T[k],r:R[k],p:Math.max(0,Math.min(100,Math.round(100*T[k]/TOP))),n:R[k].filter(x=>x.w<0).length})).sort((x,y)=>y.s-x.s||y.s/MAX[y.k]-x.s/MAX[x.k]||x.n-y.n);
+}
+const pos=x=>x.r.filter(y=>y.w>0).sort((p,q)=>q.w-p.w);
+const TRAP=['ppc','paidsocial','seo','linkedin','video','abm','outbound'];
+const PAIR={
+ seo:[['ppc','Bid on the same keywords while your pages climb, and keep only the ones that convert.'],['linkedin','Turn each article into posts so it gets read on day one.'],['community','Share your best pages where buyers ask the question.']],
+ ppc:[['seo','Write pages for the keywords that convert in ads, so you stop paying for them.'],['paidsocial','Retarget ad visitors who did not sign up.'],['outbound','Email the companies that clicked but did not book.']],
+ outbound:[['linkedin','Prospects check your profile after an email: your posts warm them up.'],['abm','Move the accounts that reply into a personal, account-by-account track.'],['founder','Take the first calls yourself and feed what you learn back into the sequence.']],
+ abm:[['outbound','Personal emails and LinkedIn messages are the highest-impact ABM channel.'],['paidsocial','Show ads only to your named accounts, so they see you between touches.'],['linkedin','Post for the buying committee you are working on.']],
+ linkedin:[['outbound','Message the people in your ICP who engage with your posts.'],['video','Recut your best posts as short videos.'],['community','Bring your posts into the groups where buyers talk.']],
+ video:[['linkedin','Post your best clips on LinkedIn too.'],['paidsocial','Put money behind the videos that already work for free.'],['plg','Send viewers to a free tool or trial they can share.']],
+ paidsocial:[['video','Organic videos tell you which creative is worth paying for.'],['ppc','Catch people who search for you after seeing an ad.'],['seo','Build pages for the questions your ads raise.']],
+ partners:[['community','Co-market with partners who serve the same users.'],['seo','Rank for searches like “[platform] + your use case”.'],['plg','Make every install invite the next user.']],
+ plg:[['community','Give power users a place to share templates and help each other.'],['partners','List the product where users already work.'],['video','Show what users make with the product.']],
+ founder:[['outbound','Turn the message that worked in calls into a sequence.'],['linkedin','Post what you learn in calls, and buyers start to come to you.'],['community','Find your next calls where buyers already gather.']],
+ community:[['linkedin','Turn your best answers into posts.'],['partners','Turn the most active groups into partners.'],['founder','Invite the people you help to a call.']]
+};
+function shape(rk){
+ const t=rk[0],top3=rk.slice(0,3).map(x=>x.k);
+ const tempt=k=>TRAP.includes(k)&&(k!=='abm'||['m','l'].includes(S.a.acv)||['mid','ent'].includes(S.a.buyer));
+ const low=[...rk].reverse().find(x=>tempt(x.k)&&!top3.includes(x.k)&&x.n>0)||rk[rk.length-1];
+ const by=Object.fromEntries(rk.map(x=>[x.k,x]));
+ let add=PAIR[t.k].filter(([k])=>k!==low.k&&by[k].s>0).sort((x,y)=>by[y[0]].s-by[x[0]].s).slice(0,2).map(([k,why])=>({k,why}));
+ for(const x of rk.slice(1))if(add.length<2&&x.k!==low.k&&!add.some(y=>y.k===x.k))add.push({k:x.k,why:(pos(x)[0]?cap(pos(x)[0].r)+'.':CH[x.k].d)});
+ return{t,low,add};
+}
+
+function chrome(){document.title=S.v==='res'?'Your channel: '+CH[score(S.a)[0].k].n:'SaaS acquisition channel finder'}
+const logo='<a class="logo" href="https://www.yoursaasgrowth.com/"><i aria-hidden="true"></i>YourSaaSGrowth <small>TOOLS</small></a>';
+
+function intro(){
+ const has=Object.keys(S.a).length;
+ return`<div class="col in">${logo}
+  <h1 class="big">SaaS Channel Finder</h1>
+  <p class="lede">Find the acquisition channel your SaaS should start with. ${Q.length} quick questions, then a 30-day plan.</p>
+  <div class="nav"><button class="btn" id="go">${has?'Continue':'Find my channel'} ${arrow}</button>${has?'<button class="link" id="restart">Start over</button>':''}</div>
+  <div class="facts"><span><b>${Q.length}</b>questions</span><span><b>2 min</b>to finish</span><span><b>${Object.keys(CH).length}</b>channels compared</span></div>
+  <p class="fine">No email needed. Your answers stay in this browser.</p>
+ </div>`;
+}
+
+function question(){
+ const q=Q[S.i],v=S.a[q.id],sel=x=>q.m?(v||[]).includes(x):v===x,n=Q.length;
+ return`<div class="prog in" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="${n}" aria-valuenow="${S.i+1}"><div class="t"><div class="f" style="width:${(S.i+1)/n*100}%"></div></div><span>${S.i+1} / ${n}</span></div>
+ <div class="col in">
+  <h2 class="q" id="qt">${q.t}</h2>${q.s?`<p class="sub">${q.s}</p>`:''}
+  <div class="opts" role="group" aria-labelledby="qt">${q.o.map((o,j)=>`<button type="button" class="opt" data-v="${o.v}" aria-pressed="${sel(o.v)}"><span class="k">${L[j]}</span><span>${o.l}</span>${tick}</button>`).join('')}</div>
+  <div class="nav"><button type="button" class="link" id="back">${S.i?'Back':'Home'}</button>
+  ${q.m||v!=null?`<button type="button" class="btn" id="next">${S.i===n-1?'See my channel':'Next'} ${arrow}</button>`:''}</div>
+  <p class="hint">Tip: press ${L.slice(0,q.o.length).split('').join(', ')} to answer${q.m?', Enter to continue':''}</p>
+ </div>`;
+}
+
+function result(){
+ const a=S.a,rk=score(a),{t,low,add}=shape(rk),c=CH[t.k];
+ const why=pos(t).slice(0,3).map(x=>x.r);
+ const neg=low.r.filter(x=>x.w<0).sort((x,y)=>x.w-y.w).slice(0,2).map(x=>x.r);
+ const C=2*Math.PI*64,wk=['Days 1–7','Days 8–21','Days 22–30'];
+ const warn=a.clear&&a.clear!=='yes'?`<div class="card warn"><h3>First, fix your positioning</h3><p>If a stranger can’t tell what you do from your headline, every channel converts worse. Name your best customer, the old way you replace and one simple promise, and put that in your headline before you buy traffic.</p></div>`:'';
+ const slow=a.time==='t1'&&(a.acv==='l'||a.buyer==='ent')?`<div class="card warn"><h3>30 days buys pipeline, not revenue</h3><p>Deals over $25k or with enterprises usually take 3 to 9 months to close. Judge the first month on meetings booked with the right accounts, not on signed contracts.</p></div>`:'';
+ return`<div class="col res in">${logo}
+  <div class="ring" role="img" aria-label="${t.p}% fit"><svg viewBox="0 0 150 150"><defs><linearGradient id="rg"><stop offset="0" stop-color="#111"/><stop offset="1" stop-color="#111"/></linearGradient></defs><circle cx="75" cy="75" r="64" fill="none" stroke="rgba(17,17,17,.14)" stroke-width="11"/><circle cx="75" cy="75" r="64" fill="none" stroke="url(#rg)" stroke-width="11" stroke-linecap="round" stroke-dasharray="${C*t.p/100} ${C}"/></svg><div><b>${t.p}%</b><small>fit</small></div></div>
+  <p class="kick">Start with</p><h1 class="big">${c.n}</h1><p class="lede">${c.d}</p>
+  <div class="acts"><button class="btn" id="copy">Copy my plan</button><button class="link" id="restart">Retake the quiz</button></div>
+  ${warn}${slow}
+  <div class="card"><h3>Why it fits</h3><p>${why.length?cap(list(why))+'.':'It scores best on your answers.'}</p></div>
+  <div class="card"><h3>Your first 30 days</h3><ol class="days">${c.p.map((x,i)=>`<li><span class="w">${wk[i]}</span><p>${x}</p></li>`).join('')}</ol><div class="kpi"><span>Watch: </span><strong>${c.k}</strong></div></div>
+  <div class="card"><h3>Then add, to feed it</h3><div class="next">${add.map(x=>`<div><strong>${CH[x.k].n}</strong><p>${x.why}</p></div>`).join('')}</div>
+   <p class="avoid">Not now: <strong>${CH[low.k].n}</strong>${neg.length?`, because ${list(neg)}.`:'.'}</p></div>
+  <div class="card"><h3>All ${rk.length} channels</h3><ul class="bars">${rk.map(x=>`<li><div class="h"><span>${CH[x.k].n}</span><span class="p">${x.p}%</span></div><div class="t"><div class="f" style="width:${x.p}%"></div></div></li>`).join('')}</ul>
+   <p class="avoid" style="margin-top:18px">Change an answer:</p><div class="edit">${Q.map((q,i)=>`<button type="button" class="chip" data-i="${i}">${q.t.replace(/\?$/,'')}</button>`).join('')}</div></div>
+  <div class="card sell"><h3>Want this turned into a 90-day plan?</h3><p>YourSaaSGrowth is a one-person, AI-native growth team for B2B SaaS: positioning, conversion, SEO, outreach and paid creative, run end to end.</p>
+   <div class="proof"><span><b>4×</b>revenue for Zembra in 8 months</span><span><b>3×</b>conversion for Pubrella</span><span><b>100k</b>views in month one for SambaLingo, with an AI content engine</span></div>
+   <a class="btn" href="/book">Book a growth call ${arrow}</a></div>
+ </div>`;
+}
+
+function plan(){
+ const rk=score(S.a),{t,low,add}=shape(rk),c=CH[t.k];
+ const l=[`Start with: ${c.n} (${t.p}% fit)`,`Why: ${cap(list(pos(t).slice(0,3).map(x=>x.r)))}.`,'First 30 days:',...c.p.map((x,i)=>`${i+1}. ${x}`),`Watch: ${c.k}`,...add.map(x=>`Then add: ${CH[x.k].n}. ${x.why}`),`Not now: ${CH[low.k].n}`];
+ if(S.a.clear&&S.a.clear!=='yes')l.unshift('First, fix your positioning: a stranger should understand what you do from your headline.');
+ return l.join('\n')+'\n\nSaaS acquisition channel finder by YourSaaSGrowth: yoursaasgrowth.com';
+}
+
+function go(v,i){S.v=v;if(i!=null)S.i=i;save();draw();window.scrollTo({top:0})}
+function next(){S.i<Q.length-1?go('q',S.i+1):go('res')}
+
+function draw(){
+ clearTimeout(timer);
+ $('app').innerHTML=S.v==='q'?question():S.v==='res'?result():intro();
+ chrome();
+ const b=id=>$(id);
+ if(b('go'))b('go').onclick=()=>go('q',Math.min(Object.keys(S.a).length,Q.length-1));
+ if(b('restart'))b('restart').onclick=()=>{S.a={};go('q',0)};
+ if(b('back'))b('back').onclick=()=>S.i?go('q',S.i-1):go('intro');
+ if(b('next'))b('next').onclick=next;
+ if(b('copy'))b('copy').onclick=async e=>{const t=e.currentTarget;try{await navigator.clipboard.writeText(plan());t.textContent='Copied'}catch(x){t.textContent='Copy blocked'}setTimeout(()=>{if(t.isConnected)t.textContent='Copy my plan'},1800)};
+ document.querySelectorAll('.opt').forEach(el=>el.onclick=()=>pick(el.dataset.v));
+ document.querySelectorAll('.chip').forEach(el=>el.onclick=()=>go('q',+el.dataset.i));
+ const f=document.querySelector('.opt[aria-pressed=true]')||document.querySelector('.opt');
+ if(S.v==='q'&&f&&matchMedia('(hover:hover)').matches)f.focus({preventScroll:true});
+ else{const h=document.querySelector('#app h1,#app h2');if(h&&S.v!=='intro'){h.tabIndex=-1;h.focus({preventScroll:true})}}
+}
+
+function pick(v){
+ const q=Q[S.i];
+ if(q.m){const cur=S.a[q.id]||[];S.a[q.id]=cur.includes(v)?cur.filter(x=>x!==v):[...cur,v];save();
+  document.querySelectorAll('.opt').forEach(el=>el.setAttribute('aria-pressed',S.a[q.id].includes(el.dataset.v)));return}
+ S.a[q.id]=v;save();
+ document.querySelectorAll('.opt').forEach(el=>el.setAttribute('aria-pressed',el.dataset.v===v));
+ timer=setTimeout(next,320);
+}
+
+addEventListener('keydown',e=>{
+ if(S.v!=='q'||e.metaKey||e.ctrlKey||e.altKey)return;
+ const q=Q[S.i],k=e.key.toUpperCase();
+ let j=L.indexOf(k);if(j<0&&/^[1-4]$/.test(k))j=+k-1;
+ if(j>=0&&j<q.o.length){e.preventDefault();pick(q.o[j].v)}
+ else if(e.key==='Enter'&&(q.m||S.a[q.id]!=null)){e.preventDefault();next()}
+});
+
+function start(d){
+ let s=d&&d.v?d:null;
+ if(!s){try{s=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){s=null}}
+ if(s&&s.a){S={v:s.v||'intro',i:Math.min(s.i|0,Q.length-1),a:s.a}}
+ if(S.v==='res'&&Object.keys(S.a).length<3)S.v='intro';
+ draw();
+}
+window.claude?.hot?.snapshot(()=>S);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
