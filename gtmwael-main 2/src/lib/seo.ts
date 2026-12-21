@@ -911,7 +911,7 @@ export const seoRoutes: SeoRoute[] = [
   },
   {
     path: "/case-study/growapp",
-    title: "GrowApp Meta Ads Case Study: £30K+ MRR SaaS | YSG",
+    title: "GrowApp Meta Ads Case Study: $30K+ MRR SaaS | YSG",
     description: "How GrowApp was built and scaled as a bootstrapped SaaS product. Founder-led growth, positioning decisions, and the GTM lessons that came from it.",
     type: "case-study",
     priority: 0.6,

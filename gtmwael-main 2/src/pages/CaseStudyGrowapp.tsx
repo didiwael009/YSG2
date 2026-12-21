@@ -1,7 +1,7 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
-import { ArrowLeft, TrendingDown, Target, Zap, Check, Star } from "lucide-react";
+import { ArrowLeft, TrendingDown, Target, Zap, Check } from "lucide-react";
 import { Link } from "react-router-dom";
 import ResponsiveImage from "@/components/ResponsiveImage";
 import growappLogo from "@/assets/growapp-logo.jpeg";
@@ -12,8 +12,6 @@ const CaseStudyGrowapp = () => {
     { name: "Retargeting (Visitors)", status: "Active", statusColor: "text-green-400", results: "—", resultType: "Website lead", reach: "—", frequency: "—", cost: "—", costType: "Per lead" },
     { name: "Lead Gen (Landing Page)", status: "Off", statusColor: "text-muted-foreground", results: "1", resultType: "Website lead", reach: "2,946", frequency: "1.58", cost: "£34.31", costType: "Per lead", highlight: "bad" },
     { name: "Trial Offer (Broad)", status: "Off", statusColor: "text-muted-foreground", results: "10", resultType: "Website leads", reach: "2,905", frequency: "1.52", cost: "£3.47", costType: "Per lead", highlight: "good" },
-    { name: "New Year Push (Warm)", status: "Off", statusColor: "text-muted-foreground", results: "115", resultType: "Landing page views", reach: "10,654", frequency: "1.01", cost: "£0.32", costType: "Per landing page view", highlight: "good" },
-    { name: "Founder Audience (Interest)", status: "Off", statusColor: "text-muted-foreground", results: "317", resultType: "Landing page views", reach: "13,590", frequency: "1.58", cost: "£0.22", costType: "Per landing page view", highlight: "good" },
     { name: "Lookalike (Customers)", status: "Off", statusColor: "text-muted-foreground", results: "—", resultType: "Landing page view", reach: "—", frequency: "—", cost: "—", costType: "Per landing page view" },
     { name: "Weekday Trial (Test)", status: "Completed", statusColor: "text-blue-400", results: "10", resultType: "Website leads", reach: "6,581", frequency: "1.47", cost: "£7.00", costType: "Per lead", highlight: "good" },
   ];
@@ -99,7 +97,7 @@ const CaseStudyGrowapp = () => {
               </div>
               <div>
                 <p className="text-lg font-semibold text-foreground">Multi-stage funnel optimization</p>
-                <p className="text-muted-foreground">Warm traffic re-engagement at £0.20–£0.32 per landing page view</p>
+                <p className="text-muted-foreground">Warm, prospecting and test campaigns kept separate, each with its own goal</p>
               </div>
             </div>
           </div>
@@ -221,7 +219,7 @@ const CaseStudyGrowapp = () => {
               <div className="bg-background border border-border rounded-xl p-5">
                 <div className="w-3 h-3 bg-orange-500 rounded-full mb-3" />
                 <h4 className="font-semibold mb-2">Warm</h4>
-                <p className="text-sm text-muted-foreground">Retargeting past visitors at £0.20–£0.32 per LP view</p>
+                <p className="text-sm text-muted-foreground">Retargeting past visitors, kept apart from cold prospecting</p>
               </div>
               <div className="bg-background border border-border rounded-xl p-5">
                 <div className="w-3 h-3 bg-blue-500 rounded-full mb-3" />
@@ -330,37 +328,6 @@ const CaseStudyGrowapp = () => {
               </a>
             </Button>
           </div>
-        </div>
-      </section>
-
-      {/* Client Review */}
-      <section className="py-16 px-4 bg-card/50">
-        <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-8">
-            <div className="flex justify-center gap-1 mb-4">
-              {[1, 2, 3, 4, 5].map((star) => (
-                <Star key={star} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
-              ))}
-            </div>
-          </div>
-          
-          <blockquote className="text-center">
-            <p className="text-xl md:text-2xl text-foreground mb-6 leading-relaxed">
-              "Wael turned our Meta Ads around completely. We went from burning budget on £30+ leads to getting qualified trials at £3–£7. The sales team finally has enough pipeline to work with."
-            </p>
-            <footer className="flex items-center justify-center gap-4">
-              <ResponsiveImage
-                src={growappLogo} 
-                alt="Growapp" 
-                sizes="48px"
-                className="w-12 h-12 rounded-full object-cover"
-              />
-              <div className="text-left">
-                <cite className="not-italic font-semibold text-foreground">Growapp Team</cite>
-                <p className="text-sm text-muted-foreground">SaaS B2B</p>
-              </div>
-            </footer>
-          </blockquote>
         </div>
       </section>
 

@@ -26,6 +26,21 @@
         "--strictPort"
       ],
       "port": 8081
+    },
+    {
+      "name": "preview-4173",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "gtmwael-main 2",
+        "run",
+        "preview",
+        "--",
+        "--port",
+        "4173",
+        "--strictPort"
+      ],
+      "port": 4173
     }
   ]
 }

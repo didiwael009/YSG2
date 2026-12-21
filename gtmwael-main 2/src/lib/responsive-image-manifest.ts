@@ -76,6 +76,23 @@ export const responsiveImageManifest = {
       }
     ]
   },
+  "casestudy-sambalingo": {
+    "width": 640,
+    "height": 400,
+    "originalBytes": 32836,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/casestudy-sambalingo-320.webp",
+        "bytes": 8758
+      },
+      {
+        "width": 640,
+        "src": "/responsive/casestudy-sambalingo-640.webp",
+        "bytes": 22510
+      }
+    ]
+  },
   "cm-clarrio-1": {
     "width": 1024,
     "height": 1024,
@@ -315,6 +332,54 @@ export const responsiveImageManifest = {
         "width": 1024,
         "src": "/responsive/content-automation-reference-1024.webp",
         "bytes": 36920
+      }
+    ]
+  },
+  "content-sample-post-ar": {
+    "width": 360,
+    "height": 450,
+    "originalBytes": 27134,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/content-sample-post-ar-320.webp",
+        "bytes": 16812
+      }
+    ]
+  },
+  "content-sample-post-fr": {
+    "width": 360,
+    "height": 450,
+    "originalBytes": 26676,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/content-sample-post-fr-320.webp",
+        "bytes": 13790
+      }
+    ]
+  },
+  "content-sample-song": {
+    "width": 480,
+    "height": 640,
+    "originalBytes": 29436,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/content-sample-song-320.webp",
+        "bytes": 12858
+      }
+    ]
+  },
+  "content-sample-video": {
+    "width": 480,
+    "height": 640,
+    "originalBytes": 21922,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/content-sample-video-320.webp",
+        "bytes": 9544
       }
     ]
   },
@@ -593,6 +658,64 @@ export const responsiveImageManifest = {
         "width": 1024,
         "src": "/responsive/meta-ads-dashboard-1024.webp",
         "bytes": 26440
+      }
+    ]
+  },
+  "pipeline-cover-ar": {
+    "width": 360,
+    "height": 450,
+    "originalBytes": 24900,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/pipeline-cover-ar-320.webp",
+        "bytes": 14864
+      }
+    ]
+  },
+  "pipeline-cover-fr": {
+    "width": 360,
+    "height": 450,
+    "originalBytes": 20244,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/pipeline-cover-fr-320.webp",
+        "bytes": 11798
+      }
+    ]
+  },
+  "pipeline-qa": {
+    "width": 640,
+    "height": 400,
+    "originalBytes": 36986,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/pipeline-qa-320.webp",
+        "bytes": 9294
+      },
+      {
+        "width": 640,
+        "src": "/responsive/pipeline-qa-640.webp",
+        "bytes": 26872
+      }
+    ]
+  },
+  "pipeline-shortlist": {
+    "width": 640,
+    "height": 400,
+    "originalBytes": 19376,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/pipeline-shortlist-320.webp",
+        "bytes": 5668
+      },
+      {
+        "width": 640,
+        "src": "/responsive/pipeline-shortlist-640.webp",
+        "bytes": 15098
       }
     ]
   },
@@ -1051,6 +1174,246 @@ export const responsiveImageManifest = {
       }
     ]
   },
+  "f05": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 76154,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/f05-320.webp",
+        "bytes": 13468
+      }
+    ]
+  },
+  "f06": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 47124,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/f06-320.webp",
+        "bytes": 9832
+      }
+    ]
+  },
+  "t00": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 81476,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t00-320.webp",
+        "bytes": 13822
+      }
+    ]
+  },
+  "t01": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 37090,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t01-320.webp",
+        "bytes": 6074
+      }
+    ]
+  },
+  "t02": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 36325,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t02-320.webp",
+        "bytes": 8504
+      }
+    ]
+  },
+  "t03": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 24701,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t03-320.webp",
+        "bytes": 5700
+      }
+    ]
+  },
+  "t04": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 16542,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t04-320.webp",
+        "bytes": 3424
+      }
+    ]
+  },
+  "t05": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 20227,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t05-320.webp",
+        "bytes": 4260
+      }
+    ]
+  },
+  "t06": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 40435,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t06-320.webp",
+        "bytes": 10256
+      }
+    ]
+  },
+  "t07": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 23265,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t07-320.webp",
+        "bytes": 5128
+      }
+    ]
+  },
+  "t08": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 36586,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t08-320.webp",
+        "bytes": 8330
+      }
+    ]
+  },
+  "t09": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 22696,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t09-320.webp",
+        "bytes": 4856
+      }
+    ]
+  },
+  "t10": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 46888,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t10-320.webp",
+        "bytes": 11404
+      }
+    ]
+  },
+  "t11": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 25644,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t11-320.webp",
+        "bytes": 2958
+      }
+    ]
+  },
+  "t12": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 51879,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t12-320.webp",
+        "bytes": 12372
+      }
+    ]
+  },
+  "t13": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 22305,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t13-320.webp",
+        "bytes": 5142
+      }
+    ]
+  },
+  "t14": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 30872,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t14-320.webp",
+        "bytes": 6568
+      }
+    ]
+  },
+  "t15": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 16392,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t15-320.webp",
+        "bytes": 3180
+      }
+    ]
+  },
+  "t16": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 27663,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t16-320.webp",
+        "bytes": 6064
+      }
+    ]
+  },
+  "t17": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 76390,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/t17-320.webp",
+        "bytes": 19908
+      }
+    ]
+  },
   "ai-blog-writing-skills-benchmark": {
     "width": 1200,
     "height": 630,
@@ -1073,6 +1436,273 @@ export const responsiveImageManifest = {
       }
     ]
   },
+  "ai-written-readmes": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 106518,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/ai-written-readmes-320.webp",
+        "bytes": 6942
+      },
+      {
+        "width": 640,
+        "src": "/responsive/ai-written-readmes-640.webp",
+        "bytes": 22082
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/ai-written-readmes-1024.webp",
+        "bytes": 42698
+      }
+    ]
+  },
+  "claude-code-email-user-agent": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 31662,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/claude-code-email-user-agent-320.webp",
+        "bytes": 2376
+      },
+      {
+        "width": 640,
+        "src": "/responsive/claude-code-email-user-agent-640.webp",
+        "bytes": 5234
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/claude-code-email-user-agent-1024.webp",
+        "bytes": 8966
+      }
+    ]
+  },
+  "gpt-6-cyber-linux-patches": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 79170,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/gpt-6-cyber-linux-patches-320.webp",
+        "bytes": 4690
+      },
+      {
+        "width": 640,
+        "src": "/responsive/gpt-6-cyber-linux-patches-640.webp",
+        "bytes": 13856
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/gpt-6-cyber-linux-patches-1024.webp",
+        "bytes": 26728
+      }
+    ]
+  },
+  "open-source-vs-saas": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 30390,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/open-source-vs-saas-320.webp",
+        "bytes": 3348
+      },
+      {
+        "width": 640,
+        "src": "/responsive/open-source-vs-saas-640.webp",
+        "bytes": 7606
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/open-source-vs-saas-1024.webp",
+        "bytes": 12766
+      }
+    ]
+  },
+  "opus-5-5-regression": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 46176,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/opus-5-5-regression-320.webp",
+        "bytes": 4196
+      },
+      {
+        "width": 640,
+        "src": "/responsive/opus-5-5-regression-640.webp",
+        "bytes": 9752
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/opus-5-5-regression-1024.webp",
+        "bytes": 17300
+      }
+    ]
+  },
+  "video-01": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 81165,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-01-320.webp",
+        "bytes": 16548
+      }
+    ]
+  },
+  "video-02": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 60548,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-02-320.webp",
+        "bytes": 12480
+      }
+    ]
+  },
+  "video-03": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 78619,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-03-320.webp",
+        "bytes": 14934
+      }
+    ]
+  },
+  "video-04": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 58705,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-04-320.webp",
+        "bytes": 12642
+      }
+    ]
+  },
+  "video-05": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 88064,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-05-320.webp",
+        "bytes": 21448
+      }
+    ]
+  },
+  "video-06": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 79877,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-06-320.webp",
+        "bytes": 17798
+      }
+    ]
+  },
+  "video-07": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 27361,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-07-320.webp",
+        "bytes": 6000
+      }
+    ]
+  },
+  "video-08": {
+    "width": 540,
+    "height": 960,
+    "originalBytes": 73456,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/video-08-320.webp",
+        "bytes": 15926
+      }
+    ]
+  },
+  "ai-video-script-skills-benchmark": {
+    "width": 960,
+    "height": 960,
+    "originalBytes": 48740,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/ai-video-script-skills-benchmark-320.webp",
+        "bytes": 7156
+      },
+      {
+        "width": 640,
+        "src": "/responsive/ai-video-script-skills-benchmark-640.webp",
+        "bytes": 16704
+      }
+    ]
+  },
+  "ai-video-script-skills-luck": {
+    "width": 1500,
+    "height": 540,
+    "originalBytes": 27480,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/ai-video-script-skills-luck-320.webp",
+        "bytes": 2404
+      },
+      {
+        "width": 640,
+        "src": "/responsive/ai-video-script-skills-luck-640.webp",
+        "bytes": 6866
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/ai-video-script-skills-luck-1024.webp",
+        "bytes": 11626
+      }
+    ]
+  },
+  "ai-video-script-skills-three-trials": {
+    "width": 1500,
+    "height": 840,
+    "originalBytes": 45914,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/ai-video-script-skills-three-trials-320.webp",
+        "bytes": 4114
+      },
+      {
+        "width": 640,
+        "src": "/responsive/ai-video-script-skills-three-trials-640.webp",
+        "bytes": 11176
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/ai-video-script-skills-three-trials-1024.webp",
+        "bytes": 19908
+      }
+    ]
+  },
   "b2b-saas-marketing-strategy-framework-wael-aouididi": {
     "width": 1376,
     "height": 768,
@@ -1092,6 +1722,28 @@ export const responsiveImageManifest = {
         "width": 1024,
         "src": "/responsive/b2b-saas-marketing-strategy-framework-wael-aouididi-1024.webp",
         "bytes": 14648
+      }
+    ]
+  },
+  "claude-connector-customer-acquisition": {
+    "width": 1376,
+    "height": 768,
+    "originalBytes": 41176,
+    "variants": [
+      {
+        "width": 320,
+        "src": "/responsive/claude-connector-customer-acquisition-320.webp",
+        "bytes": 4228
+      },
+      {
+        "width": 640,
+        "src": "/responsive/claude-connector-customer-acquisition-640.webp",
+        "bytes": 9676
+      },
+      {
+        "width": 1024,
+        "src": "/responsive/claude-connector-customer-acquisition-1024.webp",
+        "bytes": 15820
       }
     ]
   },
@@ -1140,24 +1792,24 @@ export const responsiveImageManifest = {
     ]
   },
   "2019-01": {
-    "width": 1455,
-    "height": 8015,
-    "originalBytes": 372274,
+    "width": 1440,
+    "height": 7679,
+    "originalBytes": 389288,
     "variants": [
       {
         "width": 320,
         "src": "/responsive/2019-01-320.webp",
-        "bytes": 24736
+        "bytes": 27082
       },
       {
         "width": 640,
         "src": "/responsive/2019-01-640.webp",
-        "bytes": 70810
+        "bytes": 78684
       },
       {
         "width": 1024,
         "src": "/responsive/2019-01-1024.webp",
-        "bytes": 121564
+        "bytes": 127402
       }
     ]
   },
@@ -1404,24 +2056,24 @@ export const responsiveImageManifest = {
     ]
   },
   "2023-07": {
-    "width": 1452,
-    "height": 16000,
-    "originalBytes": 726528,
+    "width": 1440,
+    "height": 10531,
+    "originalBytes": 558594,
     "variants": [
       {
         "width": 320,
         "src": "/responsive/2023-07-320.webp",
-        "bytes": 39726
+        "bytes": 37978
       },
       {
         "width": 640,
         "src": "/responsive/2023-07-640.webp",
-        "bytes": 117068
+        "bytes": 112288
       },
       {
         "width": 1024,
         "src": "/responsive/2023-07-1024.webp",
-        "bytes": 222918
+        "bytes": 184526
       }
     ]
   },
@@ -1889,23 +2541,23 @@ export const responsiveImageManifest = {
   },
   "2016-07": {
     "width": 1440,
-    "height": 1503,
-    "originalBytes": 92354,
+    "height": 1443,
+    "originalBytes": 77300,
     "variants": [
       {
         "width": 320,
         "src": "/responsive/2016-07-320.webp",
-        "bytes": 5684
+        "bytes": 3914
       },
       {
         "width": 640,
         "src": "/responsive/2016-07-640.webp",
-        "bytes": 19990
+        "bytes": 15314
       },
       {
         "width": 1024,
         "src": "/responsive/2016-07-1024.webp",
-        "bytes": 39222
+        "bytes": 30590
       }
     ]
   },
