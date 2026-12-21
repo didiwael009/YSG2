@@ -26,13 +26,13 @@ export const mailerlite: CroTeardownPost = {
   h1: "MailerLite Homepage Teardown: From Single Email Tool to 5-Product Suite",
   metaTitle: "MailerLite Teardown: From Email Tool to 5-Product Suite",
   description: "MailerLite grew from a single email tool to a five-product suite, using 'Keeping it Lite' as an anti-complexity promise against Mailchimp.",
-  excerpt: "Over 11 years, MailerLite turned its homepage from a single-product email pitch into a five-product platform headline — \"Create email marketing automations landing pages signup forms websites your audience will love\" — while keeping \"Lite\" in the brand and adding a section called \"Keeping it Lite\" to pre-empt the obvious objection. This teardown walks through what changed in the navigation, CTAs, and headings between 2015 and 2026, and what the pattern means if you're running a simple tool that's quietly becoming a suite.",
+  excerpt: "Over 11 years, MailerLite turned its homepage from a single-product email pitch into a five-product platform headline, \"Create email marketing automations landing pages signup forms websites your audience will love\", while keeping \"Lite\" in the brand and adding a section called \"Keeping it Lite\" to pre-empt the obvious objection. This teardown walks through what changed in the navigation, CTAs, and headings between 2015 and 2026, and what the pattern means if you're running a simple tool that's quietly becoming a suite.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-27",
   readTime: "7 min read",
   featuredImage: "/cro-teardowns/mailerlite/selected/2015-07.webp",
-  featuredImageAlt: "MailerLite Jul 2015 homepage — early product-led messaging",
+  featuredImageAlt: "MailerLite Jul 2015 homepage: early product-led messaging",
   fromLabel: "Jul 2015",
   toLabel: "Jan 2026",
   snapshots: [
@@ -84,7 +84,7 @@ export const mailerlite: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Send Beautiful Emails",
       after: "Create email marketing automations landing pages signup forms websites your audience will love",
-      note: "This change can be read as a deliberate update to the primary value proposition frame. No confirmed strategy is implied.",
+      note: "This change can be read as a deliberate update to the primary value proposition frame.",
     },
   ],
   h2Added: [
@@ -99,8 +99,6 @@ export const mailerlite: CroTeardownPost = {
     "Watch demo",
     "Read more stories",
     "Explore all templates",
-    "Nutt Labs",
-    "Notion VIP",
     "All integrations",
     "Landing pages",
     "Preview template",
@@ -123,10 +121,9 @@ export const mailerlite: CroTeardownPost = {
       label: "Jan 2019 — mid-transition",
       period: "Jan 2019",
       screenshotPath: "/cro-teardowns/mailerlite/selected/2019-01.webp",
-      heading: "Mid-period: signs of a structural shift",
+      heading: "Mid-period: screenshot only",
       annotations: [
-        "Visual similarity to the previous snapshot: unknown — a moderate visual change.",
-        "Changes across this period appear incremental rather than a single redesign event.",
+        "The archive kept the screenshot for this snapshot but not the page text, so no text changes are recorded here.",
       ],
     },
     {
@@ -136,7 +133,7 @@ export const mailerlite: CroTeardownPost = {
       screenshotPath: "/cro-teardowns/mailerlite/selected/2026-01.webp",
       heading: "Today: updated positioning",
       annotations: [
-        "H1 now reads: \"Create email marketing automations landing pages signup forms websites your audience will love\" — updated value proposition.",
+        "H1 now reads: \"Create email marketing automations landing pages signup forms websites your audience will love\", an updated value proposition.",
         "New section headings include: \"You're in good company\", \"Customer support is always here to help you\", \"Templates that work\".",
       ],
     },
@@ -144,17 +141,17 @@ export const mailerlite: CroTeardownPost = {
   lessonCards: [
     {
       title: "Name your buyer in the nav, not just your product",
-      body: "MailerLite added **\"Solopreneurs\"** and **\"Small business\"** as navigation items — audience segments sitting alongside product categories. This signals that who you serve can be as navigable as what you sell. If your product serves two distinct buyer types, an audience-segment nav item may reduce the time a visitor spends searching for their use case.",
+      body: "MailerLite added **\"Solopreneurs\"** and **\"Small business\"** as navigation items: audience segments sitting alongside product categories. This signals that who you serve can be as navigable as what you sell. If your product serves two distinct buyer types, an audience-segment nav item may reduce the time a visitor spends searching for their use case.",
       tag: "Navigation",
     },
     {
       title: "Pre-empt the complexity objection with a named section",
-      body: "As MailerLite's H1 expanded to list five products, the page added a section heading: **\"Keeping it Lite.\"** This is an on-page objection response — addressing \"is this still simple?\" before the visitor has to ask. When your product expands, adding a named section that explicitly restates your core promise may retain buyers who chose you for simplicity.",
+      body: "As MailerLite's H1 expanded to list five products, the page added a section heading: **\"Keeping it Lite.\"** This is an on-page objection response: it addresses \"is this still simple?\" before the visitor has to ask. When your product expands, adding a named section that explicitly restates your core promise may retain buyers who chose you for simplicity.",
       tag: "Messaging",
     },
     {
       title: "A five-product H1 works only when the brand already has trust",
-      body: "MailerLite's current H1 lists five categories: **\"email marketing automations landing pages signup forms websites.\"** This breadth claim works because the brand is recognized. For a newer product, listing five capabilities in the H1 before establishing a primary use case likely dilutes the message. Breadth signals platform maturity — use it only when visitors already know your name.",
+      body: "MailerLite's current H1 lists five categories: **\"email marketing automations landing pages signup forms websites.\"** This breadth claim works because the brand is recognized. For a newer product, listing five capabilities in the H1 before establishing a primary use case likely dilutes the message. Breadth signals platform maturity. Use it only when visitors already know your name.",
       tag: "Positioning",
     },
     {
@@ -206,7 +203,7 @@ export const mailerlite: CroTeardownPost = {
     {
       label: "Landing pages",
       title: "Landing page optimization best practices 2026",
-      description: "From proof structure to CTA friction — the patterns that move the needle on SaaS landing pages.",
+      description: "From proof structure to CTA friction: the patterns that move the needle on SaaS landing pages.",
       href: "/blog/landing-page-optimization-best-practices-2026",
     },
     {
@@ -218,13 +215,13 @@ export const mailerlite: CroTeardownPost = {
     {
       label: "SaaS CRO",
       title: "SaaS traffic but no signups? Here's why",
-      description: "Traffic without conversions is a messaging problem, not a traffic problem.",
+      description: "Traffic without conversions is often a messaging problem.",
       href: "/blog/saas-traffic-but-no-signups",
     },
   ],
-  heroTitle: "MailerLite Added Five Products and Kept Calling Itself 'Lite' — Here's What the Homepage Shows",
-  businessContext: "## The business context behind MailerLite's redesign\n\nMailerLite launched around 2010 as a deliberately simpler, cheaper alternative to Mailchimp. The name was the product promise: lighter tooling, faster setup, and a free tier that let small businesses and bloggers start without a credit card. The email marketing category in 2010–2015 rewarded exactly this positioning — most competitors had grown bloated chasing enterprise.\n\nBetween 2017 and 2022, MailerLite added landing pages, a website builder, automations, digital product sales, and paid newsletter subscriptions. The homepage reflects this: the H1 now lists five product categories, and the navigation adds \"Solopreneurs\" as an explicit audience segment. These moves are consistent with a deliberate pivot toward the creator economy — independent creators who need to build an audience and monetize it without switching between five different tools.\n\nThe broader industry shift is the bifurcation of email marketing into two tracks: enterprise automation (HubSpot, Klaviyo) and creator monetization (Kit, Beehiiv, Ghost). MailerLite's \"Keeping it Lite\" section heading suggests it chose the second track and knew the risk: adding five products while keeping \"Lite\" in the brand requires the product to actually stay simple to use. For SaaS teams in adjacent categories, the question is not whether to add features but which track to commit to — the homepage must reflect that choice clearly.",
-  quickAnswer: "MailerLite's biggest homepage change between 2015 and 2026 was rewriting its H1 from a single-product email pitch into a five-category platform headline: **\"Create email marketing automations landing pages signup forms websites your audience will love.\"** The page now speaks to solopreneurs and independent creators who already know they need a full marketing suite — not first-time email tool buyers. If your brand name signals simplicity but your H1 lists five products, you need a named section on the page that pre-empts the complexity objection — or you will lose the buyers who chose you for being simple.",
+  heroTitle: "MailerLite Added Five Products and Kept Calling Itself 'Lite': Here's What the Homepage Shows",
+  businessContext: "## The business context behind MailerLite's redesign\n\nMailerLite launched around 2010 as a deliberately simpler, cheaper alternative to Mailchimp. The name was the product promise: lighter tooling, faster setup, and a free tier that let small businesses and bloggers start without a credit card. The email marketing category in 2010–2015 rewarded exactly this positioning, as most competitors had grown bloated chasing enterprise.\n\nBetween 2017 and 2022, MailerLite added landing pages, a website builder, automations, digital product sales, and paid newsletter subscriptions. The homepage reflects this: the H1 now lists five product categories, and the navigation adds \"Solopreneurs\" as an explicit audience segment. These moves are consistent with a deliberate pivot toward the creator economy: independent creators who need to build an audience and monetize it without switching between five different tools.\n\nThe broader industry shift is the bifurcation of email marketing into two tracks: enterprise automation (HubSpot, Klaviyo) and creator monetization (Kit, Beehiiv, Ghost). MailerLite's \"Keeping it Lite\" section heading suggests it chose the second track and knew the risk: adding five products while keeping \"Lite\" in the brand requires the product to actually stay simple to use. For SaaS teams in adjacent categories, the real question is which track to commit to. The homepage must reflect that choice clearly.",
+  quickAnswer: "MailerLite's biggest homepage change between 2015 and 2026 was rewriting its H1 from a single-product email pitch into a five-category platform headline: **\"Create email marketing automations landing pages signup forms websites your audience will love.\"** The page now speaks to solopreneurs and independent creators who already know they need a full marketing suite. If your brand name signals simplicity but your H1 lists five products, a named section on the page that pre-empts the complexity objection helps keep the buyers who chose you for being simple.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",

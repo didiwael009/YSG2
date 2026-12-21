@@ -278,16 +278,17 @@ function buildAnalysisBlocks(pack: EvidencePack): AnalysisBlock[] {
   if (pack.midTransitionSnapshot) {
     const mt = pack.midTransitionSnapshot;
     const mtText = pack.midTransitionText;
-    const simScore = mt.similarityToPrev != null
-      ? `${(mt.similarityToPrev * 100).toFixed(1)}%`
-      : 'unknown';
+    // No score → no similarity line (an "unknown" score must not be described as a change).
+    const sim = mt.similarityToPrev;
+    const simLabel = sim == null ? null
+      : sim < 0.70 ? 'a major redesign.'
+      : sim < 0.90 ? 'a large layout change.'
+      : sim < 0.95 ? 'a moderate visual change.'
+      : 'a small visual change.';
 
-    const midAnnotations: string[] = [
-      `Visual similarity to the previous snapshot: ${simScore} — ` +
-      (mt.similarityToPrev != null && mt.similarityToPrev < 0.90
-        ? 'one of the larger layout changes in the dataset.'
-        : 'a moderate visual change.'),
-    ];
+    const midAnnotations: string[] = sim != null && simLabel
+      ? [`Visual similarity to the previous snapshot: ${(sim * 100).toFixed(1)}% — ${simLabel}`]
+      : [];
 
     if (mtText) {
       const mtH1 = cleanBodyText(mtText.h1?.[0]?.trim() ?? '') || undefined;

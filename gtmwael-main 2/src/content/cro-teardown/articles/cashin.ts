@@ -119,7 +119,7 @@ export const cashin: CroTeardownPost = {
       screenshotPath: "/cro-teardowns/cashin/selected/2025-07.webp",
       heading: "Mid-period: signs of a structural shift",
       annotations: [
-        "Visual similarity to the previous snapshot: 86.3% — one of the larger layout changes in the dataset.",
+        "Visual similarity to the previous snapshot: 86.3% — a large layout change.",
         "New section headings appearing: \"أتمتة محطات الوقود من الخزان الى المصرف\", \"استكشف الخدمات\".",
         "Changes across this period appear incremental rather than a single redesign event.",
       ],

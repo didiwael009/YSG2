@@ -102,7 +102,14 @@ const TeardownLayout = ({ post }: { post: CroTeardownPost }) => {
                       Biggest visible changes
                     </h2>
                     <p className="text-[15px] leading-[1.6] text-[#5b5468]">
-                      Three moments that capture the arc of the evolution.
+                      {(() => {
+                        const n = post.analysisBlocks.length;
+                        const words = ["Zero", "One", "Two", "Three", "Four", "Five", "Six"];
+                        const count = words[n] ?? String(n);
+                        return n === 1
+                          ? "One moment that captures the arc of the evolution."
+                          : `${count} moments that capture the arc of the evolution.`;
+                      })()}
                     </p>
                   </div>
                   {post.analysisBlocks.map((block) => (

@@ -25,14 +25,14 @@ export const unbounce: CroTeardownPost = {
   title: "Unbounce Teardown: From ROI Tool to CRO Platform",
   h1: "Unbounce Homepage Teardown: From Ad-ROI Tool to Multi-Product CRO Platform",
   metaTitle: "Unbounce Teardown: From ROI Tool to CRO Platform",
-  description: "Unbounce moved from 'Convert More Leads from Your Ad Spend' to a structured CRO platform with AI Copywriting and Smart Traffic — a full PLG pivot.",
-  excerpt: "Unbounce removed the words \"ad spend\" from its main headline — and replaced a seven-word outcome with a four-word platform promise. The old headline read \"Convert More Leads and Sales From Your Ad Spend.\" The new one reads \"Launch faster. Convert more.\" That single change signals a deliberate break from one specific type of buyer — the performance marketer optimising paid ads — toward a broader audience evaluating a full conversion platform. By the end of this teardown, you will know exactly when that kind of headline swap makes sense for your own homepage, and when it puts your traffic at risk.",
+  description: "Unbounce moved from 'Convert More Leads and Sales From Your Ad Spend' to a structured CRO platform with AI Copywriting and Smart Traffic.",
+  excerpt: "Unbounce removed the words \"ad spend\" from its main headline and replaced a nine-word outcome with a four-word platform promise. The old headline read \"Convert More Leads and Sales From Your Ad Spend.\" The new one reads \"Launch faster. Convert more.\" That single change signals a deliberate break from one specific type of buyer, the performance marketer optimising paid ads, toward a broader audience evaluating a full conversion platform. By the end of this teardown, you will know exactly when that kind of headline swap makes sense for your own homepage, and when it puts your traffic at risk.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-12",
   readTime: "9 min read",
   featuredImage: "/cro-teardowns/unbounce/selected/2019-01.webp",
-  featuredImageAlt: "Unbounce Jan 2019 homepage — 'Convert More Leads and Sales From Your Ad Spend'",
+  featuredImageAlt: "Unbounce Jan 2019 homepage: 'Convert More Leads and Sales From Your Ad Spend'",
   fromLabel: "Jan 2019",
   toLabel: "Jun 2026",
   snapshots: [
@@ -105,7 +105,7 @@ export const unbounce: CroTeardownPost = {
     },
     {
       label: "Section headings",
-      value: "10 added · 4 removed",
+      value: "9 added · 4 removed",
       note: "Major content architecture overhaul",
     },
     {
@@ -119,7 +119,7 @@ export const unbounce: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Convert More Leads and Sales From Your Ad Spend",
       after: "Launch faster. Convert more.",
-      note: "This change can be read as a deliberate update to the primary value proposition frame. No confirmed strategy is implied.",
+      note: "This change can be read as a deliberate update to the primary value proposition frame.",
     },
     {
       element: "Meta description",
@@ -143,10 +143,9 @@ export const unbounce: CroTeardownPost = {
     "Scale your marketing without limits",
     "Build, test, and optimize landing pages—all in one platform",
     "We’re with you all the way",
-    "Privacy Preference Center",
   ],
   h2Removed: [
-    "See How You Can Lower Cost-Per-Lead By Over 70%With Landing Pages",
+    "See How You Can Lower Cost-Per-Lead By Over 70% With Landing Pages",
     "Over 15,000 brands drive value with Unbounce.",
     "Mobile-responsive landing page, popup, and sticky bar templates",
     "Want to improve your conversions? Get started now with a 30-day trial!",
@@ -174,37 +173,37 @@ export const unbounce: CroTeardownPost = {
   analysisBlocks: [
     {
       id: "analysis-2019-01",
-      label: "Jan 2019 — original state",
+      label: "Jan 2019: original state",
       period: "Jan 2019",
       screenshotPath: "/cro-teardowns/unbounce/selected/2019-01.webp",
       heading: "The original: product-led messaging",
       annotations: [
-        "H1 opens with: \"Convert More Leads and Sales From Your Ad Spend\" — direct product statement.",
-        "Visible section headings include: \"See How You Can Lower Cost-Per-Lead By Over 70%With Landing Pages\", \"Over 15,000 brands drive value with Unbounce.\", \"Mobile-responsive landing page, popup, and sticky bar templates\".",
-        "Navigation includes: \"Log In\", \"Preview the Builder\", \"en\", \"de\" — product category framing.",
-        "Section headings later removed include: \"See How You Can Lower Cost-Per-Lead By Over 70%With Landing Pages\" and \"Over 15,000 brands drive value with Unbounce.\".",
+        "H1 opens with: \"Convert More Leads and Sales From Your Ad Spend\", a direct product statement.",
+        "Visible section headings include: \"See How You Can Lower Cost-Per-Lead By Over 70% With Landing Pages\", \"Over 15,000 brands drive value with Unbounce.\", \"Mobile-responsive landing page, popup, and sticky bar templates\".",
+        "Navigation includes: \"Log In\", \"Preview the Builder\".",
+        "Section headings later removed include: \"See How You Can Lower Cost-Per-Lead By Over 70% With Landing Pages\" and \"Over 15,000 brands drive value with Unbounce.\".",
       ],
     },
     {
       id: "analysis-2024-10",
-      label: "Oct 2024 — mid-transition",
+      label: "Oct 2024: mid-transition",
       period: "Oct 2024",
       screenshotPath: "/cro-teardowns/unbounce/selected/2024-10.webp",
       heading: "Mid-period: signs of a structural shift",
       annotations: [
-        "Visual similarity to the previous snapshot: 94.6% — a moderate visual change.",
+        "Visual similarity to the previous snapshot: 94.6%, a moderate visual change.",
         "New section headings appearing: \"Launch faster. Convert more.\", \"Convert more customers with one platform\".",
-        "Changes across this period appear incremental rather than a single redesign event.",
+        "Changes across this period appear incremental.",
       ],
     },
     {
       id: "analysis-current",
-      label: "Jun 2026 — current state",
+      label: "Jun 2026: current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/unbounce/selected/current-live.webp",
       heading: "Today: updated positioning",
       annotations: [
-        "H1 now reads: \"Launch faster. Convert more.\" — updated value proposition.",
+        "H1 now reads: \"Launch faster. Convert more.\", an updated value proposition.",
         "New section headings include: \"Convert more customers with one platform\", \"Launch tailored pages in a few clicks\", \"Everything you need to A/B test in one place\".",
         "CTAs no longer present include: \"Learn More\", \"PREVIEW THE LANDING PAGE BUILDER\", \"SEE HOW UNBOUNCE CAN HELP ME\".",
       ],
@@ -218,16 +217,16 @@ export const unbounce: CroTeardownPost = {
     },
     {
       title: "Unbounce removed 'SEE HOW UNBOUNCE CAN HELP ME' and added 'Start building for free' as the primary hero CTA",
-      body: "The old CTAs — **\"SEE HOW UNBOUNCE CAN HELP ME\"**, **\"SHOW ME HOW\"**, **\"PREVIEW THE LANDING PAGE BUILDER\"** — all pushed visitors toward exploration before committing. The new primary CTA **\"Start building for free\"** skips the discovery step and asks for sign-up immediately. The shift suggests Unbounce may now rely on the product itself to convert, rather than an explanation layer in between.",
+      body: "The old CTAs **\"SEE HOW UNBOUNCE CAN HELP ME\"**, **\"SHOW ME HOW\"** and **\"PREVIEW THE LANDING PAGE BUILDER\"** all pushed visitors toward exploration before committing. The new primary CTA **\"Start building for free\"** skips the discovery step and asks for sign-up immediately. The shift suggests Unbounce may now rely on the product itself to convert.",
       tag: "Funnel",
     },
     {
-      title: "Unbounce added 'Let AI and ML do the heavy lifting' as a section heading — a phrase absent across all pre-2024 snapshots",
-      body: "Ten new H2s were added across the period, but **\"Let AI and ML do the heavy lifting\"** and **\"Everything you need to A/B test in one place\"** represent the clearest content-architecture signal. Earlier headings like **\"Mobile-responsive landing page, popup, and sticky bar templates\"** described features. The newer headings describe outcomes and automation, suggesting the team now prioritises buyers who want results managed for them, not a toolset to operate manually.",
+      title: "Unbounce added 'Let AI and ML do the heavy lifting' as a section heading, a phrase absent across all pre-2024 snapshots",
+      body: "Nine new H2s were added across the period, but **\"Let AI and ML do the heavy lifting\"** and **\"Everything you need to A/B test in one place\"** represent the clearest content-architecture signal. Earlier headings like **\"Mobile-responsive landing page, popup, and sticky bar templates\"** described features. The newer headings describe outcomes and automation, suggesting the team now prioritises buyers who want results managed for them.",
       tag: "Positioning",
     },
     {
-      title: "Unbounce's page title shift from 'Landing Page Software' to 'CRO platform' spans seven years — that is a category claim, not an update",
+      title: "Unbounce's page title shift from 'Landing Page Software' to 'CRO platform' over seven years is a category claim",
       body: "In 2019 the page title read **\"Landing Page Builder & Conversion Platform for Marketers | Landing Page Software\"**. By Jun 2026 it reads **\"The Best Landing Page Builder and CRO platform | Unbounce\"**. Dropping 'Software' and leading with 'Best' while adding 'CRO platform' indicates a deliberate move to compete on a broader category label. Taken alongside the headline and H2 changes, the full arc points to repositioning away from a single-tool identity toward a conversion-suite claim.",
       tag: "Strategy",
     },
@@ -275,7 +274,7 @@ export const unbounce: CroTeardownPost = {
     {
       label: "Landing pages",
       title: "Landing page optimization best practices 2026",
-      description: "From proof structure to CTA friction — the patterns that move the needle on SaaS landing pages.",
+      description: "From proof structure to CTA friction: the patterns that move the needle on SaaS landing pages.",
       href: "/blog/landing-page-optimization-best-practices-2026",
     },
     {
@@ -291,9 +290,9 @@ export const unbounce: CroTeardownPost = {
       href: "/blog/saas-traffic-but-no-signups",
     },
   ],
-  heroTitle: "Unbounce dropped 'ad spend' from its H1 — and that changed everything",
-  businessContext: "## The business context behind Unbounce's redesign\n\nThose CTA and messaging shifts trace back to a deeper business change. Unbounce entered the 2019–2026 period as a recognized name in the landing page builder category, competing for direct-response marketers who justified tool spend through paid media ROI. The category was maturing, with multiple builders competing on no-code accessibility and cost-per-lead reduction. Unbounce's own meta description at the time framed the pitch as **\"the best landing page builder for reducing turnaround time & converting more traffic.\"**\n\nThe product navigation expanded from a single **\"Preview the Builder\"** entry point to discrete nodes including **\"A/B testing,\" \"Smart Traffic,\"** and **\"AI Copywriting,\"** alongside vertical segments like Agencies, Ecommerce, and SaaS. This suggests Unbounce shipped multiple distinct products and then reorganized its homepage around that expanded suite — consistent with a transition from point-solution to platform narrative across the period.\n\nThis evolution maps to a recognizable AI-era SaaS pattern: incumbents in maturing feature categories absorbing AI capabilities to justify platform-tier pricing and resist commoditization. The removal of **\"AI insights\"** friction and addition of educational CTAs like **\"Learn the basics\"** points to longer, multi-touch evaluation cycles. For SaaS teams building in this space, that pattern suggests category ownership alone no longer closes deals — workflow integration does. Showing the integration rather than claiming it is what a [SaaS landing page](/landing-page-for-saas) has to do in that market.",
-  quickAnswer: "Unbounce replaced its homepage headline from **\"Convert More Leads and Sales From Your Ad Spend\"** to **\"Launch faster. Convert more.\"** — dropping a specific paid-ad ROI promise for a broader speed-and-conversion message. The page now appears built for agencies, ecommerce teams, SaaS companies, and small businesses evaluating a platform where they can build pages, run tests, and improve results in one place. If your primary traffic comes from paid search on high-intent keywords, removing that outcome-specific anchor may cost you ad-to-page relevance and drop your quality score.",
+  heroTitle: "Unbounce dropped 'ad spend' from its H1, and that changed everything",
+  businessContext: "## The business context behind Unbounce's redesign\n\nThose CTA and messaging shifts trace back to a deeper business change. Unbounce entered the 2019–2026 period as a recognized name in the landing page builder category, competing for direct-response marketers who justified tool spend through paid media ROI. The category was maturing, with multiple builders competing on no-code accessibility and cost-per-lead reduction. Unbounce's own meta description at the time framed the pitch as **\"the best landing page builder for reducing turnaround time & converting more traffic.\"**\n\nThe product navigation expanded from a single **\"Preview the Builder\"** entry point to discrete nodes including **\"A/B testing,\" \"Smart Traffic,\"** and **\"AI Copywriting,\"** alongside vertical segments like Agencies, Ecommerce, and SaaS. This suggests Unbounce shipped multiple distinct products and then reorganized its homepage around that expanded suite, consistent with a transition from point-solution to platform narrative across the period.\n\nThis evolution maps to a recognizable AI-era SaaS pattern: incumbents in maturing feature categories absorbing AI capabilities to justify platform-tier pricing and resist commoditization. The addition of **\"AI insights\"** to the meta description and of educational CTAs like **\"Learn the basics\"** points to longer, multi-touch evaluation cycles. For SaaS teams building in this space, that pattern suggests workflow integration now matters more than category ownership alone. Showing the integration rather than claiming it is what a [SaaS landing page](/landing-page-for-saas) has to do in that market.",
+  quickAnswer: "Unbounce replaced its homepage headline from **\"Convert More Leads and Sales From Your Ad Spend\"** to **\"Launch faster. Convert more.\"**, dropping a specific paid-ad ROI promise for a broader speed-and-conversion message. The page now appears built for agencies, ecommerce teams, SaaS companies, and small businesses evaluating a platform where they can build pages, run tests, and improve results in one place. If your primary traffic comes from paid search on high-intent keywords, removing that outcome-specific anchor may cost you ad-to-page relevance and drop your quality score.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",
@@ -308,7 +307,7 @@ export const unbounce: CroTeardownPost = {
     {
       label: "Sales motion",
       value: "Single funnel → routed multi-path",
-      note: "'SEE THE PLANS' replaced by four parallel CTAs including a Concierge enterprise path",
+      note: "'SEE THE PLANS' removed; ten CTAs added, including 'Learn about Concierge plans'",
     },
     {
       label: "Category play",

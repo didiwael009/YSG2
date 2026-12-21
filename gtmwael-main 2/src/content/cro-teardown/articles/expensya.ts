@@ -25,14 +25,14 @@ export const expensya: CroTeardownPost = {
   title: "Expensya Teardown: From Global Tool to French Sales Motion",
   h1: "Expensya Homepage Teardown: From Global Automation to French-Market Demo",
   metaTitle: "Expensya Teardown: From Global Tool to French Sales Motion",
-  description: "Expensya replaced English automation positioning with French compliance messaging — a deliberate narrowing from global reach to local enterprise sales.",
-  excerpt: "Expensya's English homepage is gone — replaced by French-language messaging aimed squarely at finance teams who care about compliance. The old headline promised \"Automated spend management for all companies\". The new one reads \"Voici à quoi devrait ressembler la gestion des dépenses\" — \"Here is what expense management should look like.\" That is not a translation. It is a different company talking to a different buyer. By the end of this teardown, you will know how to spot whether your own homepage is making the same trade.",
+  description: "Expensya replaced English automation positioning with French compliance messaging: a deliberate narrowing from global reach to local enterprise sales.",
+  excerpt: "Expensya's English homepage is gone, replaced by French-language messaging aimed squarely at finance teams who care about compliance. The old headline promised \"Automated spend management for all companies\". The new one reads \"Voici à quoi devrait ressembler la gestion des dépenses\": \"Here is what expense management should look like.\" That is not a translation. It is a different company talking to a different buyer. By the end of this teardown, you will know how to spot whether your own homepage is making the same trade.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-11",
   readTime: "8 min read",
   featuredImage: "/cro-teardowns/expensya/selected/2020-10.webp",
-  featuredImageAlt: "Expensya Oct 2020 homepage — 'Automated spend management for all companies'",
+  featuredImageAlt: "Expensya Oct 2020 homepage: 'Automated spend management for all companies'",
   fromLabel: "Oct 2020",
   toLabel: "Jun 2026",
   snapshots: [
@@ -74,7 +74,7 @@ export const expensya: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Automated spend management for all companies",
       after: "Voici à quoi devrait ressembler la gestion des dépenses.",
-      note: "This change can be read as a deliberate update to the primary value proposition frame. No confirmed strategy is implied.",
+      note: "This change can be read as a deliberate update to the primary value proposition frame.",
     },
     {
       element: "Meta description",
@@ -114,16 +114,7 @@ export const expensya: CroTeardownPost = {
     "Ready to simplify your receipt and expenses management process?",
   ],
   ctaAdded: [
-    "Learn more about this provider",
     "Réservez une démo",
-    "Show details",
-    "Necessary 21",
-    "880-tzc-395.mktoweb.com 1",
-    "Azure 2",
-    "Cloudflare 12",
-    "Google 2",
-    "www.expensya.com 3",
-    "Preferences 2",
   ],
   ctaRemoved: [
     "Free trial",
@@ -134,25 +125,25 @@ export const expensya: CroTeardownPost = {
   analysisBlocks: [
     {
       id: "analysis-2020-10",
-      label: "Oct 2020 — original state",
+      label: "Oct 2020: original state",
       period: "Oct 2020",
       screenshotPath: "/cro-teardowns/expensya/selected/2020-10.webp",
       heading: "The original: product-led messaging",
       annotations: [
-        "H1 opens with: \"Automated spend management for all companies\" — direct product statement.",
+        "H1 opens with: \"Automated spend management for all companies\", a direct product statement.",
         "Visible section headings include: \"Equip yourself with the most comprehensive business spend and expense management solution, tailored to your needs and to those of your teams\", \"Expensya fully automates your business expenditure\", \"A solution designed for every company\".",
-        "Navigation includes: \"Solutions\", \"Small\", \"Mid\", \"Large\" — product category framing.",
+        "Navigation includes: \"Solutions\", \"Small\", \"Mid\", \"Large\", framed by company size.",
         "Section headings later removed include: \"Equip yourself with the most comprehensive business spend and expense management solution, tailored to your needs and to those of your teams\" and \"Expensya fully automates your business expenditure\".",
       ],
     },
     {
       id: "analysis-current",
-      label: "Jun 2026 — current state",
+      label: "Jun 2026: current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/expensya/selected/current-live.webp",
       heading: "Today: updated positioning",
       annotations: [
-        "H1 now reads: \"Voici à quoi devrait ressembler la gestion des dépenses.\" — updated value proposition.",
+        "H1 now reads: \"Voici à quoi devrait ressembler la gestion des dépenses.\", an updated value proposition.",
         "New section headings include: \"Améliorez la conformité. Réduisez les risques. Obtenez une visibilité complète sur les dépenses.\", \"Cartes de paiement & budgets\", \"Politiques de dépenses\".",
         "CTAs no longer present include: \"Free trial\", \"Discover our solutions\", \"Find out more\".",
       ],
@@ -160,23 +151,23 @@ export const expensya: CroTeardownPost = {
   ],
   lessonCards: [
     {
-      title: "Expensya dropped 'Automated spend management for all companies' — and replaced it with a standard",
-      body: "The original H1 described the product. The new H1, **\"Voici à quoi devrait ressembler la gestion des dépenses.\"** — roughly 'Here is what expense management should look like' — describes an expectation. That shift suggests Expensya is no longer positioning against competitors on features; it may be positioning against the status quo itself, inviting buyers to measure their current tool against a standard Expensya sets.",
+      title: "Expensya dropped 'Automated spend management for all companies' and replaced it with a standard",
+      body: "The original H1 described the product. The new H1, **\"Voici à quoi devrait ressembler la gestion des dépenses.\"** (roughly 'Here is what expense management should look like'), describes an expectation. That shift suggests Expensya may be positioning against the status quo itself, inviting buyers to measure their current tool against a standard Expensya sets.",
       tag: "Messaging",
     },
     {
-      title: "Expensya removed 'Free trial' and replaced it with 'Réservez une démo' as the primary above-fold CTA",
-      body: "Dropping **\"Free trial\"** and surfacing **\"Réservez une démo\"** as the lead call-to-action points to a shift toward a sales-assisted conversion path. Self-serve sign-ups tend to attract people still evaluating; a demo request filters for buyers who are closer to a decision and willing to spend time with a salesperson. The removed CTAs — **\"Discover our solutions\"** and **\"Find out more\"** — also suggests the page now assumes less need for early-stage education.",
+      title: "Expensya removed 'Free trial' and added 'Réservez une démo'",
+      body: "Dropping **\"Free trial\"** and adding **\"Réservez une démo\"** points to a shift toward a sales-assisted conversion path. Self-serve sign-ups tend to attract people still evaluating; a demo request filters for buyers who are closer to a decision and willing to spend time with a salesperson. The removed CTAs **\"Discover our solutions\"** and **\"Find out more\"** also suggest the page now assumes less need for early-stage education.",
       tag: "Funnel",
     },
     {
-      title: "14 new section headings later — Expensya's page now leads with compliance and risk, not automation",
-      body: "The 2020 page led with **\"Expensya fully automates your business expenditure\"** and **\"A solution designed for every company.\"** The 2026 page opens its feature narrative with **\"Améliorez la conformité. Réduisez les risques. Obtenez une visibilité complète sur les dépenses.\"** — compliance, risk, and visibility. That ordering likely reflects what finance teams now list as their first concern, and suggests Expensya's sales conversations have shifted toward governance-oriented buyers.",
+      title: "14 new section headings later, Expensya's page now leads with compliance and risk",
+      body: "The 2020 page led with **\"Expensya fully automates your business expenditure\"** and **\"A solution designed for every company.\"** The 2026 page opens its feature narrative with **\"Améliorez la conformité. Réduisez les risques. Obtenez une visibilité complète sur les dépenses.\"**: compliance, risk, and visibility. That ordering likely reflects what finance teams now list as their first concern, and suggests Expensya's sales conversations have shifted toward governance-oriented buyers.",
       tag: "Positioning",
     },
     {
-      title: "When Expensya rewrote every English headline in French, that was a market-focus decision, not a translation",
-      body: "Every major surface — H1, meta description, page title, and section headings — moved from English to French between 2020 and 2026. The page title now reads **\"Gestion des dépenses des employés et cartes de paiement | Expensya\"** rather than a generic English product label. Taken together with the addition of **\"Multi-devises et multi-pays\"** as a named feature section, the overall arc suggests a deliberate narrowing toward a French-speaking European market rather than a broad global audience.",
+      title: "When Expensya rewrote every English headline in French, that signalled a market-focus decision",
+      body: "Every major surface (H1, meta description, page title, and section headings) moved from English to French between 2020 and 2026. The page title now reads **\"Gestion des dépenses des employés et cartes de paiement | Expensya\"**. Taken together with the addition of **\"Multi-devises et multi-pays\"** as a named feature section, the overall arc suggests a deliberate narrowing toward a French-speaking European market rather than a broad global audience.",
       tag: "Strategy",
     },
   ],
@@ -216,7 +207,7 @@ export const expensya: CroTeardownPost = {
   ],
   cta: {
     title: "Want your homepage audited like this?",
-    body: "I review your traffic sources, message match, CTA path, proof structure, and mobile experience — then give you a specific list of what to change and why.",
+    body: "I review your traffic sources, message match, CTA path, proof structure, and mobile experience, then give you a specific list of what to change and why.",
     button: "Book a page audit",
   },
   relatedPosts: [
@@ -239,8 +230,8 @@ export const expensya: CroTeardownPost = {
       href: "/blog/ai-conversion-rate-optimization-saas",
     },
   ],
-  businessContext: "## How the Medius acquisition and France's e-invoicing mandate rewrote Expensya's homepage logic\n\nThe page choices make sense once you see what happened to the company.\n\n### How the expense-tool market consolidated around Expensya\n\nBy early 2021, Expensya had already signalled its direction: a reportedly $20M Series B and a publicly announced rebrand to '360° spend management' suggested the company was moving beyond pure expense reporting. The market was consolidating fast, with competitors like Ramp, Brex, and Spendesk bundling corporate cards and accounts payable into single platforms.\n\n### What the Medius acquisition changed about Expensya's target buyer\n\nIn June 2023, Medius publicly announced its intent to acquire Expensya for a sum reportedly exceeding $100M, according to sources familiar with the deal, completing the transaction in July 2023. That deal placed Expensya inside a suite targeting mid-market CFOs — which is consistent with the homepage shift toward compliance language, payment card sections, and a demo-request funnel replacing self-serve trials.\n\n### Why France's e-invoicing mandate made compliance messaging urgent\n\nMedius publicly cited the French e-invoicing mandate as acquisition rationale — which is consistent with the appearance of **\"Fini le casse-tête administratif, place à la conformité\"** as a section heading on Expensya's homepage. If your highest-traffic market has an active compliance mandate, count how many times 'compliance' or its local equivalent appears above the fold on your own homepage. If it appears once or not at all, that is the first thing a [conversion rate optimisation](/conversion-rate-optimisation-specialist) pass would test.",
-  quickAnswer: "Expensya replaced its English headline **\"Automated spend management for all companies\"** with **\"Voici à quoi devrait ressembler la gestion des dépenses.\"** and swapped its **\"Free trial\"** CTA for **\"Réservez une démo\"** — shifting from a self-serve, globally open entry point to a sales-assisted funnel aimed at French-speaking finance teams. The page now assumes visitors already know what expense management software is and are ready to talk to sales. If your site still draws cold, category-unaware traffic, this move risks collapsing trial volume.",
+  businessContext: "## How the Medius acquisition and France's e-invoicing mandate rewrote Expensya's homepage logic\n\nThe page choices make sense once you see what happened to the company.\n\n### How the expense-tool market consolidated around Expensya\n\nBy early 2021, Expensya had already signalled its direction: a $20M Series B and a publicly announced rebrand to '360° spend management' suggested the company was moving beyond pure expense reporting. The market was consolidating fast, with competitors like Ramp, Brex, and Spendesk bundling corporate cards and accounts payable into single platforms.\n\n### What the Medius acquisition changed about Expensya's target buyer\n\nIn June 2023, Medius publicly announced its intent to acquire Expensya for a sum reportedly exceeding $100M, according to sources familiar with the deal, completing the transaction in July 2023. That deal placed Expensya inside a suite targeting mid-market CFOs, which is consistent with the homepage shift toward compliance language, payment card sections, and a demo-request funnel replacing self-serve trials.\n\n### Why France's e-invoicing mandate made compliance messaging urgent\n\nMedius publicly cited the French e-invoicing mandate as acquisition rationale, which is consistent with the appearance of **\"Fini le casse-tête administratif, place à la conformité\"** as a section heading on Expensya's homepage. If your highest-traffic market has an active compliance mandate, count how many times 'compliance' or its local equivalent appears above the fold on your own homepage. If it appears once or not at all, that is the first thing a [conversion rate optimisation](/conversion-rate-optimisation-specialist) pass would test.",
+  quickAnswer: "Expensya replaced its English headline **\"Automated spend management for all companies\"** with **\"Voici à quoi devrait ressembler la gestion des dépenses.\"** and swapped its **\"Free trial\"** CTA for **\"Réservez une démo\"**, shifting from a self-serve, globally open entry point to a sales-assisted funnel aimed at French-speaking finance teams. The page now assumes visitors already know what expense management software is and are ready to talk to sales. If your site still draws cold, category-unaware traffic, this move risks collapsing trial volume.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",
@@ -255,7 +246,7 @@ export const expensya: CroTeardownPost = {
     {
       label: "Sales motion",
       value: "Free trial → Demo + sales call",
-      note: "Free trial CTA eliminated entirely; replaced with 'Réservez une démo' and 'Contacter un commercial' in French",
+      note: "Free trial CTA removed; 'Réservez une démo' added in French",
     },
     {
       label: "Language strategy",

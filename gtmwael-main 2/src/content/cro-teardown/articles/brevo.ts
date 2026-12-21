@@ -25,14 +25,14 @@ export const brevo: CroTeardownPost = {
   title: "Brevo Teardown: From Rebrand to CLV Infrastructure",
   h1: "Brevo Homepage Teardown: From Rebrand Explanation to CLV Infrastructure",
   metaTitle: "Brevo Teardown: From Rebrand to CLV Infrastructure",
-  description: "Brevo spent a year explaining its rebrand, then rewrote its homepage around CLV — replacing 'Connections that spark growth' with a repeat-revenue promise.",
-  excerpt: "When Sendinblue rebranded to Brevo in 2023, its homepage spent the first year explaining itself — \"Connections that spark growth\" as the H1, \"Why Brevo?\" in the navigation. By 2026, those identity-building elements are gone. The headline now reads \"Turn Every Email SMS Order Interaction into a Lifetime Customer\" and the navigation no longer needs to justify the brand. This teardown tracks exactly how Brevo's homepage moved from new-name introduction to category ownership in under three years — and what the removal of \"Why Brevo?\" signals about when a rebrand stops costing and starts compounding.",
+  description: "Brevo spent a year explaining its rebrand, then rewrote its homepage around CLV, replacing 'Connections that spark growth' with a repeat-revenue promise.",
+  excerpt: "When Sendinblue rebranded to Brevo in 2023, its homepage spent the first year explaining itself: \"Connections that spark growth\" as the H1, \"Why Brevo?\" in the navigation. By 2026, those identity-building elements are gone. The headline now reads \"Turn Every Email SMS Order Interaction into a Lifetime Customer\" and the navigation no longer needs to justify the brand. This teardown tracks exactly how Brevo's homepage moved from new-name introduction to category ownership in under three years, and what the removal of \"Why Brevo?\" signals about when a rebrand stops costing and starts compounding.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-27",
   readTime: "8 min read",
   featuredImage: "/cro-teardowns/brevo/selected/2023-01.webp",
-  featuredImageAlt: "Brevo Jan 2023 homepage — 'Connections that spark growth'",
+  featuredImageAlt: "Brevo Jan 2023 homepage: 'Connections that spark growth'",
   fromLabel: "Jan 2023",
   toLabel: "Jun 2026",
   snapshots: [
@@ -60,7 +60,7 @@ export const brevo: CroTeardownPost = {
     },
     {
       label: "Section headings",
-      value: "9 added · 2 removed",
+      value: "8 added · 2 removed",
       note: "Major content architecture overhaul",
     },
     {
@@ -73,8 +73,8 @@ export const brevo: CroTeardownPost = {
     {
       element: "Primary headline (H1)",
       before: "Connections that spark growth",
-      after: "Turn Every EmailSMSOrderInteraction into a Lifetime Customer",
-      note: "This change can be read as a deliberate update to the primary value proposition frame. No confirmed strategy is implied.",
+      after: "Turn Every Email SMS Order Interaction into a Lifetime Customer",
+      note: "This change can be read as a deliberate update to the primary value proposition frame.",
     },
     {
       element: "Meta description",
@@ -97,10 +97,9 @@ export const brevo: CroTeardownPost = {
     "Real stories, real success",
     "Brevo connects to the tools you already use",
     "Ready to grow with Brevo?",
-    "Privacy Preferences Center",
   ],
   h2Removed: [
-    "Wide reachClose connection",
+    "Wide reach. Close connection",
     "Everyone can grow with Brevo",
   ],
   ctaAdded: [
@@ -108,7 +107,6 @@ export const brevo: CroTeardownPost = {
     "Learn more",
     "Explore Brevo for SMBs",
     "Get a demo",
-    "Reject All",
     "Email marketing",
     "SMS marketing",
     "WhatsApp campaigns",
@@ -124,25 +122,25 @@ export const brevo: CroTeardownPost = {
   analysisBlocks: [
     {
       id: "analysis-2023-01",
-      label: "Jan 2023 — original state",
+      label: "Jan 2023: original state",
       period: "Jan 2023",
       screenshotPath: "/cro-teardowns/brevo/selected/2023-01.webp",
       heading: "The original: growth-outcome messaging",
       annotations: [
-        "H1 opens with: \"Connections that spark growth\" — accessible benefit language aimed at a broad audience.",
-        "Visible section headings include: \"Wide reachClose connection\", \"Everyone can grow with Brevo\".",
-        "Navigation includes: \"Products\" — product category framing.",
-        "Section headings later removed include: \"Wide reachClose connection\" and \"Everyone can grow with Brevo\".",
+        "H1 opens with: \"Connections that spark growth\": accessible benefit language aimed at a broad audience.",
+        "Visible section headings include: \"Wide reach. Close connection\", \"Everyone can grow with Brevo\".",
+        "Navigation includes: \"Products\", product category framing.",
+        "Section headings later removed include: \"Wide reach. Close connection\" and \"Everyone can grow with Brevo\".",
       ],
     },
     {
       id: "analysis-current",
-      label: "Jun 2026 — current state",
+      label: "Jun 2026: current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/brevo/selected/current-live.webp",
       heading: "Today: updated positioning",
       annotations: [
-        "H1 now reads: \"Turn Every EmailSMSOrder Interaction into a Lifetime Customer\" — updated value proposition.",
+        "H1 now reads: \"Turn Every Email SMS Order Interaction into a Lifetime Customer\", an updated value proposition.",
         "New section headings include: \"Join 600,000+ customers around the world who trust Brevo\", \"Engage your audience your way\", \"AI agents that work with you, and for you\".",
         "Third-party validation visible in section headings: \"Awarded for excellence\".",
         "CTAs no longer present include: \"Get Brevo\", \"Read customer stories\", \"See all integrations\".",
@@ -151,23 +149,23 @@ export const brevo: CroTeardownPost = {
   ],
   lessonCards: [
     {
-      title: "Remove \"Why [Company]?\" only when brand recall is measured, not assumed",
-      body: "Brevo launched its 2023 rebrand with **\"Why Brevo?\"** in the navigation. By 2026, it was gone. This removal is a measurable brand milestone: the company waited until visitors no longer needed the brand justified before removing the explanation CTA. If you track \"Why [Company]?\" click rate, a drop to near zero tells you when you can remove it safely.",
+      title: "Remove \"Why [Company]?\" only once brand recall is measured",
+      body: "Brevo launched its 2023 rebrand with **\"Why Brevo?\"** in the navigation. By 2026, it was gone. The snapshots show when the link disappeared; they do not show why. If you track \"Why [Company]?\" click rate, a drop to near zero tells you when you can remove it safely.",
       tag: "Brand",
     },
     {
       title: "Replace hedges with a full product list once your suite is built",
-      body: "Brevo's 2023 meta description said \"email, SMS, chat, and more.\" By 2026 it listed every product: **\"email and SMS marketing, automation, CRM, live chat, and transactional email.\"** Removing \"and more\" is a category commitment — it invites direct comparison. This move is only safe when each named product has a full working page behind it. Hedges hide gaps; product lists reveal them.",
+      body: "Brevo's 2023 meta description said \"email, SMS, chat, and more.\" By 2026 it listed every product: **\"email and SMS marketing, automation, CRM, live chat, and transactional email.\"** Removing \"and more\" is a category commitment: it invites direct comparison. This move is only safe when each named product has a full working page behind it. Hedges hide gaps; product lists reveal them.",
       tag: "Messaging",
     },
     {
-      title: "Rename \"Products\" to \"Platform\" when you want to compete on category, not features",
-      body: "Brevo changed its primary nav label from **\"Products\"** to **\"Platform\"** between 2023 and 2026. Platform implies infrastructure — something companies build on — while Products implies a suite to compare. If your competitive differentiation is breadth and integration across channels, \"Platform\" sets a different expectation than \"Products\" before a visitor even clicks.",
+      title: "Rename \"Products\" to \"Platform\" when you want to compete on category",
+      body: "Brevo changed its primary nav label from **\"Products\"** to **\"Platform\"** between 2023 and 2026. Platform implies infrastructure, something companies build on, while Products implies a suite to compare. If your competitive differentiation is breadth and integration across channels, \"Platform\" sets a different expectation than \"Products\" before a visitor even clicks.",
       tag: "Positioning",
     },
     {
-      title: "Tie every channel in your H1 to one business outcome, not a list of features",
-      body: "Brevo's 2026 H1 — **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"** — names four channels and ties them to one outcome. This is a category claim disguised as a headline. It only works because Brevo has the products behind each channel. For teams with gaps, naming channels you can't fully deliver on will surface those gaps faster than any competitor analysis.",
+      title: "Tie every channel in your H1 to one business outcome",
+      body: "Brevo's 2026 H1, **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"**, names four channels and ties them to one outcome. This is a category claim disguised as a headline. It only works because Brevo has the products behind each channel. For teams with gaps, naming channels you can't fully deliver on will surface those gaps faster than any competitor analysis.",
       tag: "CRO",
     },
   ],
@@ -214,7 +212,7 @@ export const brevo: CroTeardownPost = {
     {
       label: "Landing pages",
       title: "Landing page optimization best practices 2026",
-      description: "From proof structure to CTA friction — the patterns that move the needle on SaaS landing pages.",
+      description: "From proof structure to CTA friction, the patterns that move the needle on SaaS landing pages.",
       href: "/blog/landing-page-optimization-best-practices-2026",
     },
     {
@@ -231,8 +229,8 @@ export const brevo: CroTeardownPost = {
     },
   ],
   heroTitle: "Brevo Homepage Teardown: How a Rebranded Company Stopped Explaining Itself and Started Owning a Category",
-  businessContext: "## The business context behind Brevo's redesign\n\nBrevo launched as Sendinblue in 2012 and spent a decade building an affordable email and SMS marketing tool for SMBs. In May 2023, Sendinblue rebranded to Brevo — a deliberate move to shed a name that had become tied to a single product category (email) and claim a broader identity as a multi-channel customer engagement platform. The Wayback archive for brevo.com begins in January 2023, capturing the rebrand's first public homepage.\n\nThe 2023 homepage reflected a company in the middle of a brand transition. The H1 read **\"Connections that spark growth\"** — aspirational and brand-level, not product-specific. A section heading asked **\"Why Brevo?\"** and the CTA said **\"Get Brevo\"** — both consistent with a team still building brand recognition after abandoning nine years of Sendinblue equity. By 2026, those identity-building elements are gone. The H1 now reads **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"**, and the CTAs are **\"Sign up free\"** and **\"Get a demo\"** — both oriented around doing, not explaining.\n\nThe broader context is the consolidation of martech around three competitors: Mailchimp (email-centric, acquired by Intuit), Klaviyo (ecommerce-focused, public in 2023), and HubSpot (CRM-led). Brevo's navigation shift from \"Products\" to \"Platform\" and the addition of \"AI agents that work with you, and for you\" as a homepage section reflect an attempt to compete on category definition rather than feature comparison. For SaaS teams post-rebrand, the key lesson is that brand recognition has a measurable homepage signal: when you can remove 'Why [Company]?' from the nav without hurting conversion, you've achieved recall.",
-  quickAnswer: "Brevo's biggest homepage change between its 2023 rebrand and 2026 was replacing the aspirational H1 **\"Connections that spark growth\"** with the outcome-specific **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"** — a shift from brand introduction to category ownership. The page now assumes visitors already know the Brevo name: **\"Why Brevo?\"** was removed from the navigation entirely, and the CTA changed from **\"Get Brevo\"** to **\"Sign up free\"** and **\"Get a demo.\"** If you have just rebranded, do not copy this homepage yet — this confidence only works once your visitors recognize your name without needing it explained.",
+  businessContext: "## The business context behind Brevo's redesign\n\nBrevo launched as Sendinblue in 2012 and spent a decade building an affordable email and SMS marketing tool for SMBs. In May 2023, Sendinblue rebranded to Brevo, a deliberate move to shed a name that had become tied to a single product category (email) and claim a broader identity as a multi-channel customer engagement platform. The Wayback archive for brevo.com begins in January 2023, capturing the rebrand's first public homepage.\n\nThe 2023 homepage reflected a company in the middle of a brand transition. The H1 read **\"Connections that spark growth\"**: aspirational and brand-level. A navigation link asked **\"Why Brevo?\"** and the CTA said **\"Get Brevo\"**. Both are consistent with a team still building brand recognition after dropping the Sendinblue name. By 2026, those identity-building elements are gone. The H1 now reads **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"**, and the CTAs are **\"Sign up free\"** and **\"Get a demo\"**, both oriented around doing, not explaining.\n\nThe broader context is the consolidation of martech around three competitors: Mailchimp (email-centric, acquired by Intuit), Klaviyo (ecommerce-focused, public in 2023), and HubSpot (CRM-led). Brevo's navigation shift from \"Products\" to \"Platform\" and the addition of \"AI agents that work with you, and for you\" as a homepage section reflect an attempt to compete on category definition rather than feature comparison. For SaaS teams post-rebrand, the key lesson is that brand recognition has a measurable homepage signal: when you can remove 'Why [Company]?' from the nav without hurting conversion, you've achieved recall.",
+  quickAnswer: "Brevo's biggest homepage change between its 2023 rebrand and 2026 was replacing the aspirational H1 **\"Connections that spark growth\"** with the outcome-specific **\"Turn Every Email SMS Order Interaction into a Lifetime Customer\"**, a shift from brand introduction to category ownership. The page now assumes visitors already know the Brevo name: **\"Why Brevo?\"** was removed from the navigation entirely, and the CTA changed from **\"Get Brevo\"** to **\"Sign up free\"** and **\"Get a demo\"**. If you have just rebranded, do not copy this homepage yet. This confidence only works once your visitors recognize your name without needing it explained.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",
@@ -242,7 +240,7 @@ export const brevo: CroTeardownPost = {
     {
       label: "Rebrand signal",
       value: "\"Why Brevo?\" removed",
-      note: "Nav explanation CTA dropped once recall established",
+      note: "Nav explanation CTA dropped by 2026",
     },
     {
       label: "Sales motion",

@@ -1,4 +1,15 @@
+import type { ReactNode } from "react";
 import type { LessonCard } from "@/lib/cro-teardown";
+
+/** Lesson copy marks quotes with **bold**; render them as <strong> instead of literal asterisks. */
+const renderBold = (text: string): ReactNode =>
+  text.split(/(\*\*[^*]+\*\*)/g).map((part, i) =>
+    /^\*\*[^*]+\*\*$/.test(part) ? (
+      <strong key={i} className="font-[760] text-[#11101a]">{part.slice(2, -2)}</strong>
+    ) : (
+      part
+    ),
+  );
 
 const LessonCards = ({ lessons, companyName }: { lessons: LessonCard[]; companyName: string }) => (
   <section id="lessons" className="scroll-mt-28">
@@ -83,12 +94,12 @@ const RichCard = ({ lesson, num }: { lesson: LessonCard; num: string }) => (
       <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_240px]">
         <div>
           <p className="m-0 max-w-[760px] text-[16px] leading-[1.75] tracking-[-0.01em] text-[#44404f] md:text-[18px]">
-            {lesson.body}
+            {renderBold(lesson.body)}
           </p>
           {lesson.takeaway && (
             <div className="mt-5 border-l-4 border-primary py-0.5 pl-4">
               <p className="m-0 text-[16px] font-[760] leading-[1.55] tracking-[-0.01em] text-[#11101a]">
-                {lesson.takeaway}
+                {renderBold(lesson.takeaway)}
               </p>
             </div>
           )}
@@ -105,7 +116,7 @@ const RichCard = ({ lesson, num }: { lesson: LessonCard; num: string }) => (
                   key={s}
                   className="relative pl-4 text-[14px] leading-[1.45] text-[#44404f] before:absolute before:left-0 before:top-[0.65em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-primary before:content-['']"
                 >
-                  {s}
+                  {renderBold(s)}
                 </li>
               ))}
             </ul>
@@ -130,7 +141,7 @@ const SimpleCard = ({ lesson, num }: { lesson: LessonCard; num: string }) => (
         </span>
       </div>
       <p className="mb-0 max-w-[680px] text-[15.5px] leading-[1.7] text-[#4d4658]">
-        {lesson.body}
+        {renderBold(lesson.body)}
       </p>
     </div>
   </div>
