@@ -25,14 +25,14 @@ export const buffer: CroTeardownPost = {
   title: "Buffer Teardown: From Scheduling Tool to Social Workspace",
   h1: "Buffer Homepage Teardown: From Scheduling Utility to Social Workspace",
   metaTitle: "Buffer Teardown: From Scheduling Tool to Social Workspace",
-  description: "Buffer retired scheduling-tool messaging in favour of a brand-as-headline identity anchored by a five-product social workspace.",
-  excerpt: "Buffer's biggest homepage change in seven years is also its most counterintuitive: the primary headline went from \"Save time managing social media for your business\" to just \"Buffer.\" No benefit. No category explanation. No promise. At the same time, the page title shifted to \"Buffer: Social media management for everyone\", swapping a business-focused pitch for a word that includes absolutely everybody. By the end of this teardown, you will know exactly when dropping your value proposition is a smart bet, and when it will hurt you.",
+  description: "Buffer dropped its scheduling-tool headline, put its own name in the H1 and built the page around a five-product social workspace.",
+  excerpt: "Buffer's biggest homepage change in seven years is an odd one. The headline went from \"Save time managing social media for your business\" to just \"Buffer.\" No benefit and no category. The page title changed too, to \"Buffer: Social media management for everyone\", trading a business pitch for a word that covers anybody. Below: when dropping your value proposition can work, and when it costs you.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-12",
   readTime: "9 min read",
   featuredImage: "/cro-teardowns/buffer/selected/2019-01.webp",
-  featuredImageAlt: "Buffer Jan 2019 homepage — 'Save time managing social media for your business'",
+  featuredImageAlt: "Buffer homepage in Jan 2019: 'Save time managing social media for your business'",
   fromLabel: "Jan 2019",
   toLabel: "Jun 2026",
   snapshots: [
@@ -71,12 +71,12 @@ export const buffer: CroTeardownPost = {
     {
       label: "Primary headline",
       value: "Fully rewritten",
-      note: "Audience signal changed",
+      note: "Benefit line swapped for the brand name",
     },
     {
       label: "Section headings",
       value: "7 added · 12 removed",
-      note: "Major content architecture overhaul",
+      note: "Most feature headings replaced",
     },
     {
       label: "Navigation",
@@ -89,13 +89,13 @@ export const buffer: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Save time managing social media for your business",
       after: "Buffer",
-      note: "This change can be read as a deliberate update to the primary value proposition frame.",
+      note: "The benefit line is gone. The H1 is now just the brand name.",
     },
     {
       element: "Meta description",
       before: "Buffer is an intuitive social media management platform trusted by brands, businesses, agencies, and individuals to help drive social media results.",
       after: "Use Buffer to manage your social media so that you can create and share your content everywhere, consistently. Try our forever free plan or upgrade for more.",
-      note: "Meta description updated. The change in framing may reflect a positioning adjustment or an SEO update.",
+      note: "The new description drops the list of customer types and adds the forever free plan. That could be a positioning call or an SEO tweak; the snapshots don't say which.",
     },
     {
       element: "Page title",
@@ -153,12 +153,12 @@ export const buffer: CroTeardownPost = {
       label: "Jan 2019: original state",
       period: "Jan 2019",
       screenshotPath: "/cro-teardowns/buffer/selected/2019-01.webp",
-      heading: "The original: product-led messaging",
+      heading: "Jan 2019: a benefit headline and pricing up front",
       annotations: [
-        "H1 opens with: \"Save time managing social media for your business\". Accessible benefit language aimed at a broad audience.",
+        "H1 opens with: \"Save time managing social media for your business\". Plain benefit copy that any visitor could follow.",
         "Visible section headings include: \"Find the plan that's right for you\", \"Buffer for Business Pricing\", \"Buffer makes it easy for businesses and marketing teams to schedule posts, analyze performance, and manage all their accounts in one place\".",
         "Navigation includes: \"Pricing\" and \"Blog\".",
-        "Section headings later removed include: \"Find the plan that's right for you\" and \"Buffer for Business Pricing\".",
+        "Both pricing headings were later cut: \"Find the plan that's right for you\" and \"Buffer for Business Pricing\".",
       ],
     },
     {
@@ -166,12 +166,12 @@ export const buffer: CroTeardownPost = {
       label: "Jul 2024: mid-transition",
       period: "Jul 2024",
       screenshotPath: "/cro-teardowns/buffer/selected/2024-07.webp",
-      heading: "Mid-period: signs of a structural shift",
+      heading: "Jul 2024: the H1 is already just \"Buffer\"",
       annotations: [
-        "Visual similarity to the previous snapshot: 95.3%, a small visual change.",
+        "95.3% visually similar to the previous snapshot. The look barely moved.",
         "H1 in this snapshot: \"Buffer\".",
         "New section headings appearing: \"Grow your audience on social and beyond\", \"Build a following without draining your time\".",
-        "Changes across this period appear incremental.",
+        "Everything else changed in small steps.",
       ],
     },
     {
@@ -179,7 +179,7 @@ export const buffer: CroTeardownPost = {
       label: "Jun 2026: current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/buffer/selected/current-live.webp",
-      heading: "Today: updated positioning",
+      heading: "Jun 2026: still \"Buffer\", now sold as a workspace",
       annotations: [
         "H1 now reads: \"Buffer\".",
         "New section headings include: \"Buffer API is here\", \"Your social media workspace\", \"Buffer is trusted by over 100,000 businesses and individuals\".",
@@ -189,23 +189,23 @@ export const buffer: CroTeardownPost = {
   ],
   lessonCards: [
     {
-      title: "Buffer replaced 'Save time managing social media for your business' with just 'Buffer', and that compression is a positioning signal",
-      body: "In 2019, Buffer's headline explained the product: **\"Save time managing social media for your business\"**. By 2026 the H1 reads simply **\"Buffer\"**. Dropping the explanatory tagline suggests the team believes the brand name now carries enough recognition to stand alone, or that the old frame (time-saving, business-focused) no longer fits the audience they want to attract. The page title shift to **\"Buffer: Social media management for everyone\"** supports the second reading.",
+      title: "Buffer replaced 'Save time managing social media for your business' with just 'Buffer'",
+      body: "In 2019, Buffer's headline explained the product: **\"Save time managing social media for your business\"**. By 2026 the H1 reads simply **\"Buffer\"**. There are two ways to read that. Either the team thinks the name is known well enough to stand alone, or the old pitch (save time, for businesses) no longer fits the people they want. The page title, now **\"Buffer: Social media management for everyone\"**, points to the second.",
       tag: "Messaging",
     },
     {
       title: "Buffer's new hero CTA dropped the arrow: 'Get started for free' replaced 'Get Started for Free →'",
-      body: "The primary above-the-fold CTA changed from **\"Get Started for Free →\"** to **\"Get started for free\"**: same offer, different visual weight. The arrow and capitalisation were both removed. Small as it sounds, stripping the arrow may reduce the sense of urgency or directional push the original version implied. Whether that softens or smooths conversion likely depends on who lands on the page.",
+      body: "The primary above-the-fold CTA changed from **\"Get Started for Free →\"** to **\"Get started for free\"**. Same offer. The arrow and the title case are both gone. It's a small edit, and it may take away some of the forward push the arrow gave. Whether that helps or hurts conversion depends on who lands on the page, and the snapshots can't tell us.",
       tag: "CRO",
     },
     {
       title: "Buffer removed 12 section headings that explained features and added 7 that name the workspace; 'Your social media workspace' did not exist in 2019",
-      body: "Headlines like **\"Schedule social media posts for your preferred times\"** and **\"Add multiple team members and set access levels\"** have been removed. In their place: **\"Your social media workspace\"**, **\"Whoever you are, we’ve got you covered\"**, and **\"Grow your social presence with confidence\"**. The 2019 page taught buyers what the product did; the 2026 page appears to position the product as a destination.",
+      body: "Headlines like **\"Schedule social media posts for your preferred times\"** and **\"Add multiple team members and set access levels\"** are gone. They were replaced by **\"Your social media workspace\"**, **\"Whoever you are, we’ve got you covered\"**, and **\"Grow your social presence with confidence\"**. The 2019 page taught buyers what the product did. My read is that the 2026 page sells Buffer as a place you work in.",
       tag: "Strategy",
     },
     {
       title: "Buffer's meta description now mentions a forever free plan; the 2019 version never mentioned pricing in the description",
-      body: "The 2019 meta description pitched **\"brands, businesses, agencies, and individuals\"**, a list that signals scale and variety. The 2026 version ends with **\"Try our forever free plan or upgrade for more\"** and drops the social-proof language entirely. Mentioning a free plan in the meta description may reflect a bet that free-tier visibility drives click-through from people still comparing tools.",
+      body: "The 2019 meta description pitched **\"brands, businesses, agencies, and individuals\"**, a way of saying lots of different customers use it. The 2026 version ends with **\"Try our forever free plan or upgrade for more\"** and drops the trust language. That looks like a bet that naming the free tier in search results earns more clicks from people still comparing tools.",
       tag: "Positioning",
     },
   ],
@@ -252,7 +252,7 @@ export const buffer: CroTeardownPost = {
     {
       label: "SaaS CRO",
       title: "SaaS traffic but no signups? Here's why",
-      description: "If your page is getting visits but not converting, the issue is usually message match — not traffic volume.",
+      description: "If your page gets visits but few signups, check message match before you buy more traffic.",
       href: "/blog/saas-traffic-but-no-signups",
     },
     {
@@ -268,8 +268,8 @@ export const buffer: CroTeardownPost = {
       href: "/blog/ai-conversion-rate-optimization-saas",
     },
   ],
-  businessContext: "## Why the homepage changed\n\nThese page-level moves trace back to a shifting competitive landscape. Between 2019 and 2026, Buffer competed in a crowded social media scheduling category alongside tools like Hootsuite and Sprout Social, which were simultaneously targeting SMBs, agencies, and enterprise teams. Buffer's 2019 homepage positioned it squarely as a business scheduling tool. Its page title read **\"Social Media Management Platform | Buffer\"**, signalling a category fight on functional, time-saving utility.\n\nSeveral shifts in the evidence suggest the competitive environment changed meaningfully. Removing **\"Try Buffer for Business\"**, **\"Pricing\"**, and **\"Case Studies\"** from navigation, while adding channel-specific paths like TikTok and Instagram, points to a de-emphasis of business-tier evaluation flows. The meta description's new mention of a **\"forever free plan\"** is consistent with Buffer responding to creator-economy platforms entering the scheduling space.\n\nThis evolution maps to a broader SaaS pattern: multi-product companies retiring feature-comparison homepages in favour of brand-as-category positioning once their name achieves recognition. Buffer's shift to **\"Social media management for everyone\"** mirrors this consolidation move. For SaaS teams building in this space today, it suggests that freemium and creator audiences may now be the primary growth surface worth competing for.",
-  quickAnswer: "In seven years, Buffer's biggest homepage change was replacing its benefit-led headline **\"Save time managing social media for your business\"** with the bare brand name **\"Buffer\"** as the sole H1. The page now serves a broad, self-serve audience (individual creators and businesses alike) and assumes visitors already know what Buffer does. If your brand name still needs a descriptor to make sense to a cold visitor, dropping your value proposition headline will likely increase bounce rate, not conversions.",
+  businessContext: "## Why the homepage changed\n\nBetween 2019 and 2026, Buffer sold into a crowded social media scheduling market next to Hootsuite and Sprout Social, which were going after SMBs, agencies and enterprise teams at the same time. The 2019 homepage pitched Buffer as a business scheduling tool. Its page title read **\"Social Media Management Platform | Buffer\"**, a bid to win on features and time saved.\n\nThen the page changed. Buffer took **\"Try Buffer for Business\"**, **\"Pricing\"** and **\"Case Studies\"** out of the navigation and added channel paths like TikTok and Instagram. Business-tier evaluation got less room. The meta description now mentions a **\"forever free plan\"**. My read is that Buffer was answering creator-economy platforms moving into scheduling, though the page itself never says so.\n\nOther multi-product SaaS companies have made a similar move: once the name is known, the feature-comparison homepage gives way to the brand. Buffer's switch to **\"Social media management for everyone\"** fits that pattern. If you build in this space, freemium and creator audiences may now be where most of the growth is.",
+  quickAnswer: "In seven years, Buffer's biggest homepage change was swapping its benefit headline **\"Save time managing social media for your business\"** for the bare brand name **\"Buffer\"** as the only H1. The page now speaks to a broad self-serve audience, individual creators and businesses alike, and assumes visitors already know what Buffer does. If your brand name still needs a descriptor for a cold visitor, dropping the value proposition headline will probably raise your bounce rate before it raises signups.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",

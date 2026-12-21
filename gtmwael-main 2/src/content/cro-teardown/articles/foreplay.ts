@@ -26,7 +26,7 @@ export const foreplay: CroTeardownPost = {
   h1: "Foreplay Homepage Teardown: From Creative Agency to Self-Serve SaaS",
   metaTitle: "Foreplay Teardown: Creative Agency to Self-Serve SaaS",
   description: "Foreplay replaced portfolio-style proof of craft with a multi-product 'complete winning ad workflow' platform and switched to trial-first conversion.",
-  excerpt: "Foreplay deleted its own origin story, and that is the riskiest move a growing software company can make. The homepage went from \"We practice dope design & Sell Sh\\*t Online\" to \"The Complete Winning Ad Workflow\", and the \"Hire Us\" button disappeared entirely. That is not a headline refresh. That is a business model change executed on a live page. By the end of this teardown, you will know exactly when that trade-off is worth making, and when removing your highest-converting proof before the replacement is validated will cost you the pipeline you need to survive.",
+  excerpt: "Foreplay deleted its own origin story, about the riskiest move a growing software company can make. The homepage went from \"We practice dope design & Sell Sh\\*t Online\" to \"The Complete Winning Ad Workflow\", and the \"Hire Us\" button disappeared. A headline refresh doesn't take out the hire button. Foreplay changed its business model on a live page. This teardown looks at when that trade is worth making, and what it costs to pull your best-converting proof before the replacement has been tested.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-13",
@@ -109,13 +109,13 @@ export const foreplay: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "We practice dope design & Sell Sh*t Online",
       after: "The Complete Winning Ad Workflow",
-      note: "This change can be read as a deliberate update to the primary value proposition frame.",
+      note: "The first-person agency boast is gone. The new headline names the job ad teams do, with no \"we\" in it.",
     },
     {
       element: "Meta description",
       before: "Foreplay is a D2C creative advertising agency. We help brands grow through products, services and software.",
       after: "From advertising inspiration to creative analytics. The best way to save ads from TikTok, and Facebook Ad Library, organize and share with your team.",
-      note: "Meta description updated. The change in framing may reflect a positioning adjustment or an SEO update.",
+      note: "The agency self-description is gone. The new copy names TikTok and Facebook Ad Library and what you do with saved ads. It could be a repositioning, an SEO rewrite, or both.",
     },
     {
       element: "Page title",
@@ -159,11 +159,11 @@ export const foreplay: CroTeardownPost = {
       label: "Jan 2021: original state",
       period: "Jan 2021",
       screenshotPath: "/cro-teardowns/foreplay/selected/2021-01.webp",
-      heading: "The original: agency identity messaging",
+      heading: "Jan 2021: an agency asking you to hire it",
       annotations: [
         "H1 opens with: \"We practice dope design & Sell Sh*t Online\", a first-person agency statement.",
         "Visible section headings include: \"Play haus\", \"Work\", \"Disciplines\".",
-        "Navigation includes: \"Work\", \"Services\", \"Hire Us\", all agency-service framing.",
+        "Navigation includes: \"Work\", \"Services\", \"Hire Us\", all of it agency-service language.",
       ],
     },
     {
@@ -171,7 +171,7 @@ export const foreplay: CroTeardownPost = {
       label: "Jan 2022: mid-transition",
       period: "Jan 2022",
       screenshotPath: "/cro-teardowns/foreplay/selected/2022-01.webp",
-      heading: "Mid-period: signs of a structural shift",
+      heading: "Jan 2022: a near-total redesign and a 90-second promise",
       annotations: [
         "Visual similarity to the previous snapshot: 36.2%, a major redesign.",
         "H1 in this snapshot: \"Get the Job done in 90 seconds or less. *foreplay Required\".",
@@ -182,9 +182,9 @@ export const foreplay: CroTeardownPost = {
       label: "Jan 2026: current state",
       period: "Jan 2026",
       screenshotPath: "/cro-teardowns/foreplay/selected/2026-01.webp",
-      heading: "Today: updated positioning",
+      heading: "Jan 2026: an ad workflow tool with free-trial buttons",
       annotations: [
-        "H1 now reads: \"The Complete Winning Ad Workflow\", an updated value proposition.",
+        "H1 now reads: \"The Complete Winning Ad Workflow\". No agency language left in it.",
         "New section headings include: \"Your new secret weapon for ads\", \"Spark creative genius and crush competitors.\", \"Identify winning patterns and replicate success.\".",
         "CTAs no longer present include: \"Continue to Checkout\", \"View Project\", \"Hire Us\".",
       ],
@@ -193,11 +193,11 @@ export const foreplay: CroTeardownPost = {
   lessonCards: [
     {
       title: "Foreplay dropped 'D2C Creative Advertising Agency' and replaced it with 'The Complete Winning Ad Workflow'",
-      body: "In 2021 the page title read \"Foreplay | D2C Creative Advertising Agency\", a label that describes what the company is. By 2026 it reads \"Foreplay | The Complete Winning Ad Workflow - Save ads from Ad Libraries\", a label that describes what the user gets. That shift suggests Foreplay moved from selling its identity as an agency to selling a repeatable outcome, likely to attract teams who already know they need an ad research tool rather than a creative partner.",
+      body: "In 2021 the page title read \"Foreplay | D2C Creative Advertising Agency\", a label that describes what the company is. By 2026 it reads \"Foreplay | The Complete Winning Ad Workflow - Save ads from Ad Libraries\", a label that describes what the user gets. My read: Foreplay stopped selling who it is and started selling a repeatable result, aimed at teams who already know they want an ad research tool and aren't shopping for a creative partner.",
       tag: "Positioning",
     },
     {
-      title: "Foreplay removed 'Hire Us' and added 'Start Free Trial': the hero CTA now filters for self-serve users",
+      title: "Foreplay swapped 'Hire Us' for 'Start Free Trial', so the hero CTA now filters for self-serve users",
       body: "The removed CTAs (\"Hire Us\", \"Our Work\", \"View Project\") are the language of an agency pitching prospective clients. The added CTAs (\"Start Free Trial\", \"Get Free Trial\", \"Start For Free\") point toward a self-serve software product.",
       tag: "Funnel",
     },
@@ -271,9 +271,9 @@ export const foreplay: CroTeardownPost = {
       href: "/blog/ai-conversion-rate-optimization-saas",
     },
   ],
-  heroTitle: "Foreplay deleted its agency to launch a SaaS: the homepage shows every step",
-  businessContext: "## The business context behind Foreplay's redesign\n\nThose page-level changes trace back to a deliberate revenue shift.\n\nIn 2021, Foreplay presented itself as a D2C creative advertising agency competing for brand clients who wanted outsourced ad production. The page title **\"Foreplay | D2C Creative Advertising Agency\"** and navigation items like **\"Work\"**, **\"Services\"**, and **\"Hire Us\"** placed it squarely in a crowded agency market where differentiation relied on craft, personality, and named client portfolios rather than software.\n\nEvidence of a product already emerging suggests Foreplay had begun building tooling before fully committing to a SaaS identity: by 2024, navigation had added named features like **\"Discovery\"** and **\"Lens\"** alongside the agency services. By 2026, the removal of **\"Hire Us\"** and the expansion of named product features points to a deliberate pivot away from service revenue toward a self-serve, multi-feature platform.\n\nThis evolution maps to a broader pattern of agency-to-SaaS transitions driven by the commoditization of ad creative services and the rise of performance marketing teams wanting owned tooling rather than agency relationships. For SaaS teams in the creative workflow space, it suggests category-ownership framing such as **\"The Complete Winning Ad Workflow\"** is increasingly the competitive default, raising the bar for any new entrant to claim a distinct workflow stage rather than the whole.",
-  quickAnswer: "Foreplay's biggest homepage change was its headline: the page dropped \"We practice dope design & Sell Sh*t Online\" and replaced it with \"The Complete Winning Ad Workflow.\" That shift signals a full move away from an agency selling creative services toward a self-serve software tool built for in-house performance marketers and media buyers who already know they need a better ad research process. If your SaaS product revenue has not yet overtaken your services revenue, copying this move may eliminate your highest-converting channel before the replacement is ready.",
+  heroTitle: "Foreplay deleted its agency to launch a SaaS, and the homepage shows every step",
+  businessContext: "## The business context behind Foreplay's redesign\n\nThe page changes follow a change in how Foreplay makes money.\n\nIn 2021, Foreplay presented itself as a D2C creative advertising agency, competing for brand clients who wanted their ad production done for them. The page title **\"Foreplay | D2C Creative Advertising Agency\"** and nav items like **\"Work\"**, **\"Services\"** and **\"Hire Us\"** put it in a crowded agency market. There you win on craft, personality and a portfolio of named clients. Software doesn't come into it.\n\nThe product showed up before the identity caught up. By 2024 the navigation listed named features like **\"Discovery\"** and **\"Lens\"** next to the agency services. By 2026 **\"Hire Us\"** was gone and the list of named product features had grown. That looks like a move away from service revenue toward a self-serve platform with several products.\n\nMy read is that Foreplay fits a wider agency-to-SaaS pattern, where ad creative services get commoditised and performance marketing teams want their own tools instead of an agency retainer. For SaaS teams in creative workflow, claiming the whole category, as **\"The Complete Winning Ad Workflow\"** does, is becoming the default. A new entrant will find it harder to claim the whole workflow and may do better owning one stage of it.",
+  quickAnswer: "Foreplay's biggest homepage change was its headline. The page dropped \"We practice dope design & Sell Sh*t Online\" for \"The Complete Winning Ad Workflow.\" Foreplay stopped presenting itself as an agency selling creative services. It now sells a self-serve tool to in-house performance marketers and media buyers who already know their ad research process needs fixing. If your product revenue hasn't overtaken your services revenue yet, copying this move could kill your highest-converting channel before the replacement is ready.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",

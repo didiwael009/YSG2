@@ -26,7 +26,7 @@ export const crowdanalyzer: CroTeardownPost = {
   h1: "CrowdAnalyzer Teardown: Trading Category Specificity for Platform Breadth",
   metaTitle: "CrowdAnalyzer Teardown: Category Claim to Generic Headline",
   description: "CrowdAnalyzer traded 'The 1st Arabic Focused Social Listening Platform' for a generic data headline, losing its defensible category claim.",
-  excerpt: "In 2016, CrowdAnalyzer's homepage told you exactly what it was in one breath: \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\" The headline named the category, the region, and the rank, all at once. A marketer who needed Arabic social listening knew in five seconds they were in the right place.",
+  excerpt: "In 2016, CrowdAnalyzer's homepage told you exactly what it was in one breath: \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\" One line covered the category, the region and the rank. A marketer who needed Arabic social listening knew in five seconds they were in the right place.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-26",
@@ -75,7 +75,7 @@ export const crowdanalyzer: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform",
       after: "Empowering Growth Through Data-Driven Insights",
-      note: "This change can be read as a deliberate update to the primary value proposition frame.",
+      note: "The headline no longer names Arabic social media monitoring. It promises growth from data and mentions no category or region.",
     },
     {
       element: "Page title",
@@ -138,9 +138,9 @@ export const crowdanalyzer: CroTeardownPost = {
       period: "Jul 2016",
       screenshotPath: "/cro-teardowns/crowdanalyzer/selected/2016-07.webp",
       screenshotMissing: true,
-      heading: "The original: product-led messaging",
+      heading: "2016: the H1 claimed first place in Arabic social media monitoring",
       annotations: [
-        "H1 opens with: \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform\", a direct product statement.",
+        "H1 opens with: \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform\". It says what the product is and which market it serves.",
       ],
     },
     {
@@ -148,9 +148,9 @@ export const crowdanalyzer: CroTeardownPost = {
       label: "Jun 2026: current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/crowdanalyzer/selected/current-live.webp",
-      heading: "Today: updated positioning",
+      heading: "2026: a generic growth headline over a multi-product menu",
       annotations: [
-        "H1 now reads: \"Empowering Growth Through Data-Driven Insights\", an updated value proposition.",
+        "H1 now reads: \"Empowering Growth Through Data-Driven Insights\". It names no category and no region.",
         "New section headings include: \"See our story​\", \"Get in touch\", \"Visit the newsroom​\".",
         "Navigation now includes product categories like: \"Media Intelligence\", \"Advertisements Intelligence\".",
         "Third-party validation visible in section headings: \"Trusted by Industry Leaders\".",
@@ -160,23 +160,23 @@ export const crowdanalyzer: CroTeardownPost = {
   ],
   lessonCards: [
     {
-      title: "CrowdAnalyzer dropped 'The 1st Arabic Focused' from its H1: a wedge demotion",
-      body: "The 2016 headline read **\"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\"** By 2026 the H1 is **\"Empowering Growth Through Data-Driven Insights,\"** and the Arabic claim sits in a lower line. This suggests CrowdAnalyzer is widening its audience, but it may have moved its most defensible, hardest-to-copy differentiator out of the visitor's first five seconds.",
+      title: "CrowdAnalyzer moved 'The 1st Arabic Focused' out of its H1",
+      body: "The 2016 headline read **\"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\"** By 2026 the H1 is **\"Empowering Growth Through Data-Driven Insights,\"** and the Arabic claim sits in a lower line. My read is that CrowdAnalyzer wants a wider audience. The cost: its hardest-to-copy differentiator no longer shows up in a visitor's first five seconds.",
       tag: "Positioning",
     },
     {
       title: "CrowdAnalyzer turned one monitoring product into a four-module suite",
-      body: "The navigation added **Media Intelligence, Advertisements Intelligence, Research Insights,** and **Data Integration,** sorted \"By Need,\" \"By Industry,\" and \"Government and Consulting.\" A single product is now framed as a platform. This points to a move up-market toward enterprise and government buyers who evaluate breadth.",
+      body: "The navigation added **Media Intelligence, Advertisements Intelligence, Research Insights,** and **Data Integration,** sorted \"By Need,\" \"By Industry,\" and \"Government and Consulting.\" One product now presents as a platform. That looks like a move up-market, toward enterprise and government buyers who judge vendors on breadth.",
       tag: "Navigation",
     },
     {
       title: "CrowdAnalyzer added 'Start Now' and 'Get Started' next to 'Request a Free Demo'",
-      body: "The 2016 page used a sales-led path (**\"Request a Demo\"**). The 2026 page lists 10 new CTAs, including **\"Start Now,\" \"Get Started,\" \"Download it Now,\"** and **\"Request a Free Demo.\"** With no single dominant action, the page may be splitting the intent of an enterprise buyer who was ready for a demo across competing self-serve options.",
+      body: "The 2016 page used a sales-led path (**\"Request a Demo\"**). The 2026 page lists 10 new CTAs, including **\"Start Now,\" \"Get Started,\" \"Download it Now,\"** and **\"Request a Free Demo.\"** None of them dominates. An enterprise buyer who arrived ready for a demo now has to choose between it and several self-serve buttons.",
       tag: "Funnel",
     },
     {
       title: "CrowdAnalyzer now leads with scale proof (3B crawled data points, 70+ team, 6 awards) as it claims the platform category",
-      body: "The 2026 page surfaces scale numbers (**\"3B Crawled Data,\" \"2K Reports Generated,\" \"6 Awards,\" \"70+ Team Members\"**) that the early page did not lead with. Embedding scale proof at this level signals a company addressing buyers further along in evaluation, who scan for validation that the platform can carry an enterprise workload.",
+      body: "The 2026 page surfaces scale numbers (**\"3B Crawled Data,\" \"2K Reports Generated,\" \"6 Awards,\" \"70+ Team Members\"**) that the early page did not lead with. Putting those numbers this high on the page speaks to buyers deep in evaluation, who want evidence the platform can handle an enterprise workload.",
       tag: "Trust",
     },
   ],
@@ -240,8 +240,8 @@ export const crowdanalyzer: CroTeardownPost = {
     },
   ],
   heroTitle: "CrowdAnalyzer buried 'Arabic Focused' to claim the platform category",
-  businessContext: "## The business context behind CrowdAnalyzer's redesign\n\nCrowdAnalyzer entered as a regional specialist, leading its 2016 homepage with \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\" Understanding Arabic dialects at scale was something global tools handled poorly, so the niche itself was the moat that won early MENA buyers.\n\nAs the company matured it broadened from a single monitoring product into a named suite (Media Intelligence, Advertisements Intelligence, Research Insights, Data Integration), chasing the larger enterprise-intelligence market in media, advertising, financial services, and government, where budgets dwarf those for standalone social listening.\n\nThe wider category brought stronger competition. A generic 2026 headline, \"Empowering Growth Through Data-Driven Insights,\" now meets global incumbents on a shared claim, while the defensible Arabic wedge sits in a quieter supporting line rather than carrying the first impression.",
-  quickAnswer: "CrowdAnalyzer's biggest homepage change was replacing its H1, **\"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform\"**, with the generic **\"Empowering Growth Through Data-Driven Insights.\"** The page moved from naming its category and its Arabic wedge to claiming a broad outcome, expanding its navigation into a full intelligence suite. The differentiator buyers search for now sits below the fold instead of in the headline.",
+  businessContext: "## The business context behind CrowdAnalyzer's redesign\n\nCrowdAnalyzer entered as a regional specialist, leading its 2016 homepage with \"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform.\" Understanding Arabic dialects at scale was something global tools handled poorly, so the niche itself was the moat that won early MENA buyers.\n\nOver time it grew from one monitoring product into a named suite (Media Intelligence, Advertisements Intelligence, Research Insights, Data Integration). The target became the larger enterprise-intelligence market in media, advertising, financial services, and government, where budgets dwarf those for standalone social listening.\n\nThe wider category brought stronger competition. A generic 2026 headline, \"Empowering Growth Through Data-Driven Insights,\" now meets global incumbents on a shared claim, and the Arabic claim, the one competitors would struggle to copy, has moved down to a supporting line.",
+  quickAnswer: "CrowdAnalyzer's biggest homepage change was replacing its H1, **\"The 1st Arabic Focused Internationally Recognized Social Media Monitoring Platform\"**, with the generic **\"Empowering Growth Through Data-Driven Insights.\"** The page used to name its category and its Arabic wedge. Now it claims a broad outcome, and the navigation has grown into a full intelligence suite. The Arabic focus buyers search for sits below the fold.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",

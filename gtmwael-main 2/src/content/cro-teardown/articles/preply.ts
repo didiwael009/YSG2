@@ -25,8 +25,8 @@ export const preply: CroTeardownPost = {
   title: "Preply Homepage Teardown: 2021 to 2026",
   h1: "Preply added 'Book a demo' to a consumer homepage and kept the student paths too",
   metaTitle: "Preply Homepage Teardown: Jan 2021 to Aug 2026",
-  description: "How Preply shifted from 'speak confidently' to 'learn faster', and added a B2B demo CTA alongside individual learner paths.",
-  excerpt: "Between January 2021 and August 2026, Preply replaced aspirational lifestyle messaging with an efficiency promise, and added a B2B signal that suggests the audience expanded. The headline once read \"Prepare to speak confidently with the best online tutors.\" Today it reads \"Learn faster with your best language tutor.\" After this teardown, you will know how to tell whether your own homepage is still speaking to visitors who need convincing, or buyers who are already comparing.",
+  description: "How Preply moved its headline from 'speak confidently' to 'learn faster', and put a B2B demo CTA next to the individual learner paths.",
+  excerpt: "Between January 2021 and August 2026, Preply traded lifestyle messaging for a promise about speed, and added a demo CTA aimed at corporate buyers. The headline once read \"Prepare to speak confidently with the best online tutors.\" Today it reads \"Learn faster with your best language tutor.\" Use it to check whether your own homepage talks to people who still need convincing or to buyers already comparing options.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-08-25",
@@ -74,7 +74,7 @@ export const preply: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Prepare to speak confidently with the best online tutors",
       after: "Learn faster with your best language tutor.",
-      note: "Both versions use \"best\". The change is in the promise: from speaking confidently to learning faster.",
+      note: "Both versions use \"best\". What changed is the promise, which moved from speaking confidently to learning faster.",
     },
     {
       element: "Page title",
@@ -123,7 +123,7 @@ export const preply: CroTeardownPost = {
       label: "Jan 2021: original state",
       period: "Jan 2021",
       screenshotPath: "/cro-teardowns/preply/selected/2021-01.webp",
-      heading: "The original: aspirational messaging",
+      heading: "Jan 2021: a promise to speak confidently",
       annotations: [
         "H1 opens with: \"Prepare to speak confidently with the best online tutors\".",
         "Visible section headings include: \"Make the world your comfort zone\", \"Focus on the skills you need\", \"Request a private tutor\".",
@@ -135,7 +135,7 @@ export const preply: CroTeardownPost = {
       label: "Aug 2026: current state",
       period: "Aug 2026",
       screenshotPath: "/cro-teardowns/preply/selected/current-live.webp",
-      heading: "Today: updated positioning",
+      heading: "Aug 2026: 'learn faster' replaces 'speak confidently'",
       annotations: [
         "H1 now reads: \"Learn faster with your best language tutor.\"",
         "New section headings include: \"Progress starts with the right tutor\", \"Lessons you’ll love. Guaranteed.\".",
@@ -145,23 +145,23 @@ export const preply: CroTeardownPost = {
   ],
   lessonCards: [
     {
-      title: "Preply swapped 'speak confidently' for 'learn faster': same product, different buyer assumption",
-      body: "Between 2021 and 2026, the H1 changed from **\"Prepare to speak confidently with the best online tutors\"** to **\"Learn faster with your best language tutor.\"** This suggests the page now addresses visitors who have already decided they want a tutor. Aspiration and efficiency speak to different stages of the buyer journey.",
+      title: "Preply swapped 'speak confidently' for 'learn faster' and now writes for visitors who already want a tutor",
+      body: "Between 2021 and 2026, the H1 changed from **\"Prepare to speak confidently with the best online tutors\"** to **\"Learn faster with your best language tutor.\"** My read is that the page now talks to visitors who have already decided they want a tutor. Someone daydreaming about fluency and someone picking a tutor are at different points in the decision.",
       tag: "Messaging",
     },
     {
-      title: "Preply added '5,253 teachers' to a link that used to say 'Chinese tutors': same link, one number added",
-      body: "The original language category buttons had no counts: **\"Chinese tutors\"**, **\"Arabic tutors\"**. The updated versions added specific numbers: **\"Chinese tutors 5,253 teachers\"**, **\"Arabic tutors 3,651 teachers\"**. The same links, with proof appended. Adding a real count to an existing feature or category link is one of the lowest-effort trust signals available. It requires no redesign, just a number that is true and specific.",
+      title: "Preply added '5,253 teachers' to a link that used to say just 'Chinese tutors'",
+      body: "The original language category buttons had no counts: **\"Chinese tutors\"**, **\"Arabic tutors\"**. The updated versions added specific numbers: **\"Chinese tutors 5,253 teachers\"**, **\"Arabic tutors 3,651 teachers\"**. The links stayed; only the counts are new. Putting a real number on a category or feature link you already have is about the cheapest trust signal there is. No redesign needed, as long as the number is true.",
       tag: "Trust",
     },
     {
-      title: "'Book a demo' appears on Preply's consumer homepage: a B2B CTA alongside individual-learner paths",
-      body: "Preply added **\"Book a demo\"** , a corporate sales CTA, to a homepage that still serves individual learners. The original consumer CTAs (**\"Start learning\"**, **\"Find a tutor\"**) were removed, but the new set includes both self-serve (**\"Find your tutor\"**) and enterprise (**\"Book a demo\"**). This is consistent with a dual-audience move. What is observable is the decision to address both audiences from one page.",
+      title: "Preply put a B2B 'Book a demo' CTA on a homepage built for individual learners",
+      body: "Preply added **\"Book a demo\"**, a corporate sales CTA, to a homepage that still serves individual learners. The original consumer CTAs (**\"Start learning\"**, **\"Find a tutor\"**) were removed, but the new set includes both self-serve (**\"Find your tutor\"**) and enterprise (**\"Book a demo\"**). That looks like a bet on two audiences. The snapshots can't say whether it works, only that Preply chose to serve both from one page.",
       tag: "Funnel",
     },
     {
       title: "Preply removed 5 section headings including 'Make the world your comfort zone' and added 3 replacements",
-      body: "Headings removed included **\"Make the world your comfort zone\"** and **\"100% Satisfaction Guarantee\"**. Headings added included **\"Progress starts with the right tutor\"** and **\"Lessons you’ll love. Guaranteed.\"** The net change is fewer lifestyle frames, more process and outcome signals. This suggests Preply decided its audience no longer needed the homepage to make the emotional case for language learning. The page now explains how Preply delivers it.",
+      body: "Headings removed included **\"Make the world your comfort zone\"** and **\"100% Satisfaction Guarantee\"**. Headings added included **\"Progress starts with the right tutor\"** and **\"Lessons you’ll love. Guaranteed.\"** Fewer lifestyle lines, more about process and outcomes. My guess is Preply decided its visitors no longer needed the homepage to sell them on learning a language. The space now goes to how Preply delivers it.",
       tag: "Navigation",
     },
   ],
@@ -224,8 +224,8 @@ export const preply: CroTeardownPost = {
       href: "/blog/ai-conversion-rate-optimization-saas",
     },
   ],
-  businessContext: "## The business context behind Preply's redesign\n\nIn January 2021, Preply's homepage addressed visitors who were still imagining the outcome of language learning. The headline **\"Prepare to speak confidently with the best online tutors\"** and section headings like **\"Make the world your comfort zone\"** are consistent with awareness-stage messaging: they speak to someone who still needs to be sold on the category itself.\n\nBy August 2026, the observed changes suggest the page shifted its assumption about who is arriving. The headline became **\"Learn faster with your best language tutor.\"**\n\nThe addition of tutor counts (**\"Chinese tutors 5,253 teachers\"**) and a **\"Book a demo\"** CTA points to a broader audience: solution-aware individual learners and a corporate buyer segment.\n\nA pattern common across learning marketplaces as they mature: aspirational messaging gives way to efficiency and proof as buyers arrive more informed. For SaaS teams: when your traffic skews toward visitors already comparing options, a proof-first homepage may serve them better than an aspiration-first one.",
-  quickAnswer: "Preply's biggest homepage change between January 2021 and August 2026 was its headline rewrite: from **\"Prepare to speak confidently with the best online tutors\"** to **\"Learn faster with your best language tutor.\"** The new version assumes the visitor already wants a tutor and is choosing between providers, not still deciding whether online learning is for them. If your audience is still learning they have a problem, efficiency messaging will not land.",
+  businessContext: "## The business context behind Preply's redesign\n\nIn January 2021, Preply's homepage addressed visitors who were still imagining the outcome of language learning. The headline **\"Prepare to speak confidently with the best online tutors\"** and section headings like **\"Make the world your comfort zone\"** read like awareness-stage copy, written for someone who still has to be sold on online tutoring itself.\n\nBy August 2026, the page was written for a different visitor. The headline became **\"Learn faster with your best language tutor.\"**\n\nThe addition of tutor counts (**\"Chinese tutors 5,253 teachers\"**) and a **\"Book a demo\"** CTA points to two audiences: individual learners who already know they want a tutor, and corporate buyers.\n\nLearning marketplaces often go this way as they mature and visitors show up better informed. Aspiration gives way to speed and proof. If most of your traffic is already comparing options, a homepage that leads with proof may serve it better.",
+  quickAnswer: "Preply's biggest homepage change between January 2021 and August 2026 was its headline rewrite: from **\"Prepare to speak confidently with the best online tutors\"** to **\"Learn faster with your best language tutor.\"** The new headline assumes the visitor already wants a tutor and is picking a provider. Whether online learning suits them is a question it no longer tries to answer. If your audience doesn't yet know they have a problem, efficiency messaging will not land.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",

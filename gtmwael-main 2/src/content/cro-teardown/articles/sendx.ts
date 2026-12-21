@@ -26,7 +26,7 @@ export const sendx: CroTeardownPost = {
   h1: "SendX Homepage Teardown: From Feature Breadth to Inbox Proof",
   metaTitle: "SendX Teardown: From Feature Breadth to Inbox Proof",
   description: "How SendX replaced a three-adjective pitch with a single deliverability proof: '95–98% inbox placement across 4.4B emails sent'.",
-  excerpt: "Over 7 years, SendX stripped its homepage down from a three-adjective pitch, \"Intuitive, Feature-Rich, Affordable Email Marketing Software\", to a three-sentence promise: \"Send unlimited emails. Land in the inbox. That's it.\" The rewrite is backed by one specific proof point: \"95–98% inbox placement across 4.4 billion emails.\" This teardown shows what changed in the headline, meta description, H2s, and CTAs between 2019 and 2026, and what it means when an email marketing tool stops competing on feature breadth and starts competing on a single deliverable outcome.",
+  excerpt: "Over 7 years, SendX stripped its homepage down from a three-adjective pitch, \"Intuitive, Feature-Rich, Affordable Email Marketing Software\", to a three-sentence promise: \"Send unlimited emails. Land in the inbox. That's it.\" The rewrite is backed by one specific proof point: \"95–98% inbox placement across 4.4 billion emails.\" Below is what changed in the headline, meta description, H2s and CTAs from 2019 to 2026, and what it means when an email tool stops selling feature breadth and sells one outcome instead.",
   author: "Wael Aouididi",
   authorBio: "SaaS Growth Marketer and fractional growth lead. I help B2B SaaS founders diagnose landing page, CRO, positioning, and analytics leaks before scaling traffic.",
   datePublished: "2026-06-27",
@@ -61,12 +61,12 @@ export const sendx: CroTeardownPost = {
     {
       label: "Primary headline",
       value: "Fully rewritten",
-      note: "Audience signal changed",
+      note: "Adjectives replaced by outcomes",
     },
     {
       label: "Section headings",
       value: "10 added · 6 removed",
-      note: "Major content architecture overhaul",
+      note: "Most of the page structure rebuilt",
     },
     {
       label: "Navigation",
@@ -79,13 +79,13 @@ export const sendx: CroTeardownPost = {
       element: "Primary headline (H1)",
       before: "Intuitive, Feature-Rich, Affordable Email Marketing Software",
       after: "Send unlimited emails. Land in the inbox. That's it.",
-      note: "This change can be read as a deliberate update to the primary value proposition frame.",
+      note: "The 2019 H1 described the product with three adjectives. The 2026 H1 promises two outcomes, unlimited sends and inbox placement, and then stops.",
     },
     {
       element: "Meta description",
       before: "Email marketing software that helps you with email campaigns, drip marketing, list growth, landing pages, web forms, email popups and automation. Create your email marketing account and start a free trial now.",
       after: "SendX delivers 95–98% inbox placement across 4.4 billion emails sent. Unlimited sends, AI reputation management, and 24/7 live support. Trusted by 3,000+ businesses. Rated 4.6/5 on G2 and Capterra. Free 14-day trial — no credit card needed.",
-      note: "Meta description updated. The change in framing may reflect a positioning adjustment or an SEO update.",
+      note: "The 2019 version listed seven features. The 2026 version opens with an inbox placement rate and the volume behind it, then adds ratings and a no-card trial.",
     },
     {
       element: "Page title",
@@ -138,9 +138,9 @@ export const sendx: CroTeardownPost = {
       label: "Jan 2019 — original state",
       period: "Jan 2019",
       screenshotPath: "/cro-teardowns/sendx/selected/2019-01.webp",
-      heading: "The original: product-led messaging",
+      heading: "Jan 2019: three adjectives and a feature tour",
       annotations: [
-        "H1 opens with: \"Intuitive, Feature-Rich, Affordable Email Marketing Software\", a direct product statement.",
+        "H1 opens with: \"Intuitive, Feature-Rich, Affordable Email Marketing Software\", a description of the product itself.",
         "Visible section headings include: \"Send Email Campaigns\", \"Build Your Email List\", \"Automate Email Sequences\".",
         "Navigation includes: \"HOME\", \"Pricing\", \"Book DEMO\", \"Blog\".",
         "Section headings later removed include: \"Users in 93+ countries\" and \"Award Winning Support\".",
@@ -151,11 +151,11 @@ export const sendx: CroTeardownPost = {
       label: "Jun 2026 — current state",
       period: "Jun 2026",
       screenshotPath: "/cro-teardowns/sendx/selected/current-live.webp",
-      heading: "Today: updated positioning",
+      heading: "Jun 2026: an inbox promise, G2 proof and no demo CTA",
       annotations: [
         "H1 now reads: \"Send unlimited emails. Land in the inbox. That's it.\"",
         "New section headings include: \"The complete email platform\", \"Email that reach inboxes\", \"From the Blog\".",
-        "Third-party validation visible in section headings: \"Recognized by G2\".",
+        "A G2 badge gets its own section heading: \"Recognized by G2\".",
         "CTAs no longer present include: \"START FREE TRIAL NOW\", \"Book a Demo Now\", \"Book a Demo\".",
       ],
     },
@@ -163,12 +163,12 @@ export const sendx: CroTeardownPost = {
   lessonCards: [
     {
       title: "Drop the adjective list: SendX removed \"Feature-Rich\" before simplifying the entire H1",
-      body: "SendX's 2021 H1 dropped \"Feature-Rich\" from **\"Intuitive, Feature-Rich, Affordable.\"** By 2026, the entire adjective list was replaced with two outcome sentences: **\"Send unlimited emails. Land in the inbox. That's it.\"** Dropping one adjective first, then rewriting the whole H1, is easier to test than a full rewrite in one step. Count your H1 adjectives. If they outnumber outcome words, that's a test.",
+      body: "SendX's 2021 H1 dropped \"Feature-Rich\" from **\"Intuitive, Feature-Rich, Affordable.\"** By 2026, the entire adjective list was replaced with two outcome sentences: **\"Send unlimited emails. Land in the inbox. That's it.\"** Cutting one adjective first and rewriting the whole H1 later gives you two small tests instead of one big one. Count the adjectives in your H1. If they outnumber the outcome words, test a rewrite.",
       tag: "Messaging",
     },
     {
       title: "Proof denominators make deliverability claims credible: \"4.4 billion emails\"",
-      body: "SendX's meta description leads with **\"95–98% inbox placement across 4.4 billion emails sent.\"** The percentage alone is a general claim every email tool makes. The denominator, 4.4 billion emails, shows the volume behind the percentage. If you have a deliverability advantage, pair the rate with a volume figure.",
+      body: "SendX's meta description leads with **\"95–98% inbox placement across 4.4 billion emails sent.\"** Every email tool claims good deliverability, so the percentage alone proves little. The 4.4 billion figure shows how much sending sits behind it. If you have a deliverability advantage, pair the rate with a volume figure.",
       tag: "Trust",
     },
     {
@@ -178,7 +178,7 @@ export const sendx: CroTeardownPost = {
     },
     {
       title: "Remove the demo CTA when your product can sell itself: SendX dropped \"Book a Demo\" entirely",
-      body: "SendX removed **\"Book a Demo Now\"** from its primary CTA set between 2019 and 2026. What replaced it: a specific-duration free trial (**\"Start Free 14 Day Trial\"**) and feature-exploration CTAs (**\"Explore Newsletter Campaigns\"**). If your product sells on a free trial, testing the removal of the demo CTA may simplify the conversion path.",
+      body: "SendX removed **\"Book a Demo Now\"** from its primary CTA set between 2019 and 2026. In its place are a free trial with a stated length (**\"Start Free 14 Day Trial\"**) and feature-exploration CTAs (**\"Explore Newsletter Campaigns\"**). If your product already sells on a free trial, try removing the demo CTA and see whether the path to signup gets simpler.",
       tag: "Funnel",
     },
   ],
@@ -237,13 +237,13 @@ export const sendx: CroTeardownPost = {
     {
       label: "SaaS CRO",
       title: "SaaS traffic but no signups? Here's why",
-      description: "Traffic without conversions is a messaging problem, not a traffic problem.",
+      description: "When traffic doesn't convert, the messaging is usually the problem.",
       href: "/blog/saas-traffic-but-no-signups",
     },
   ],
   heroTitle: "SendX Homepage Teardown: How an Email Tool Stopped Listing Features and Started Proving Inbox Placement",
-  businessContext: "## The business context behind SendX's redesign\n\nSendX launched in 2018 as a budget-friendly alternative to Mailchimp, the email marketing category's default tool for small businesses. The early 2019 homepage reflects that position: a feature-complete alternative at a lower price point. The H1 \"Intuitive, Feature-Rich, Affordable\" is the classic challenger playbook: match the leader on features, beat it on price, and describe yourself as easier to use.\n\nBetween 2019 and 2026, the email marketing category split. Klaviyo claimed ecommerce. HubSpot claimed mid-market CRM. Mailchimp was acquired by Intuit and moved upmarket. In this environment, being \"affordable and feature-rich\" stopped being a differentiator: every sub-$50/month email tool made the same claim. SendX narrowed its positioning to one dimension it could back with a number: inbox placement. The current H1, \"Send unlimited emails. Land in the inbox. That's it.\", speaks to users who have had deliverability problems with other tools.\n\nThe \"Ready to make email work again?\" section heading points the same way. It implies that email is not working with the visitor's current tool, and that SendX is the fix. For SaaS teams in crowded categories, the takeaway is that a specific, category-level proof point (here, inbox placement) can be easier to defend than a list of features.",
-  quickAnswer: "SendX's biggest homepage change between 2019 and 2026 was replacing its three-adjective H1, **\"Intuitive, Feature-Rich, Affordable Email Marketing Software\"**, with a three-sentence deliverability promise: **\"Send unlimited emails. Land in the inbox. That's it.\"** The page now speaks to businesses that have had deliverability problems with their current email tool; the section heading **\"Ready to make email work again?\"** is an explicit competitor-migration signal. If you cannot back your deliverability claim with a specific, verifiable number (like SendX's \"95–98% inbox placement across 4.4 billion emails\"), this positioning will read as marketing copy rather than proof.",
+  businessContext: "## The business context behind SendX's redesign\n\nSendX launched in 2018 as a budget-friendly alternative to Mailchimp, the email marketing category's default tool for small businesses. The 2019 homepage pitched exactly that. Its H1, \"Intuitive, Feature-Rich, Affordable\", is the standard challenger move. Match the leader on features, undercut it on price, claim to be easier to use.\n\nBetween 2019 and 2026, the email marketing category split. Klaviyo claimed ecommerce. HubSpot claimed mid-market CRM. Mailchimp was acquired by Intuit and moved upmarket. Once every sub-$50/month email tool called itself \"affordable and feature-rich\", the phrase stopped setting anyone apart. SendX picked the one thing it could put a number on, inbox placement. The current H1, \"Send unlimited emails. Land in the inbox. That's it.\", is written for people who have had deliverability trouble with another tool.\n\nThe \"Ready to make email work again?\" section heading makes the same pitch. It assumes email isn't working with the visitor's current tool and offers SendX as the fix. If you sell in a crowded category, one outcome you can prove with a number (for SendX, inbox placement) is easier to defend than a feature list.",
+  quickAnswer: "SendX's biggest homepage change between 2019 and 2026 was replacing its three-adjective H1, **\"Intuitive, Feature-Rich, Affordable Email Marketing Software\"**, with a three-sentence deliverability promise: **\"Send unlimited emails. Land in the inbox. That's it.\"** The page is now written for businesses whose current email tool has deliverability problems, and the section heading **\"Ready to make email work again?\"** speaks straight to people ready to switch. If you cannot back your deliverability claim with a specific, verifiable number (like SendX's \"95–98% inbox placement across 4.4 billion emails\"), visitors will read this kind of promise as marketing copy.",
   marketingSummaryCards: [
     {
       label: "Positioning shift",
