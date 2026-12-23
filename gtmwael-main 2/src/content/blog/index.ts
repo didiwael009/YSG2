@@ -18,6 +18,7 @@ import { goodColdEmailOpenRate } from "./articles/good-cold-email-open-rate";
 import { b2bSaasLeadGenerationStrategies } from "./articles/b2b-saas-lead-generation-strategies";
 import { saasDemandGeneration } from "./articles/saas-demand-generation";
 import { saasGoToMarketStrategy } from "./articles/saas-go-to-market-strategy";
+import { saasConversionRateBenchmarks } from "./articles/saas-conversion-rate-benchmarks";
 
 export type { BlogBlock, BlogFaq, BlogPost, InternalLink, RelatedPost } from "./types";
 
@@ -41,6 +42,7 @@ export const blogPosts: BlogPost[] = [
   b2bSaasLeadGenerationStrategies,
   saasDemandGeneration,
   saasGoToMarketStrategy,
+  saasConversionRateBenchmarks,
 ];
 
 export const getBlogPostBySlug = (slug: string) =>
