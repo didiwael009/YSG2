@@ -172,11 +172,30 @@ const EXTRACT_PAGE_TEXT_SCRIPT = `(() => {
     return 'body_cta';
   }
 
+  // Headline as a visitor sees it: the visible h1 with the largest type, read from
+  // the live page. The first h1 in the DOM can be a hidden menu title, and
+  // textContent glues lines and hidden words together.
+  function visibleHeadline() {
+    var best = '', bestSize = 0;
+    document.querySelectorAll('h1').forEach(function(el) {
+      var r = el.getBoundingClientRect();
+      var s = getComputedStyle(el);
+      if (r.width < 2 || r.height < 2 || s.visibility === 'hidden') return;
+      for (var n = el; n; n = n.parentElement) {
+        if (getComputedStyle(n).opacity === '0') return;
+      }
+      var size = parseFloat(s.fontSize) || 0;
+      var text = clean(el.innerText);
+      if (text && size > bestSize) { best = text; bestSize = size; }
+    });
+    return best;
+  }
+
   var title = document.title || '';
   var metaEl = document.querySelector('meta[name="description"]');
   var metaDescription = metaEl ? (metaEl.getAttribute('content') || '') : '';
 
-  var h1 = unique(Array.from(bodyClone.querySelectorAll('h1')).map(function(el) { return getText(el); }));
+  var h1 = unique([visibleHeadline()].concat(Array.from(bodyClone.querySelectorAll('h1')).map(function(el) { return getText(el); })));
   var h2 = unique(Array.from(bodyClone.querySelectorAll('h2')).map(function(el) { return getText(el); }));
   var h3 = unique(Array.from(bodyClone.querySelectorAll('h3')).map(function(el) { return getText(el); }));
 

@@ -1,5 +1,14 @@
 import type { LessonCard } from "@/lib/cro-teardown";
 
+/** Lesson cards are plain text: drop the ** markers the generator may leave. */
+const plain = (lesson: LessonCard): LessonCard =>
+  Object.fromEntries(
+    Object.entries(lesson).map(([k, v]) => [
+      k,
+      typeof v === "string" ? v.replace(/\*\*/g, "") : Array.isArray(v) ? v.map((x) => x.replace(/\*\*/g, "")) : v,
+    ]),
+  ) as unknown as LessonCard;
+
 const LessonCards = ({ lessons, companyName }: { lessons: LessonCard[]; companyName: string }) => (
   <section id="lessons" className="scroll-mt-28">
     {/* Hero header */}
@@ -20,7 +29,7 @@ const LessonCards = ({ lessons, companyName }: { lessons: LessonCard[]; companyN
 
     {/* Pattern cards */}
     <div>
-      {lessons.map((lesson, index) => {
+      {lessons.map(plain).map((lesson, index) => {
         const num = lesson.number ?? String(index + 1).padStart(2, "0");
         const hasRich = !!(lesson.h2 && lesson.signals?.length);
 

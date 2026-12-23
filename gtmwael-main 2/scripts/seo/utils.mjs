@@ -141,17 +141,15 @@ export const readCroTeardownPosts = async () => {
 };
 
 /**
- * Parses the Quick Answer section from an article body to produce a FAQPage entry.
- * Looks for the first "## Quick answer" heading and takes its following paragraph as the answer.
+ * Builds the FAQPage entry from the quick answer shown on the page, so structured
+ * data never says something the visitor cannot read. Cut at a sentence end.
  */
-const parseFaqFromArticleBody = (articleBody, companyName, fromLabel, toLabel) => {
-  if (!articleBody) return null;
-  const qaMatch = articleBody.match(/^## .*quick answer.*$/mi);
-  if (!qaMatch) return null;
-  const afterQa = articleBody.slice(articleBody.indexOf(qaMatch[0]) + qaMatch[0].length);
-  const paragraphs = afterQa.split(/\n\n+/).map((p) => p.trim()).filter((p) => p && !p.startsWith("#"));
-  if (paragraphs.length === 0) return null;
-  const answer = paragraphs[0].replace(/\*\*/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").slice(0, 500);
+const faqFromQuickAnswer = (quickAnswer, companyName, fromLabel, toLabel) => {
+  const text = (quickAnswer ?? "").replace(/\*\*/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").trim();
+  if (!text) return null;
+  const cut = text.slice(0, 500);
+  const end = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf('." '), cut.lastIndexOf('". '));
+  const answer = text.length <= 500 || end < 0 ? cut : cut.slice(0, end + 2).trim();
   const question = `What changed on ${companyName}'s homepage between ${fromLabel} and ${toLabel}?`;
   return [{ question, answer }];
 };
@@ -183,7 +181,7 @@ export const createCroTeardownSeoRoutes = (posts) =>
     schemaDatePublished: post.datePublished,
     schemaDateModified: post.dateModified ?? post.publishedAt ?? post.datePublished,
     schemaIncludeGlobal: true,
-    faq: parseFaqFromArticleBody(post.articleBody, post.companyName, post.fromLabel, post.toLabel),
+    faq: faqFromQuickAnswer(post.quickAnswer, post.companyName, post.fromLabel, post.toLabel),
   }));
 
 export const suppressKnownSsrNoise = () => {

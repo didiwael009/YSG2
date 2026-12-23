@@ -133,10 +133,12 @@ function buildSummaryCards(pack: EvidencePack, quality: DataQuality): SummaryCar
 
   // 4. Navigation / CTAs
   const navTotal = quality.navAdded + quality.navRemoved;
+  // diff.ts keeps at most 8 nav labels per side, so 8 means "8 or more".
+  const navCount = (n: number) => (n >= 8 ? '8+' : `${n}`);
   if (navTotal > 0) {
     cards.push({
       label: 'Navigation',
-      value: `${quality.navAdded} added · ${quality.navRemoved} removed`,
+      value: `${navCount(quality.navAdded)} added · ${navCount(quality.navRemoved)} removed`,
       note: navTotal > 6 ? 'Navigation overhauled' : 'Navigation updated',
     });
   } else {

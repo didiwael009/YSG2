@@ -64,12 +64,17 @@ function nonEmpty(s: string | null | undefined): s is string {
   return typeof s === 'string' && s.trim().length > 0;
 }
 
+/** Comparison key for a label: case, spacing and trailing arrows do not make a new label. */
+function labelKey(s: string): string {
+  return s.replace(/[→›»>]+\s*$/, '').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+
 function setDiff(a: string[], b: string[]): { added: string[]; removed: string[] } {
   // Case-insensitive comparison: "Contact Sales" and "contact sales" are the same
   // logical label. We compare on lowercased keys but keep the original casing from
   // each array in the output so article prose can quote the text accurately.
-  const saKeys = new Map(a.map(x => [x.trim().toLowerCase(), x]));
-  const sbKeys = new Map(b.map(x => [x.trim().toLowerCase(), x]));
+  const saKeys = new Map(a.map(x => [labelKey(x), x]));
+  const sbKeys = new Map(b.map(x => [labelKey(x), x]));
   return {
     added:   [...sbKeys.entries()].filter(([k]) => !saKeys.has(k)).map(([, v]) => v),
     removed: [...saKeys.entries()].filter(([k]) => !sbKeys.has(k)).map(([, v]) => v),
@@ -193,7 +198,7 @@ export function computeDiff(
   fromMonth: string,
   toMonth: string,
 ): DiffResult {
-  // H1 — compare only the primary headline (first h1)
+  // H1 — compare only the primary headline (first h1: the extractor puts the visible one first)
   const headlines: TextChange[] = [];
   const fromH1 = fromText.h1?.[0]?.trim();
   const toH1 = toText.h1?.[0]?.trim();
@@ -241,6 +246,17 @@ export function computeDiff(
   const bodyCta    = setDiff(cleanCtas(byType(fromElements, 'body_cta')),   cleanCtas(byType(toElements, 'body_cta')));
   const footerLink = setDiff(cleanNav(byType(fromElements, 'footer_link')), cleanNav(byType(toElements, 'footer_link')));
   const nav        = setDiff(cleanNav(byType(fromElements, 'nav_link')),    cleanNav(byType(toElements, 'nav_link')));
+
+  // A label counts as added/removed only if it is absent from the whole other page.
+  // A button that moved between header, hero, body and footer was not removed.
+  const labelsOf = (text: PageText, els: TypedElement[]) =>
+    new Set([...els.map(e => e.text), ...(text.ctas ?? []), ...(text.navLinks ?? [])].map(labelKey));
+  const fromLabels = labelsOf(fromText, fromElements);
+  const toLabels   = labelsOf(toText, toElements);
+  for (const bucket of [heroCTA, bodyCta, footerLink, nav]) {
+    bucket.added   = bucket.added.filter(s => !fromLabels.has(labelKey(s)));
+    bucket.removed = bucket.removed.filter(s => !toLabels.has(labelKey(s)));
+  }
 
   // ctaAdded/Removed = union of hero + body; backward-compat for evidence-pack + article schema.
   const dedupeByKey = (arr: string[]) => {
