@@ -128,7 +128,7 @@ export function parseTab(value: string | null): MagazineTab {
 /** Guides that live outside /blog/*: listed on the magazine so they keep their inbound link from /blog. */
 export const extraGuides: CardRef[] = [
   {
-    title: "B2B SaaS Marketing Strategy: What to Fix Before Scaling Traffic",
+    title: "B2B SaaS Marketing Strategy: What to Fix Before Scaling Traffic (3 Real Cases)",
     href: "/b2b-saas-marketing-strategy",
     date: "2026-05-17",
     label: "B2B SaaS Growth",
@@ -141,7 +141,7 @@ export const extraGuides: CardRef[] = [
     },
   },
   {
-    title: "SaaS Marketing Plan: A Practical Framework for Founders",
+    title: "B2B SaaS Marketing Plan: Fix the Message Before the Channel (4 Case Studies)",
     href: "/saas-marketing-plan",
     date: "2026-05-17",
     label: "SaaS GTM",

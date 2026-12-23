@@ -345,9 +345,9 @@ export const seoRoutes: SeoRoute[] = [
   },
   {
     path: "/meta-ads-for-saas",
-    title: "Meta Ads for SaaS | B2B Lead Generation | YSG",
-    socialTitle: "Meta Ads for SaaS: Creative, Funnel, and Conversion",
-    description: "I help B2B SaaS founders run Meta Ads that convert — with the right offer angle, creative, landing page, tracking, and retargeting path.",
+    title: "Facebook & Meta Ads for SaaS: The Offer That Cut CPL to £3.47",
+    socialTitle: "Facebook Ads for SaaS: Why the Offer, Not the Budget, Cut CPL to £3.47",
+    description: "Facebook Ads for SaaS, from real accounts: how a new offer took cost per lead from £34.31 to £3.47, and what to fix before you raise the budget.",
     type: "service",
     schemaType: "Service",
     serviceTypeName: "Meta Ads Strategy and Management for B2B SaaS",
@@ -355,9 +355,9 @@ export const seoRoutes: SeoRoute[] = [
     changefreq: "monthly",
     image: "/meta-ads-for-saas-creative-funnel-conversion-wael-aouididi.webp",
     datePublished: "2026-05-17",
-    dateModified: "2026-05-17",
+    dateModified: "2026-12-23",
     breadcrumbs: [{ name: "Meta Ads for SaaS", path: "/meta-ads-for-saas" }],
-    excerpt: "Most SaaS Meta Ads fail because the offer, creative, landing page, and tracking are not connected. I fix the system before scaling spend.",
+    excerpt: "Same product, almost the same reach, ten times the leads. What changed was the offer. Here is the system behind it.",
     links: [
       { label: "SaaS GTM strategy", path: "/saas-marketing-agency" },
       { label: "SaaS landing page", path: "/landing-page-for-saas" },
@@ -368,67 +368,67 @@ export const seoRoutes: SeoRoute[] = [
     ],
     faq: [
       {
-        question: "Should B2B SaaS Meta Ads send traffic to a pricing page or a demo page?",
-        answer: "Neither by default — it depends on whether your pricing is self-serve or sales-led. If pricing is public and a buyer can start without talking to sales, the pricing page converts better because it answers the question the ad just created. If pricing is sales-led or enterprise, the pricing page adds friction and a demo page with a specific outcome promise works better. The more common failure is sending cold Meta traffic to either one: both assume the visitor already knows what you do. For cold audiences, a dedicated landing page that restates the ad's promise usually beats both.",
-      },
-      {
-        question: "How do you optimise the post-click experience for B2B SaaS Meta Ads traffic?",
-        answer: "The post-click experience fails when the landing page resets the context the ad created. Match the headline to the ad's exact language, carry the same visual across (if the ad showed a product screenshot, show it above the fold), and size the ask to the temperature of the traffic — cold Meta traffic rarely converts on a demo request. Judge the page on whether visitors reach a first meaningful action, not on bounce rate.",
-      },
-      {
-        question: "Should B2B SaaS Meta Ads use Meta lead forms or send traffic to landing pages?",
-        answer: "Lead forms produce more leads at lower cost and lower qualification; landing pages produce fewer, better-qualified ones. For B2B SaaS the decision usually comes down to sales capacity. If the team can work volume and disqualify quickly, lead forms fill the pipeline faster. If sales time is scarce, the friction of a landing page does the qualifying for you. A common middle path is lead forms for warm retargeting audiences and landing pages for cold prospecting.",
-      },
-      {
-        question: "How do you A/B test landing pages for B2B SaaS Meta Ads campaigns?",
-        answer: "Test the page and the ad as one unit rather than separately. Meta reallocates budget continuously, so a page test running underneath an optimising campaign is confounded — the traffic mix shifts while the test is live. Either freeze the campaign structure for the duration of the test, or run it against a fixed audience with manual bidding. And test something that changes the argument — headline, offer, or CTA — not button colours.",
-      },
-      {
-        question: "When does it make sense for a B2B SaaS to bring Meta Ads in-house?",
-        answer: "When creative production becomes the bottleneck rather than strategy. An external partner is efficient at setup, account structure, and diagnosis. Once the account is stable and the constraint is shipping enough creative variations each week, in-house usually wins because the feedback loop with product and customer support is shorter. Before that point, bringing it in-house typically means one person learning on live budget.",
-      },
-      {
         question: "Do Meta Ads work for B2B SaaS?",
-        answer: "Yes, but with conditions. Meta Ads work for B2B SaaS when the product solves a problem a specific audience recognises, the ACV justifies paid acquisition costs, the landing page and tracking are ready, and there is a lower-friction entry point beyond a cold demo request. Without these conditions, the channel produces data on why it is not working — not pipeline.",
+        answer: "Yes, with conditions. The product has to solve a problem a specific audience recognises, the ACV has to justify paid acquisition, the landing page and tracking have to be ready, and you need an entry point lighter than a cold demo request. Without those, the channel produces data on why it fails, not pipeline. For the full comparison, see Google Ads vs Meta Ads SaaS landing page strategy.",
       },
       {
-        question: "What is a reasonable budget to start Meta Ads for SaaS?",
-        answer: "There is no universal number. The more important question is whether the landing page, offer, and tracking are ready before the budget is set. Spending more on a broken system produces more expensive failures, not better results.",
+        question: "How much budget do Meta Ads for SaaS need?",
+        answer: "There is no universal number, and the published ones disagree. TripleDart's page recommends $2,000 to $5,000 a month, then a minimum of $7,500 to $10,000, and also asks for 50 conversions per ad set per month. PPC Hero gives a lower floor for testing: at least $50 a day for the first 2 to 3 weeks. The more useful question is whether the offer, page and tracking are ready. More budget on a broken system produces more expensive failures.",
       },
       {
-        question: "Should I use Meta Ads or Google Ads for SaaS?",
-        answer: "Google Ads capture active intent — people searching for a solution. Meta Ads create demand by reaching people before they search. For most early-stage SaaS products, Google Ads convert better at lower volume. Meta Ads scale better once creative, offer, and retargeting are working.",
+        question: "Should Meta Ads send traffic to a pricing page or a demo page?",
+        answer: "Neither by default. It depends on whether your pricing is self-serve or sales-led. If pricing is public and a buyer can start without sales, the pricing page answers the question the ad just raised. If pricing is sales-led or enterprise, a demo page with a specific outcome works better. The more common mistake is sending cold traffic to either one, since both assume the visitor already knows you. For cold audiences, a dedicated page that restates the ad's promise usually beats both. See SaaS landing page for how those are built.",
       },
       {
-        question: "Why are my Meta Ads getting clicks but no demos?",
-        answer: "The most common cause is a mismatch between the ad and the landing page — different language, different ICP signal, or a generic page that resets the visitor's context. The second cause is a high-friction CTA asking for too much from cold traffic. Both are fixable before increasing spend.",
+        question: "How do I improve the post-click experience?",
+        answer: "Do not reset the context the ad created. Match the headline to the ad's exact words, carry the same visual above the fold, and size the ask to the temperature of the traffic. Judge the page on whether visitors reach a first meaningful action, not on bounce rate. It is the same discipline as SaaS conversion rate optimisation, applied to paid traffic.",
       },
       {
-        question: "What creative format works best for SaaS Meta Ads?",
-        answer: "For cold traffic, problem-led creative that opens with a specific pain the ICP recognises tends to outperform product-led creative. For retargeting, proof-led creative works better because the audience already has context. Measure cost-per-result, not click-through rate.",
+        question: "Should I use Meta lead forms or a landing page?",
+        answer: "Lead forms bring more leads at a lower cost and lower qualification. Landing pages bring fewer, better qualified ones. TripleDart finds instant form leads weaker than landing page leads and keeps forms for gated content, not demo requests. The deciding factor is often sales capacity. If your team can work volume and disqualify fast, forms fill the pipeline. If sales time is scarce, the friction of a landing page does the qualifying.",
       },
       {
-        question: "How does the Meta Ads landing page connect to SaaS conversion rate optimisation?",
-        answer: "They are the same problem viewed from different angles. Paid traffic exposes conversion problems faster because every non-converting visitor has a direct cost. A SaaS conversion rate optimisation audit and a Meta Ads setup often need to happen together — fixing the ads without fixing the page leaves most of the opportunity on the table.",
+        question: "How do I test a landing page behind Meta Ads?",
+        answer: "Test the page and the ad as one unit. Meta moves budget constantly, so a page test under an optimising campaign gets a shifting traffic mix. Freeze the campaign structure while the test runs, or run it on a fixed audience with manual bidding. Test something that changes the argument (headline, offer, CTA), not button colours.",
       },
       {
-        question: "Can Meta Ads replace cold email for SaaS?",
-        answer: "Not usually at early stage. Cold email for SaaS reaches a specific named ICP directly and can generate pipeline with a small, well-targeted list. Meta Ads require more infrastructure and produce results more slowly. Most B2B SaaS founders benefit from running both as part of a connected acquisition system.",
+        question: "When should I bring Meta Ads in-house?",
+        answer: "When creative production becomes the bottleneck rather than strategy. An external partner is efficient at setup, account structure and diagnosis. Once the account is stable and the constraint is shipping enough variations each week, in-house usually wins because the loop with product and support is shorter. Before that, it usually means one person learning on live budget.",
+      },
+      {
+        question: "Google Ads or Meta Ads for SaaS?",
+        answer: "Google Ads capture active intent, people searching for a solution. Meta Ads create demand before people search. For most early-stage SaaS, Google converts better at lower volume. Meta scales better once creative, offer and retargeting work. The full breakdown is in Google Ads vs Meta Ads SaaS landing page strategy.",
+      },
+      {
+        question: "Why do my Meta Ads get clicks but no conversions?",
+        answer: "The most common cause is a mismatch between ad and page: different words, a different buyer signal, or a generic page that resets context. The second is a high-friction CTA that asks too much of cold traffic. Both can be fixed before you raise spend.",
+      },
+      {
+        question: "What creative works best for SaaS on Meta?",
+        answer: "For cold traffic, creative that opens with a pain the buyer recognises tends to beat product-led creative. For retargeting, proof-led creative works better because the audience already has context. Measure cost per result, not CTR.",
+      },
+      {
+        question: "How do Meta Ads and conversion rate optimisation relate?",
+        answer: "They are the same problem seen from two sides. Paid traffic exposes conversion problems faster, because every visitor who leaves has a direct cost. A SaaS conversion rate optimisation audit and a Meta Ads setup often need to happen together. Fixing the ads without the page leaves most of the gain on the table.",
+      },
+      {
+        question: "Should I run Meta Ads or cold email first?",
+        answer: "Usually cold email at an early stage. Cold email for SaaS reaches a named buyer directly and can build pipeline from a small, well-targeted list. Meta Ads need more infrastructure and pay back more slowly. Most B2B SaaS founders benefit from running both inside one connected acquisition system.",
       },
     ],
   },
   {
     path: "/saas-marketing-plan",
-    title: "SaaS Marketing Plan for B2B Founders | Framework | YSG",
-    socialTitle: "SaaS Marketing Plan: A Practical Framework for Founders",
-    description: "Most SaaS marketing plans start with channels. This framework starts with positioning, conversion, and trust — then adds traffic.",
+    title: "SaaS Marketing Plan for B2B: Fix the Message Before the Channel",
+    socialTitle: "B2B SaaS Marketing Plan: Fix the Message Before the Channel (4 Case Studies)",
+    description: "A B2B SaaS marketing plan that starts with positioning, the page and tracking, then adds channels. Four case studies and a one-page template.",
     type: "article",
     schemaType: "Article",
     priority: 0.8,
     changefreq: "monthly",
     image: "/saas-marketing-plan-framework-founders-wael-aouididi.webp",
     datePublished: "2026-05-17",
-    dateModified: "2026-05-17",
+    dateModified: "2026-12-23",
     breadcrumbs: [{ name: "SaaS Marketing Plan", path: "/saas-marketing-plan" }],
     links: [
       { label: "SaaS marketing agency alternative", path: "/saas-marketing-agency" },
@@ -441,27 +441,31 @@ export const seoRoutes: SeoRoute[] = [
     faq: [
       {
         question: "What should a SaaS marketing plan include?",
-        answer: "A SaaS marketing plan should include: a clear ICP definition, a positioning statement that explains why a specific buyer would choose this product over alternatives, a landing page and conversion path that earns trust, basic tracking so decisions are based on data, a primary acquisition channel with a 90-day goal, and a follow-up system. Plans that skip the first three and jump straight to channels tend to produce expensive, inconclusive results.",
+        answer: "A clear ICP, a positioning statement that explains why a specific buyer would choose this product over alternatives, a landing page and conversion path that earn trust, basic tracking, one primary acquisition channel with a 90-day goal, and a follow-up system. Plans that skip the first three and jump to channels tend to produce expensive, inconclusive results.",
       },
       {
         question: "How long should a SaaS marketing plan be?",
-        answer: "Long enough to be useful, short enough to be used. A one-page framework with honest answers is more valuable than a 40-slide deck that nobody acts on. The goal is clarity about what to fix first and in what order — not comprehensiveness.",
+        answer: "Long enough to be useful, short enough to be used. A one-page framework with honest answers is worth more than a 40-slide deck nobody acts on. The point is clarity about what to fix first and in what order.",
+      },
+      {
+        question: "How much should a B2B SaaS company spend on marketing?",
+        answer: "The median is 8% of ARR according to the SaaS Capital survey of more than 1,000 companies, around 13% for PLG and around 9% for sales-led companies (Prospeo). Spend it on the weakest step of the plan first.",
       },
       {
         question: "When should an early-stage SaaS founder start investing in marketing?",
-        answer: "As early as possible — but in the right order. Positioning and landing page work should happen before significant acquisition spend. Cold email can start earlier because it provides fast feedback on positioning and offer angle. Paid ads and SEO make more sense once the conversion path is validated.",
+        answer: "Early, but in the right order. Positioning and landing page work should come before significant acquisition spend. Cold email can start sooner because it gives fast feedback on positioning and offer angle. Paid ads and SEO make more sense once the conversion path is validated.",
       },
       {
         question: "Should a SaaS marketing plan include SEO?",
-        answer: "Yes, for most SaaS products. SEO compounds over time and produces qualified organic traffic that supports trust. But SEO is a medium-term channel — it rarely produces meaningful results in under six months. It should be part of the plan, but not the only channel for a founder who needs pipeline now.",
+        answer: "Yes, for most SaaS products. SEO compounds and brings qualified organic traffic that supports trust. It is a medium-term channel: Prospeo estimates 6 to 12 months before meaningful traffic and 2 to 3 years for the full effect. Keep it in the plan, but not as the only channel for a founder who needs pipeline now.",
       },
       {
         question: "What is the difference between a SaaS marketing plan and a SaaS GTM strategy?",
-        answer: "A GTM strategy defines the overall approach: who you are selling to, how you will reach them, and what the commercial model looks like. A marketing plan is the execution layer: which specific channels, activities, and timelines will be used to generate pipeline. The GTM strategy should exist before the marketing plan is built.",
+        answer: "A GTM strategy defines the overall approach: who you sell to, how you reach them and what the commercial model looks like. A marketing plan is the execution layer: which channels, activities and timelines will generate pipeline. The GTM strategy should exist before the marketing plan is built.",
       },
       {
         question: "How do I know if my SaaS marketing plan is working?",
-        answer: "Measure pipeline, not activity. The right metrics are demos booked, trials started, and qualified pipeline created — not email open rates, page views, or social followers. If activity is high but pipeline is flat, the problem is usually positioning, landing page, or conversion path — not channel execution.",
+        answer: "Measure pipeline, not activity. The metrics that count are demos booked, trials started and qualified pipeline created, not open rates, page views or followers. If activity is high and pipeline is flat, the problem is usually positioning, landing page or conversion path, not channel execution.",
       },
     ],
   },
@@ -626,16 +630,16 @@ export const seoRoutes: SeoRoute[] = [
   },
   {
     path: "/b2b-saas-marketing-strategy",
-    title: "B2B SaaS Marketing Strategy: Fix This Before Scaling",
-    socialTitle: "B2B SaaS Marketing Strategy: What to Fix Before Scaling Traffic",
-    description: "B2B SaaS teams often scale before strategy is clear. Fix ICP, positioning, buyer journey, channels, and conversion before adding traffic.",
+    title: "B2B SaaS Marketing Strategy: What to Fix Before Scaling Traffic",
+    socialTitle: "B2B SaaS Marketing Strategy: What to Fix Before Scaling Traffic (3 Real Cases)",
+    description: "A B2B SaaS marketing strategy is the order of your decisions. Three real cases show why ICP, positioning and conversion come before channels.",
     type: "article",
     schemaType: "Article",
     priority: 0.8,
     changefreq: "monthly",
     image: "/b2b-saas-marketing-strategy-framework-wael-aouididi.webp",
     datePublished: "2026-05-17",
-    dateModified: "2026-05-17",
+    dateModified: "2026-12-23",
     breadcrumbs: [{ name: "B2B SaaS Marketing Strategy", path: "/b2b-saas-marketing-strategy" }],
     links: [
       { label: "SaaS GTM strategy", path: "/saas-marketing-agency" },
@@ -648,27 +652,27 @@ export const seoRoutes: SeoRoute[] = [
     faq: [
       {
         question: "What is a B2B SaaS marketing strategy?",
-        answer: "A B2B SaaS marketing strategy is the set of decisions that connects ICP, positioning, buyer journey, channel selection, conversion path, and pipeline measurement into a system that turns the right attention into qualified pipeline. It is not a channel plan — it is the thinking that makes channel execution worth doing.",
+        answer: "It is the set of decisions that connects ICP, positioning, buyer journey, channel selection, conversion path, and pipeline measurement into one system. That system turns the right attention into qualified pipeline. A channel plan is only the last part of it.",
       },
       {
         question: "How do you create a B2B SaaS marketing strategy?",
-        answer: "Start with ICP and positioning — not channels. Map the buyer journey to understand what stage of awareness your buyers are in. Choose channels that match buyer intent. Fix the conversion path. Set up tracking that connects marketing to pipeline. Add follow-up to close the gap between interest and decision.",
+        answer: "Start with ICP and positioning, not channels. Map the buyer journey to see which stage of awareness your buyers are in. Choose channels that match buyer intent. Fix the conversion path. Set up tracking that connects marketing to pipeline. Add follow-up to close the gap between interest and decision.",
       },
       {
         question: "What channels work best for B2B SaaS?",
-        answer: "It depends on the ICP, buyer awareness stage, ACV, and sales motion. Cold email works best for narrow ICPs with painful, specific problems. SEO works best when buyers actively search for the problem or category. Paid ads work best once the conversion path is validated. LinkedIn works best when trust and education matter.",
+        answer: "It depends on the ICP, the buyer's awareness stage, ACV, and the sales motion. Cold email works best for narrow ICPs with painful, specific problems. SEO works best when buyers search for the problem or category. Paid ads work best once the conversion path is validated. LinkedIn works best when trust and education matter.",
       },
       {
         question: "What is the difference between a SaaS marketing strategy and a GTM strategy?",
-        answer: "A GTM strategy defines the overall commercial approach: who you are selling to, how you will reach them, and how the sales motion works. A marketing strategy is focused on how marketing creates demand and pipeline within that direction.",
+        answer: "A GTM strategy defines the overall commercial approach. A marketing strategy focuses on how marketing creates demand and pipeline within that direction.",
       },
       {
         question: "How long does a B2B SaaS marketing strategy take to work?",
-        answer: "Cold email can produce pipeline within weeks if ICP, offer, and infrastructure are right. SEO typically takes six to twelve months to compound meaningfully. Paid ads need two to three months minimum to generate optimisation data. Fixing the foundations — positioning, landing page, conversion path — produces results across every channel simultaneously.",
+        answer: "There is no universal timeline. Two published cases give a sense of range. Zembra's revenue grew 4× over 8 months after repositioning and outbound. Shipzzer reached the Google Top 3 and a 50% cold email open rate within 90 days. In both, the positioning was fixed before the channels launched.",
       },
       {
         question: "Should early-stage SaaS founders focus on SEO, ads, or outbound first?",
-        answer: "For most early-stage B2B SaaS founders, cold email is the highest-leverage starting point. It provides fast feedback on positioning and offer, requires no paid spend, and produces qualified conversations quickly when the ICP is specific. SEO should run in parallel as a medium-term investment. Paid ads make sense once the conversion path is validated.",
+        answer: "For most early-stage B2B SaaS founders, cold email is the highest-leverage starting point. It gives fast feedback on positioning and offer, needs no paid spend, and produces qualified conversations quickly when the ICP is specific. SEO can run in parallel as a medium-term investment. Paid ads make sense once the conversion path is validated.",
       },
     ],
   },

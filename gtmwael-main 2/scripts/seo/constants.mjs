@@ -173,19 +173,19 @@ export const routeContent = {
     ],
   },
   "/meta-ads-for-saas": {
-    intro: "I help B2B SaaS founders run Meta Ads that convert — with the right offer angle, creative, landing page, tracking, and retargeting path built as one connected system.",
+    intro: "Facebook Ads for SaaS, from real accounts: how a new offer took cost per lead from £34.31 to £3.47, and what to fix before you raise the budget.",
     sections: [
       {
         heading: "Why SaaS Meta Ads fail",
-        body: "Most SaaS Meta Ads fail because founders blame the platform, the audience, or the budget — when the real problem is earlier. The offer angle is wrong for cold traffic. The creative does not earn attention. The landing page is not built for paid traffic. Tracking is incomplete. There is no retargeting path. Fix all five and the channel works.",
+        body: "The offer is wrong for cold traffic, the creative does not earn attention, the landing page is not built for paid traffic, tracking is incomplete, or there is no retargeting path.",
       },
       {
         heading: "What I fix before scaling spend",
-        body: "Offer angle for cold traffic, creative testing with cost-per-result decisions, landing page alignment to the exact ad angle, pixel and CAPI tracking configuration, and a structured retargeting path from awareness to conversion — connected to the full GTM system, not running in isolation.",
+        body: "The offer, the creative tests, the landing page, Pixel and CAPI tracking, and the retargeting path, as one connected system.",
       },
       {
         heading: "Proof",
-        body: "GrowApp: CPL dropped from £30+ to £3–7, 847 trial requests in 6 months. DTC Skincare: ROAS went from 1.2 to 3.1, CPA dropped from £42 to £23. Zembra: aligned paid and outbound with repositioned messaging contributing to 4X revenue growth.",
+        body: "GrowApp: a generic lead form brought 1 lead at £34.31. A direct trial offer brought 10 leads at £3.47 each. Write Your Book: the best campaign reached a 2.86% CTR and a £0.19 CPC.",
       },
     ],
     links: [
@@ -196,15 +196,15 @@ export const routeContent = {
     ],
   },
   "/saas-marketing-plan": {
-    intro: "A practical SaaS marketing plan framework for B2B founders covering positioning, acquisition channels, landing pages, cold email, paid ads, and conversion in one connected system.",
+    intro: "A B2B SaaS marketing plan that starts with positioning, the page and tracking, then adds channels. Four case studies and a one-page template.",
     sections: [
       {
         heading: "Why most SaaS marketing plans fail",
-        body: "The most common mistake is treating each channel as a separate plan. SEO is disconnected from the landing page. Cold email is disconnected from positioning. Ads are disconnected from conversion. A working SaaS marketing plan connects all channels around one clear offer and one clear buyer.",
+        body: "Most plans are built backwards. They open with ads, content or outreach, before the positioning, the landing page and the conversion path are clear.",
       },
       {
-        heading: "The order that works for early-stage B2B SaaS",
-        body: "Start with positioning clarity. Then fix the landing page. Then add one acquisition channel at a time — either cold email or paid ads first. Once one channel converts reliably, layer the second. SEO content supports both.",
+        heading: "The order that works for B2B SaaS",
+        body: "Positioning, landing page, conversion path, tracking, acquisition channels, then follow-up. A channel amplifies what already exists.",
       },
     ],
     links: [
@@ -265,15 +265,15 @@ export const routeContent = {
     ],
   },
   "/b2b-saas-marketing-strategy": {
-    intro: "A B2B SaaS marketing strategy framework for founders — positioning, demand creation, demand capture, conversion, and the order in which to build the GTM system for early pipeline.",
+    intro: "A B2B SaaS marketing strategy is the order of your decisions. Three real cases show why ICP, positioning and conversion come before channels.",
     sections: [
       {
-        heading: "Fix positioning before choosing channels",
-        body: "Most B2B SaaS marketing strategy problems start before the channels. The offer is unclear, the ICP is too broad, and the landing page cannot convert any traffic reliably. Channel selection before these are fixed just burns budget faster.",
+        heading: "Positioning came first in three real cases",
+        body: "Zembra's revenue grew 4× in 8 months after repositioning, a site rebuild and outbound. Shipzzer reached the Google Top 3 and a 50% cold email open rate within 90 days. Pubrella tripled its visit-to-signup conversion rate.",
       },
       {
-        heading: "Demand creation vs demand capture",
-        body: "Cold email and Meta Ads create demand by reaching buyers before they are searching. Google Ads and SEO capture demand from buyers who are already looking. A working B2B SaaS marketing strategy uses both layers in sequence, not simultaneously.",
+        heading: "The order of decisions",
+        body: "ICP, positioning, buyer journey, channel fit, conversion path, then pipeline measurement. Channel choice comes late in that order.",
       },
     ],
     links: [
