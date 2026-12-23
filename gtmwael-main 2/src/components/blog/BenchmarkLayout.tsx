@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import TeardownCTA from "@/components/cro-teardown/TeardownCTA";
 import type { BlogPost } from "@/lib/blog";
 import { BOOKING_URL } from "@/lib/constants";
-import { renderBlock } from "./blocks";
+import { renderBlock, renderInlineText } from "./blocks";
 import PostTitle from "@/components/blog/PostTitle";
 
 const formatDate = (date: string) =>
@@ -157,7 +157,7 @@ const BenchmarkLayout = ({ post }: { post: BlogPost }) => {
                           <summary className="cursor-pointer list-none">
                             <h3 className="inline font-display text-[17px] font-bold text-[#11101a]">{item.question}</h3>
                           </summary>
-                          <p className="mb-0 mt-3 text-[16px] leading-[1.65] text-[#3d3849]">{item.answer}</p>
+                          <p className="mb-0 mt-3 text-[16px] leading-[1.65] text-[#3d3849]">{renderInlineText(item.answer)}</p>
                         </details>
                       ))}
                     </div>

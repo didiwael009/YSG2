@@ -106,7 +106,7 @@ const Footnote = ({ text }: { text?: string }) =>
   text ? <p className={`mt-4 ${MUTED}`}>{renderInlineText(text)}</p> : null;
 
 const CtaButton = ({ label }: { label: string }) => (
-  <Button variant="hero" size="sm" asChild>
+  <Button variant="hero" size="sm" className="h-auto min-h-9 max-w-full whitespace-normal py-2 text-center" asChild>
     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
       {label}
     </a>

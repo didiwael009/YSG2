@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 import Footer from "@/components/Footer";
@@ -8,7 +8,7 @@ import type { BlogPost } from "@/lib/blog";
 import { BOOKING_URL } from "@/lib/constants";
 import { isNewsIssue } from "@/content/blog/magazine";
 import { DARK_BAND } from "./WaelProfile";
-import { SectionLabel, WIDE_BLOCKS, renderBlock } from "./blocks";
+import { SectionLabel, WIDE_BLOCKS, renderBlock, renderInlineText } from "./blocks";
 import BenchmarkLayout from "./BenchmarkLayout";
 import PostTitle from "./PostTitle";
 
@@ -38,7 +38,7 @@ const TocList = ({ items }: { items: BlogPost["toc"] }) => (
 // fetchpriority is not in this React version's types.
 const HIGH_PRIORITY = { fetchpriority: "high" } as Record<string, string>;
 
-const ClassicLayout = ({ post }: { post: BlogPost }) => {
+const ClassicLayout = ({ post, children }: { post: BlogPost; children?: ReactNode }) => {
   const progressRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -132,6 +132,8 @@ const ClassicLayout = ({ post }: { post: BlogPost }) => {
                 ))}
               </div>
 
+              {children}
+
               <div className="max-w-[720px]">
                 {faq.length > 0 ? (
                   <section id="faq" className="mt-16 scroll-mt-20">
@@ -143,7 +145,7 @@ const ClassicLayout = ({ post }: { post: BlogPost }) => {
                           <summary className="cursor-pointer list-none">
                             <h3 className="inline font-serif text-lg font-medium text-heading-light">{item.question}</h3>
                           </summary>
-                          <p className="mb-0 mt-3 text-[17px] leading-[1.65] text-body-light-strong">{item.answer}</p>
+                          <p className="mb-0 mt-3 text-[17px] leading-[1.65] text-body-light-strong">{renderInlineText(item.answer)}</p>
                         </details>
                       ))}
                     </div>
@@ -170,7 +172,7 @@ const ClassicLayout = ({ post }: { post: BlogPost }) => {
                   <span className="mb-3 block font-mono text-[11px] uppercase tracking-[0.12em] text-primary">Next step</span>
                   <h2 className="mb-3 mt-0 font-serif text-[26px] font-medium leading-[1.15] text-white md:text-[32px]">{post.cta.title}</h2>
                   <p className="mb-6 max-w-[560px] text-base leading-[1.65] text-white/80">{post.cta.body}</p>
-                  <Button variant="hero" size="lg" asChild>
+                  <Button variant="hero" size="lg" className="h-auto min-h-11 max-w-full whitespace-normal px-6 py-2.5 text-center" asChild>
                     <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer">
                       {post.cta.button}
                       <ArrowRight className="ml-1 h-4 w-4" />
@@ -208,7 +210,8 @@ const ClassicLayout = ({ post }: { post: BlogPost }) => {
   );
 };
 
-const BlogPostLayout = ({ post }: { post: BlogPost }) =>
-  post.layout === "teardown" ? <BenchmarkLayout post={post} /> : <ClassicLayout post={post} />;
+/** children: page-specific section shown between the article body and the FAQ (classic layout only). */
+const BlogPostLayout = ({ post, children }: { post: BlogPost; children?: ReactNode }) =>
+  post.layout === "teardown" ? <BenchmarkLayout post={post} /> : <ClassicLayout post={post}>{children}</ClassicLayout>;
 
 export default BlogPostLayout;
