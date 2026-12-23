@@ -1,4 +1,5 @@
 import type { CroTeardownPost } from "@/lib/cro-teardown";
+import PostTitle from "@/components/blog/PostTitle";
 
 const formatDate = (date: string) =>
   new Intl.DateTimeFormat("en", { month: "long", day: "numeric", year: "numeric" }).format(
@@ -18,8 +19,8 @@ const TeardownHero = ({ post }: { post: CroTeardownPost }) => {
           <span className="mb-3 inline-block text-[11px] font-black uppercase tracking-[0.09em] text-primary">
             {post.category}
           </span>
-          <h1 className="max-w-[820px] font-display text-[38px] font-black leading-[0.98] text-white md:text-[60px]">
-            {post.h1}
+          <h1 className="max-w-[820px] font-display text-[38px] font-black leading-[1.04] text-white md:text-[60px]">
+            <PostTitle title={post.h1} accentClass="text-[#ff9b6d]" />
           </h1>
           <p className="mt-6 max-w-[580px] text-[18px] leading-[1.58] text-[#cec8dd]">
             {post.excerpt}

@@ -10,6 +10,7 @@ import { isNewsIssue } from "@/content/blog/magazine";
 import { DARK_BAND } from "./WaelProfile";
 import { SectionLabel, WIDE_BLOCKS, renderBlock } from "./blocks";
 import BenchmarkLayout from "./BenchmarkLayout";
+import PostTitle from "./PostTitle";
 
 const formatDate = (date: string) =>
   new Intl.DateTimeFormat("en", {
@@ -78,7 +79,7 @@ const ClassicLayout = ({ post }: { post: BlogPost }) => {
             <header className="min-w-0 max-w-[760px] lg:col-start-2">
               <span className="mb-4 inline-block font-mono text-[12px] uppercase tracking-[0.1em] text-primary">{kicker}</span>
               <h1 className="font-serif text-[32px] font-medium leading-[1.12] tracking-[-0.01em] text-heading-light md:text-[48px]">
-                {post.h1}
+                <PostTitle title={post.h1} accentClass="text-primary" />
               </h1>
               <p className="mt-5 font-serif text-[19px] leading-[1.5] text-body-light-strong md:text-[21px]">{post.excerpt}</p>
               <p className="mt-4 text-sm text-body-light">

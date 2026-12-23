@@ -87,7 +87,7 @@ describe("article layout", () => {
   it("guide keeps its FAQ and title", () => {
     const post = blogPosts.find((p) => p.slug === "saas-traffic-but-no-signups")!;
     const html = decode(render(<BlogPostLayout post={post} />, post.path));
-    expect(html).toContain(post.h1);
+    expect(html.match(/<h1[^>]*>(.*?)<\/h1>/s)![1].replace(/<[^>]+>/g, "")).toBe(post.h1);
     for (const f of post.faq!) expect(html).toContain(f.question);
     expect(html).not.toContain(PROFILE_COPY);
   });
