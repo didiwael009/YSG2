@@ -19,6 +19,7 @@ import { b2bSaasLeadGenerationStrategies } from "./articles/b2b-saas-lead-genera
 import { saasDemandGeneration } from "./articles/saas-demand-generation";
 import { saasGoToMarketStrategy } from "./articles/saas-go-to-market-strategy";
 import { saasConversionRateBenchmarks } from "./articles/saas-conversion-rate-benchmarks";
+import { saasLandingPageExamples } from "./articles/saas-landing-page-examples";
 
 export type { BlogBlock, BlogFaq, BlogPost, InternalLink, RelatedPost } from "./types";
 
@@ -43,6 +44,7 @@ export const blogPosts: BlogPost[] = [
   saasDemandGeneration,
   saasGoToMarketStrategy,
   saasConversionRateBenchmarks,
+  saasLandingPageExamples,
 ];
 
 export const getBlogPostBySlug = (slug: string) =>
