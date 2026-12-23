@@ -15,6 +15,7 @@ import { aiAnimationStylesBenchmark } from "./articles/ai-animation-styles-bench
 import { aiBlogWritingSkillsBenchmark } from "./articles/ai-blog-writing-skills-benchmark";
 import { remotionClaudeCode } from "./articles/remotion-claude-code";
 import { goodColdEmailOpenRate } from "./articles/good-cold-email-open-rate";
+import { b2bSaasLeadGenerationStrategies } from "./articles/b2b-saas-lead-generation-strategies";
 
 export type { BlogBlock, BlogFaq, BlogPost, InternalLink, RelatedPost } from "./types";
 
@@ -35,6 +36,7 @@ export const blogPosts: BlogPost[] = [
   aiBlogWritingSkillsBenchmark,
   remotionClaudeCode,
   goodColdEmailOpenRate,
+  b2bSaasLeadGenerationStrategies,
 ];
 
 export const getBlogPostBySlug = (slug: string) =>
