@@ -331,7 +331,12 @@ export const renderBlock = (block: BlogBlock, index: number): ReactNode => {
 
     case "data-chart": {
       const max = Math.max(...block.rows.map((r) => r.value), 1);
-      const cols = block.labelWidth === "wide" ? "grid-cols-[minmax(0,12rem)_1fr_3rem]" : "grid-cols-[3.4rem_1fr_3rem]";
+      const cols =
+        block.labelWidth === "wide"
+          ? "grid-cols-[minmax(0,12rem)_1fr_3rem]"
+          : block.labelWidth === "medium"
+            ? "grid-cols-[5rem_1fr_3rem] sm:grid-cols-[9rem_1fr_3rem]"
+            : "grid-cols-[3.4rem_1fr_3rem]";
       const chart = (
           <figure className={`my-9 max-w-full overflow-hidden rounded-lg border ${RULE} p-6 md:p-8`}>
             <figcaption className="mb-6 font-mono text-[11px] uppercase tracking-[0.08em] text-primary">

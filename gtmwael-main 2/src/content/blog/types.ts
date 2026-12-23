@@ -133,7 +133,7 @@ export type BlogBlock =
       paragraphs?: string[];
       caption: string;
       /** "wide" gives the row labels room for tool names instead of short years. */
-      labelWidth?: "wide";
+      labelWidth?: "medium" | "wide";
       rows: {
         label: string;
         value: number;
