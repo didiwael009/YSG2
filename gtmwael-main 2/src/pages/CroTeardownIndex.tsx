@@ -41,6 +41,7 @@ const ArticleCard = ({ post }: { post: CroTeardownPost }) => {
         year: "numeric",
         month: "2-digit",
         day: "2-digit",
+        timeZone: "UTC",
       })
     : post.datePublished;
 
