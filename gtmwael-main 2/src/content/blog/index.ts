@@ -21,6 +21,9 @@ import { saasGoToMarketStrategy } from "./articles/saas-go-to-market-strategy";
 import { saasConversionRateBenchmarks } from "./articles/saas-conversion-rate-benchmarks";
 import { saasLandingPageExamples } from "./articles/saas-landing-page-examples";
 import { saasPricingPageExamples } from "./articles/saas-pricing-page-examples";
+import { aiSdr } from "./articles/ai-sdr";
+import { aiForFacebookAds } from "./articles/ai-for-facebook-ads";
+import { aiSearchOptimization } from "./articles/ai-search-optimization";
 
 export type { BlogBlock, BlogFaq, BlogPost, InternalLink, RelatedPost } from "./types";
 
@@ -47,6 +50,9 @@ export const blogPosts: BlogPost[] = [
   saasConversionRateBenchmarks,
   saasLandingPageExamples,
   saasPricingPageExamples,
+  aiSdr,
+  aiForFacebookAds,
+  aiSearchOptimization,
 ];
 
 export const getBlogPostBySlug = (slug: string) =>
