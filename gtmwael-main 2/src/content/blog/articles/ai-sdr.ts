@@ -13,7 +13,7 @@ export const aiSdr: BlogPost = {
   "category": "Cold Email",
   "breadcrumbTitle": "AI SDR",
   "metaTitle": "AI SDR for SaaS Founders: What to Fix Before You Buy",
-  "description": "An AI SDR automates the work, not the decisions. Reply rates vs booked meetings, a 4,000-email test, and the inputs to prepare, with a 7% reply rate case.",
+  "description": "An AI SDR automates the work, not the decisions. What to fix first: ICP, list, offer and replies, with a cold email case at a 7% reply rate.",
   "schemaDatePublished": "2026-12-25",
   "schemaDateModified": "2026-12-25",
   "schemaBreadcrumbs": [
@@ -92,8 +92,8 @@ export const aiSdr: BlogPost = {
       "id": "automates-work"
     },
     {
-      "label": "4,000 emails, one meeting",
-      "id": "4000-email-test"
+      "label": "Two threads: list and offer, not volume",
+      "id": "reddit-threads"
     },
     {
       "label": "Replies are not meetings",
@@ -112,7 +112,7 @@ export const aiSdr: BlogPost = {
       "id": "small-pilot"
     },
     {
-      "label": "The software costs less than the groundwork",
+      "label": "The price leaves out the groundwork",
       "id": "cost"
     },
     {
@@ -128,7 +128,7 @@ export const aiSdr: BlogPost = {
     {
       "type": "paragraphs",
       "paragraphs": [
-        "I built a cold email engine that hit a 50% open rate and a 7% reply rate in 90 days, for a SaaS company called Shipzzer. None of that came from software that writes emails on its own.",
+        "I built a cold email engine that hit a 50% open rate and a 7% reply rate in 90 days, for a SaaS company called Shipzzer. What got it there was the groundwork: a clear ICP, segmented lists and deliverability, the same groundwork an AI SDR needs.",
         "An AI SDR automates the work, not the decisions that produce the result. If your ICP is a guess or your offer is untested, it will send the wrong message to the wrong people faster.",
         "Even the vendors say so. [AiSDR](https://aisdr.com/) lists the basics that have to exist first: a clear ICP, an offer people want, warmed-up mailboxes and someone who handles the replies.",
         "This article covers what an AI SDR can and can't do, why reply rates and meetings get confused, and what I'd fix before paying for one, based on how we run [cold email for SaaS](/cold-email-for-saas)."
@@ -141,27 +141,26 @@ export const aiSdr: BlogPost = {
       "title": "An AI SDR Automates the Work, Not the Decisions That Matter",
       "paragraphs": [
         "An AI SDR is software that finds prospects, writes outreach and follows up without a person sending each message. Every vendor page I read describes roughly that.",
-        "The same pages are also the best evidence of its limits. They are all written by companies selling a tool, so read the caveats as admissions.",
+        "The same pages are also the best evidence of its limits. They are all written by companies selling a tool, so when they admit a limit, believe them.",
         "According to [AiSDR](https://aisdr.com/), it works when the foundations are in place. It fits badly if your ICP is a guess, if your offer doesn't work yet, or if you want to write to your whole market just to see what sticks.",
-        "That last case is a lot of early-stage founders.",
+        "If that last case sounds like you, stop here and fix it first.",
         "[Salesforce](https://www.salesforce.com/sales/ai-sales-agent/ai-sdr/) says the most advanced AI SDRs today suit inbound leads better. Fully autonomous outbound, end to end, is harder.",
         "[ZoomInfo](https://pipeline.zoominfo.com/sales/ai-sdr-tools) makes a similar point about data. Stale contacts and generic templates produce bounced emails and few replies, and complex enterprise deals still need humans. Keep in mind that ZoomInfo ranks itself first on that page.",
-        "Human review also seems to matter. An analysis of 100 million B2B emails by [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026), which sells a competing tool, found a 5.1% reply rate for AI-written emails reviewed by a human. Fully AI emails got 2.4%, and fully human emails 3.8%. The same page says 12 to 18% of fully AI emails contain at least one false claim about the company.",
+        "Human review also seems to matter. [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026), which sells a competing tool, cites an analysis of 100 million B2B emails without naming who ran it. AI drafts edited by a human got a 5.1% reply rate, fully human emails 3.8% and fully AI emails 2.4%. The same page cites industry data saying 12 to 18% of fully AI emails contain at least one false claim about the company.",
         "Where an AI SDR does help is volume nobody was handling. At Uber for Business, about 80% of the leads that dropped off were left without contact when human specialists handled them. Now an Agentforce SDR contacts all of them, and Uber reports 43% more conversion, according to [a write-up on Medium](https://briannuesi809.medium.com/ai-sales-agents-vs-humans-where-each-wins-in-b2b-a9a8042fbfdb). That page notes that almost all its figures are vendor-reported, with no published methodology.",
-        "Notice what that example is. It is leads that already existed and that nobody called."
+        "Those leads already existed. Nobody was contacting them."
       ]
     },
     {
       "type": "section",
-      "id": "4000-email-test",
-      "label": "Reddit test",
-      "title": "A 4,000-Email Test Shows the Problem Is the List, Not the Volume",
+      "id": "reddit-threads",
+      "label": "Reddit",
+      "title": "Two Reddit Threads Point at the List and the Offer, Not the Volume",
       "paragraphs": [
-        "A post on r/sales had this title: \"the AI SDR sent 4,000 emails and booked one meeting. with another AI SDR\". One commenter pointed out that 1 in 4,000 is 0.025%. Another saw a targeting failure more than a writing failure. You can read the [thread here](https://www.reddit.com/r/sales/comments/1ylrifg/the_ai_sdr_sent_4000_emails_and_booked_one/).",
-        "It's a forum anecdote, not data. But the diagnosis matches what the vendors say.",
-        "Another post, on r/Coldemailing, described more than 800 cold emails with no interested replies. The top-voted comments pointed at the offer and the list. One noted that \"business owners\" is a demographic, not a buying signal. See the [original post](https://www.reddit.com/r/Coldemailing/comments/1yqkufv/800_cold_emails_landed_zero_interested_replies/).",
-        "Sending 4,000 emails instead of 800 doesn't fix that. Both fail for the same reason.",
-        "ZoomInfo's warning applies here too: results depend on the data underneath. If the list is wrong, the software scales the error."
+        "A post on r/sales was titled \"the AI SDR sent 4,000 emails and booked one meeting. with another AI SDR\". It reads as half a joke, and the commenters treat it that way. One of them still made the useful point: a result like that is mostly a targeting failure, not a writing failure. You can read the [thread here](https://www.reddit.com/r/sales/comments/1ylrifg/the_ai_sdr_sent_4000_emails_and_booked_one/).",
+        "Treat it as an anecdote. The diagnosis still matches what the vendors say.",
+        "Another post, on r/Coldemailing, described more than 800 cold emails with no interested replies. Several commenters pointed at the offer, the opening line and the list. One noted that \"business owners\" is a demographic, not a buying signal. See the [original post](https://www.reddit.com/r/Coldemailing/comments/1yqkufv/800_cold_emails_landed_zero_interested_replies/).",
+        "That sender did get replies, about 25 to 30 of them, and none were interested. More volume would mostly have bought more polite refusals."
       ]
     },
     {
@@ -212,19 +211,19 @@ export const aiSdr: BlogPost = {
         [
           "AI-written, human-reviewed email",
           "5.1%",
-          "[ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026) (vendor of a competing tool)",
+          "Unnamed study cited by [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026), a vendor",
           "Replies"
         ],
         [
           "Fully human email",
           "3.8%",
-          "[ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026)",
+          "Same study, via [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026)",
           "Replies"
         ],
         [
           "Fully AI email",
           "2.4%",
-          "[ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026)",
+          "Same study, via [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026)",
           "Replies"
         ]
       ]
@@ -232,7 +231,6 @@ export const aiSdr: BlogPost = {
     {
       "type": "paragraphs",
       "paragraphs": [
-        "The vendor figures are unverified, and each vendor counts something different. Instantly and ScaleMail count replies. AiSDR counts booked meetings.",
         "So before you buy, decide which number you will track. For a founder, I'd pick booked meetings with people who fit your ICP, and count replies only as a step on the way."
       ]
     },
@@ -244,7 +242,7 @@ export const aiSdr: BlogPost = {
       "paragraphs": [
         "Shipzzer is a US SaaS for freight forwarders. When we started, its messages were broad, there was no clear ICP and the site had no SEO structure, according to [the case study](/case-study/shipzzer).",
         "The case study doesn't mention an AI SDR, and I'm not claiming one was used. What it shows is the preparation work that any outbound tool, AI or not, depends on.",
-        "The method I'd borrow is an account-based pilot: define the ICP first, start on a small named segment, and measure before widening. Here is how that played out."
+        "The method I'd borrow is an account-based pilot: define the ICP first, start on a small named segment, and measure before widening. Here is how Shipzzer's work maps to it."
       ]
     },
     {
@@ -274,9 +272,9 @@ export const aiSdr: BlogPost = {
       "type": "section",
       "id": "step-2-scope",
       "label": "Step 2",
-      "title": "Step 2: a restricted scope",
+      "title": "Step 2: a narrow scope",
       "paragraphs": [
-        "The engine ran on segmented ICP lists, high-intent sequences and optimized deliverability. That means each list was small enough that the message could be specific to it."
+        "The engine ran on segmented ICP lists, high-intent sequences and optimized deliverability. Segmenting lets each message speak to one kind of buyer."
       ]
     },
     {
@@ -312,7 +310,7 @@ export const aiSdr: BlogPost = {
     {
       "type": "paragraphs",
       "paragraphs": [
-        "The last item and the first four are the same list [AiSDR gives](https://aisdr.com/), spelled out. If you want help building this for your product, see how [cold email for SaaS](/cold-email-for-saas) works at our agency, or look at the broader [SaaS marketing agency](/saas-marketing-agency) approach."
+        "Four of these are on [AiSDR's own list](https://aisdr.com/): the ICP, the offer, the mailboxes and someone on the replies. If you want help building this for your product, see how [cold email for SaaS](/cold-email-for-saas) works at our agency, or look at the broader [SaaS marketing agency](/saas-marketing-agency) approach."
       ]
     },
     {
@@ -329,7 +327,7 @@ export const aiSdr: BlogPost = {
     {
       "type": "list",
       "items": [
-        "A restricted list from one ICP segment, small enough that you can check each name.",
+        "A short list from one ICP segment, small enough that you can check each name.",
         "One owner, who reviews the messages and answers the replies.",
         "One metric, set in advance, such as qualified meetings booked."
       ]
@@ -337,8 +335,9 @@ export const aiSdr: BlogPost = {
     {
       "type": "paragraphs",
       "paragraphs": [
-        "Keep the sequence to 4 to 7 steps with short emails, as above. Put most of your effort into the first email: in the [Instantly report](https://instantly.ai/blog/ai-sdr-best-practices), 58% of replies came from step 1.",
-        "Keep a human on the replies and review the drafts. ScaleMail's data suggests that [human review](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026) is the difference between 2.4% and 5.1%, and it's cheaper to catch a false claim before it goes out.",
+        "[AiSDR itself](https://aisdr.com/) suggests judging the first month against 1 to 3 qualified meetings per 100 targeted leads, and checking that those meetings are actually held.",
+        "Put most of your effort into the first email: in the [Instantly report](https://instantly.ai/blog/ai-sdr-best-practices), 58% of replies came from step 1.",
+        "Keep a human on the replies and review the drafts. In the study [ScaleMail](https://scalemail.eu/en/blog/ai-assisted-cold-email-reply-rates-2026) cites, human-edited AI drafts got 5.1% replies against 2.4% for fully automated ones. Whatever the exact gap, it's cheaper to catch a false claim before it goes out.",
         "If the pilot works, widen the list. If it doesn't, you have learned what to fix for the price of a small test. For the wider plan around it, see our [B2B SaaS marketing strategy](/b2b-saas-marketing-strategy) guide."
       ]
     },
@@ -346,7 +345,7 @@ export const aiSdr: BlogPost = {
       "type": "section",
       "id": "cost",
       "label": "Cost",
-      "title": "The Software Costs Less Than the Groundwork It Depends On",
+      "title": "The Price Tag Leaves Out the Groundwork",
       "paragraphs": [
         "The published prices are not the hard part."
       ]
@@ -367,14 +366,14 @@ export const aiSdr: BlogPost = {
         [
           "AiSDR",
           "$1.50 per person prospected",
-          "[ZoomInfo](https://pipeline.zoominfo.com/sales/ai-sdr-tools)"
+          "[AiSDR](https://aisdr.com/)"
         ]
       ]
     },
     {
       "type": "paragraphs",
       "paragraphs": [
-        "Those prices come from a page published by a competitor that ranks itself first, so check them on each vendor's site.",
+        "The price range comes from a page published by a competitor that ranks itself first, so check it on each vendor's site.",
         "Even so, the cost that matters is the one that doesn't appear in a pricing table. Defining the ICP, building the list, testing the offer and reading the replies all take time, and the tool doesn't do them for you.",
         "As [AiSDR itself says](https://aisdr.com/), those are the conditions under which its product works. If you pay $1.50 per prospect on a list built from a guess, you are paying for the guess."
       ]

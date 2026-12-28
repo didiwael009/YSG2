@@ -13,7 +13,7 @@ export const aiSearchOptimization: BlogPost = {
   "category": "SaaS SEO",
   "breadcrumbTitle": "AI Search Optimization",
   "metaTitle": "AI Search Optimization for SaaS: Audit Your Proof Pages",
-  "description": "AI visitors convert 2.5 times better but stay a small channel. Google says to do nothing special. We audited our case studies for what an AI can quote.",
+  "description": "AI search optimization for SaaS starts with your proof pages. We audited our eight case studies: five give an AI a number to quote, three give it nothing.",
   "schemaDatePublished": "2026-12-25",
   "schemaDateModified": "2026-12-25",
   "schemaBreadcrumbs": [
@@ -124,8 +124,8 @@ export const aiSearchOptimization: BlogPost = {
     {
       "type": "paragraphs",
       "paragraphs": [
-        "I went through our own eight case studies as if I were an AI assistant looking for something to quote, and three of them gave me nothing.",
-        "Five state a result you can repeat in one sentence. [Zembra](/case-study/zembra) says \"4× revenue growth in 8 months\". [IC Center](/case-study/ic-center) describes the work and never says what it produced.",
+        "To see what AI search optimization means for a SaaS site, I went through our own eight case studies as if I were an AI assistant looking for something to quote. Three of them gave me nothing.",
+        "Five state a result you can repeat in one sentence. [Zembra](/case-study/zembra) says \"4× revenue growth in 8 months\". [IC Center](/case-study/ic-center) claims a page that turns cold traffic into leads and never gives a number.",
         "That gap matters more than any technical trick, and it is the first thing we check as a [SaaS marketing agency](/saas-marketing-agency). Visitors who arrive from an AI assistant can be worth more than organic ones, and an assistant can only recommend what a page clearly says."
       ]
     },
@@ -135,11 +135,11 @@ export const aiSearchOptimization: BlogPost = {
       "label": "Data",
       "title": "AI Visitors Convert Better, but It Is Still a Small Channel",
       "paragraphs": [
-        "One B2B SaaS tracked its GA4 data from July 2025 to June 2026, and [the write-up](https://myseoconsult.com/research/ai-traffic-converts-better-than-organic-search) is the best number I have found. Visitors from AI assistants started a trial at 8.79%. Organic search visitors did it at 3.54%, a gap of 2.48 times.",
-        "The channel is small, though. AI sent 2.6% of sessions and 6.3% of trials. Organic search still produced about 94% of trials.",
+        "One B2B SaaS tracked its GA4 data from July 2025 to June 2026, and [the write-up](https://myseoconsult.com/research/ai-traffic-converts-better-than-organic-search) is the best number I have found. Visitors from AI assistants started a trial at 8.79%. Organic search visitors started one at 3.54%, so AI traffic converted about 2.5 times better.",
+        "The channel is small, though. Counting only AI and organic search, AI sent 2.6% of sessions and 6.3% of trials. Organic search produced the other 94% or so.",
         "The study says most of the gap comes from landing pages (pricing, sign-up and feature pages). It is one site, and mostly ChatGPT traffic. Treat it as one example, not a benchmark.",
-        "A founder on Reddit [reports something similar](https://www.reddit.com/r/saasbuild/comments/1yqpk73/chatgpt_sent_35_of_my_last_98_signups_heres_what/). Over 30 days, ChatGPT sent 35 of his 98 sign-ups. Of those 35, 23 connected an account, against 11 of 46 from unknown sources. He says 33 of his last 36 ChatGPT sign-ups landed on a page written for their exact case. These numbers are self-reported and unchecked.",
-        "Other founders [see less](https://www.reddit.com/r/SaaSCircle/comments/1yj4g7r/are_any_saas_founders_actually_getting_real/). One says ChatGPT visitors land on free tool pages and almost never sign up. Another says ChatGPT is at least 1% of his traffic and converts better than Google. Results vary."
+        "A founder on Reddit [reports something similar](https://www.reddit.com/r/saasbuild/comments/1yqpk73/chatgpt_sent_35_of_my_last_98_signups_heres_what/). Over 30 days, ChatGPT sent 35 of their 98 sign-ups. Of those 35, 23 connected an account, against 11 of 46 from unknown sources. They say 33 of their last 36 ChatGPT sign-ups landed on a page written for their exact case. These numbers are self-reported and unchecked.",
+        "Other founders [see less](https://www.reddit.com/r/SaaSCircle/comments/1yj4g7r/are_any_saas_founders_actually_getting_real/). One says ChatGPT visitors land on free tool pages and almost never sign up. Another says ChatGPT is at least 1% of their traffic and converts better than Google. Results vary."
       ]
     },
     {
@@ -149,7 +149,7 @@ export const aiSearchOptimization: BlogPost = {
       "title": "Google Says There Is Nothing Special to Do",
       "paragraphs": [
         "If you hoped for a secret checklist, Google's guidance is a letdown. As [quoted by VisualQube](https://www.visualqube.com/blogs/ai-search-optimization/), the guide (updated 10 December 2025) says \"there are no additional requirements to appear in AI Overviews or AI Mode, nor other special optimizations necessary\". No special schema markup is required. A page needs to be indexed and eligible for a snippet.",
-        "[Ranksage](https://www.ranksage.com/blog/what-is-ai-search-optimization) quotes a later version of the guide, updated 2 December 2026. Optimizing for generative AI search is still SEO. You do not need llms.txt files, special markup or content chopped into pieces to show up in Google's AI features.",
+        "Google also has a separate [guide to optimizing for generative AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), last updated on 2 December 2026 according to [Ranksage](https://www.ranksage.com/blog/what-is-ai-search-optimization). It says optimizing for generative AI search is still SEO, and that you don't need llms.txt files, special markup or content chopped into pieces.",
         "One thing is worth checking. According to the OpenAI documentation [cited by the same VisualQube page](https://www.visualqube.com/blogs/ai-search-optimization/), sites that block OAI-SearchBot do not appear in ChatGPT search answers. Open your robots.txt and make sure you have not blocked it.",
         "Why bother at all? [Pew Research data cited by Optimum7](https://www.optimum7.com/blog/how-to-do-seo-for-ai-based-search-engines-tips-and-strategies.html) shows that with an AI summary, Google users click a regular result on 8% of visits, against 15% without one. They click a link inside the summary on 1%.",
         "So the base is classic SEO. After that, the page itself has to do the work."
@@ -161,9 +161,9 @@ export const aiSearchOptimization: BlogPost = {
       "label": "Levels",
       "title": "Being Named Is Not the Same as Being Recommended",
       "paragraphs": [
-        "Think of three levels. An assistant can name you, cite you, or recommend you. Only the last one sends someone to your sign-up page.",
-        "[A practitioner on Medium](https://medium.com/@pstchinedum/ai-mentions-your-brand-so-why-does-it-recommend-your-competitor-e7873ea5f05c) cites a Walker Sands study of 828 B2B companies and more than 45 million queries. AI Overviews appeared on about half the searches where those brands ranked, yet the median company was cited in only 3% of them. Ranking on Google did not predict citation.",
-        "The same author gives his view, labeled as experience. A site that says \"solutions for businesses of all sizes\" loses to one that says \"for agencies with 10 to 50 clients\", backed by three cases. Results hidden in PDFs, slide decks or gated pages cannot be cited. Case studies published as readable HTML pages are recommended, with the client type, the problem, the action and the numbers.",
+        "[A practitioner on Medium](https://medium.com/@pstchinedum/ai-mentions-your-brand-so-why-does-it-recommend-your-competitor-e7873ea5f05c) sorts brand appearances into three levels: mentioned, cited, recommended. In the author's view, only the last one moves pipeline.",
+        "The same author cites a Walker Sands study of 828 enterprise B2B companies and more than 45 million queries. AI Overviews appeared on about half the searches where those brands ranked, yet the median company was cited in only 3% of those Overviews. Ranking on Google did not predict citation.",
+        "The same author adds a view from experience. A site that says \"solutions for businesses of all sizes\" loses to one that says \"for agencies with 10 to 50 clients\", backed by three cases. Results hidden in PDFs, slide decks or gated pages cannot be cited. Case studies published as readable HTML pages are recommended, with the client type, the problem, the action and the numbers.",
         "That is an opinion, not a measurement. It still points to the page you can audit tonight: your proof."
       ]
     },
@@ -173,8 +173,8 @@ export const aiSearchOptimization: BlogPost = {
       "label": "Our audit",
       "title": "Five of Our Eight Case Studies State a Number an AI Can Quote",
       "paragraphs": [
-        "For each page I asked four questions. Who is it for? What problem did they have? What did we promise? Where is the proof, in plain text?",
-        "Here is the answer to the last question, the one an assistant needs most."
+        "For each page I asked one question: is there a result, in plain text, that someone could repeat?",
+        "Here is the answer."
       ]
     },
     {
@@ -194,15 +194,15 @@ export const aiSearchOptimization: BlogPost = {
         ],
         [
           "[Pubrella](/case-study/pubrella)",
-          "Visit-to-signup multiplied by 3"
+          "Visit-to-signup conversion tripled"
         ],
         [
           "[GrowApp](/case-study/growapp)",
-          "Cost per lead down 73%, from over £30 to £3-7"
+          "Cost per lead from over £30 to between £3 and £7"
         ],
         [
           "[Write Your Book](/case-study/write-your-book)",
-          "2.86% CTR, £0.22 per landing page view, 317 views"
+          "2.86% CTR, £0.19 per link click"
         ],
         [
           "[Screenplay](/case-study/screenplay)",
@@ -251,14 +251,6 @@ export const aiSearchOptimization: BlogPost = {
       ]
     },
     {
-      "type": "figure",
-      "src": "/study-crops/pubrella-before.webp",
-      "alt": "Old Pubrella landing page, top of the page",
-      "caption": "Pubrella before the rebuild.",
-      "width": 1100,
-      "height": 825
-    },
-    {
       "type": "section",
       "id": "weak-ones",
       "label": "Weak",
@@ -266,7 +258,7 @@ export const aiSearchOptimization: BlogPost = {
       "paragraphs": [
         "Screenplay describes a clearer product story and a five-step flow: Upload, Casting, Perform, Paywall, Export, with the paywall moved after usage. It gives no figure for what changed.",
         "IC Center walks through building a landing page and its messaging, and BottleNexus covers a brand refresh, landing page and content engine from September 2024 to February 2025. Neither gives a result number.",
-        "An assistant asked for proof of what we do for SaaS finds these three and has nothing to repeat. The work may well have been good. The page just does not say."
+        "An assistant looking for proof of our work would find no result to repeat on these three pages. The work may well have been good. The page just doesn't say."
       ]
     },
     {
@@ -276,36 +268,9 @@ export const aiSearchOptimization: BlogPost = {
       "title": "Fix the Proof First: Who, Problem and Number in Plain Text",
       "paragraphs": [
         "The fix is the same for every weak page. Write four things in plain HTML: who the client is, what was broken, what we did, and the number.",
-        "Look at what Zembra and Shipzzer already do. Zembra names its buyer, says what the old site got wrong and ends on a number. Shipzzer names a niche and gives three results. A model can lift either as a whole sentence."
-      ]
-    },
-    {
-      "type": "figure",
-      "src": "/responsive/landing-shipzzer-1024.webp",
-      "alt": "Shipzzer homepage with the headline Power up your Depots and a Book a Demo button",
-      "caption": "Shipzzer's homepage speaks to one buyer: container depots.",
-      "width": 1024,
-      "height": 531
-    },
-    {
-      "type": "paragraphs",
-      "paragraphs": [
-        "This also fits the founder's claim about page fit. He says 33 of his last 36 ChatGPT sign-ups landed on a page written for their exact case. That is one unverified report, but it points the same way as the practitioner's advice: be specific.",
-        "Do not hide the proof. A PDF or a gated deck is invisible. A short HTML section on the page that sells the service is not."
-      ]
-    },
-    {
-      "type": "figure",
-      "src": "/study-crops/pubrella-after.webp",
-      "alt": "New Pubrella landing page, top of the page",
-      "caption": "Pubrella after the rebuild.",
-      "width": 1100,
-      "height": 825
-    },
-    {
-      "type": "paragraphs",
-      "paragraphs": [
-        "Then link the proof to the pages that sell. Our [SaaS marketing agency](/saas-marketing-agency) page, [cold email for SaaS](/cold-email-for-saas), [landing page for SaaS](/landing-page-for-saas) and [conversion rate optimisation specialist](/conversion-rate-optimisation-specialist) page should each point to the case that proves it. The full list lives at [/case-studies](/case-studies)."
+        "Look at what Zembra and Shipzzer already do. Zembra names its buyer, says what the old site got wrong and leads with a number. Shipzzer names a niche and gives three results. Either gives a model something specific to repeat.",
+        "Don't hide the proof. A PDF or a gated deck is invisible. A short HTML section on the page that sells the service is not.",
+        "Then link the proof to the pages that sell. Our [cold email for SaaS](/cold-email-for-saas) page should point to Shipzzer, and our [landing page for SaaS](/landing-page-for-saas) page to Pubrella. The full list lives at [/case-studies](/case-studies)."
       ]
     },
     {
@@ -315,8 +280,9 @@ export const aiSearchOptimization: BlogPost = {
       "title": "Count Signups from AI, Not Mentions",
       "paragraphs": [
         "Mentions are easy to screenshot and hard to act on. Count what happens after the click.",
+        "I read the pages myself and did not test live answers. To do that, write five buyer prompts and run each in ChatGPT, Gemini, Perplexity and Claude, then mark each answer: not mentioned, mentioned, cited or recommended.",
         "In GA4, the study suggests a custom channel group for AI assistants. Match the session source with a regular expression covering chatgpt.com, perplexity.ai, gemini.google.com, claude.ai and chat.openai.com.",
-        "Search Console will not help much here. [It folds AI Overviews traffic into the normal Web report](https://www.visualqube.com/blogs/ai-search-optimization/), so you cannot separate it. A simple workaround is to add \"an AI tool like ChatGPT\" as an option in your \"how did you hear about us\" field.",
+        "Search Console won't help much here. [It folds AI Overviews traffic into the normal Web report](https://www.visualqube.com/blogs/ai-search-optimization/), so you can't separate it. A simple workaround is to add \"an AI tool like ChatGPT\" as an option in your \"how did you hear about us\" field.",
         "Then follow those visitors past sign-up. The 8.79% trial rate and the founder's 23 connected accounts both measure what people do after they arrive, not how often a tool says your name."
       ]
     },
@@ -326,9 +292,9 @@ export const aiSearchOptimization: BlogPost = {
       "label": "What to do",
       "title": "Pick One Case Study and Rewrite It This Week",
       "paragraphs": [
-        "Start with the page that says the least. For us that is IC Center: it describes the work and states no result.",
+        "Start with the page that says the least. For us that is IC Center: it claims leads and gives no number.",
         "Open yours and answer four questions. Who was the client? What was broken? What did you do? What number changed?",
-        "If you have the number, put it in the first paragraph. If you do not, that is the finding. Pubrella shows how little it takes: one clear figure, visits to sign-ups multiplied by 3, next to a plain account of what the old page lacked.",
+        "If you have the number, put it in the first paragraph. If you don't, that's the finding. Pubrella shows how little it takes: one clear figure, visit-to-signup conversion tripled, next to a plain account of what the old page lacked.",
         "Want a second pair of eyes on your proof pages? [Book a 20-minute GTM audit](/book) and we will go through them together."
       ]
     },
@@ -344,7 +310,7 @@ export const aiSearchOptimization: BlogPost = {
       "items": [
         "[AI traffic converts better than organic search (GA4 study)](https://myseoconsult.com/research/ai-traffic-converts-better-than-organic-search)",
         "[ChatGPT sent 35 of my last 98 signups (Reddit, r/saasbuild)](https://www.reddit.com/r/saasbuild/comments/1yqpk73/chatgpt_sent_35_of_my_last_98_signups_heres_what/)",
-        "[Are any SaaS founders actually getting real traffic from ChatGPT? (Reddit, r/SaaSCircle)](https://www.reddit.com/r/SaaSCircle/comments/1yj4g7r/are_any_saas_founders_actually_getting_real/)",
+        "[Are any SaaS founders actually getting real signups from ChatGPT and AI search? (Reddit, r/SaaSCircle)](https://www.reddit.com/r/SaaSCircle/comments/1yj4g7r/are_any_saas_founders_actually_getting_real/)",
         "[AI Search Optimization (VisualQube)](https://www.visualqube.com/blogs/ai-search-optimization/)",
         "[What is AI Search Optimization (Ranksage)](https://www.ranksage.com/blog/what-is-ai-search-optimization)",
         "[How to do SEO for AI-based search engines (Optimum7)](https://www.optimum7.com/blog/how-to-do-seo-for-ai-based-search-engines-tips-and-strategies.html)",
