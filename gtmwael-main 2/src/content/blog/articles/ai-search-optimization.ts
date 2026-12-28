@@ -13,7 +13,7 @@ export const aiSearchOptimization: BlogPost = {
   "category": "SaaS SEO",
   "breadcrumbTitle": "AI Search Optimization",
   "metaTitle": "AI Search Optimization for SaaS: Audit Your Proof Pages",
-  "description": "AI visitors convert 2.5 times better but stay a small channel, and Google says there is nothing special to do. We audited our own case studies for what an AI can quote.",
+  "description": "AI visitors convert 2.5 times better but stay a small channel. Google says to do nothing special. We audited our case studies for what an AI can quote.",
   "schemaDatePublished": "2026-12-25",
   "schemaDateModified": "2026-12-25",
   "schemaBreadcrumbs": [
@@ -126,7 +126,7 @@ export const aiSearchOptimization: BlogPost = {
       "paragraphs": [
         "I went through our own eight case studies as if I were an AI assistant looking for something to quote, and three of them gave me nothing.",
         "Five state a result you can repeat in one sentence. [Zembra](/case-study/zembra) says \"4× revenue growth in 8 months\". [IC Center](/case-study/ic-center) describes the work and never says what it produced.",
-        "That gap matters more than any technical trick. Visitors who arrive from an AI assistant can be worth more than organic ones, and an assistant can only recommend what a page clearly says."
+        "That gap matters more than any technical trick, and it is the first thing we check as a [SaaS marketing agency](/saas-marketing-agency). Visitors who arrive from an AI assistant can be worth more than organic ones, and an assistant can only recommend what a page clearly says."
       ]
     },
     {

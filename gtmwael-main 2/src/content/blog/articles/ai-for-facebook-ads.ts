@@ -10,7 +10,7 @@ export const aiForFacebookAds: BlogPost = {
   "featuredImage": "/og-default.png",
   "slug": "ai-for-facebook-ads",
   "path": "/blog/ai-for-facebook-ads",
-  "category": "Meta Ads for SaaS",
+  "category": "Meta Ads",
   "breadcrumbTitle": "AI for Facebook Ads",
   "metaTitle": "AI for Facebook Ads: Decide the Promise Before the Generator",
   "description": "AI Facebook ad tools make variants, not decisions. Two Meta Ads accounts show where a £0.22 landing page view and a 73% lower cost per lead came from.",
@@ -133,7 +133,7 @@ export const aiForFacebookAds: BlogPost = {
       "type": "paragraphs",
       "paragraphs": [
         "On my own B2B SaaS, GrowApp, our cost per lead fell 73%, from £30 or more to between £3 and £7. On another account, Write Your Book, a landing page view cost £0.22.",
-        "Those numbers came from decisions made before anyone opened an ad tool. The promise, the offer, the way we split campaigns and the tracking did the work.",
+        "Those numbers came from decisions made before anyone opened an ad tool, the same ones we make on every [Meta Ads for SaaS](/meta-ads-for-saas) account. The promise, the offer, the way we split campaigns and the tracking did the work.",
         "AI generators are good at producing variants of an ad. They don't pick the promise, the main doubt in your reader's head, or the offer. You make those calls first, and then the generator has something worth varying.",
         "I'm not claiming AI ads do better or worse than hand-made ones. Nothing I have compares the two. My point is narrower: if you skip the decisions, the generator can't make them for you."
       ]

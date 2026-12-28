@@ -131,7 +131,7 @@ export const aiSdr: BlogPost = {
         "I built a cold email engine that hit a 50% open rate and a 7% reply rate in 90 days, for a SaaS company called Shipzzer. None of that came from software that writes emails on its own.",
         "An AI SDR automates the work, not the decisions that produce the result. If your ICP is a guess or your offer is untested, it will send the wrong message to the wrong people faster.",
         "Even the vendors say so. [AiSDR](https://aisdr.com/) lists the basics that have to exist first: a clear ICP, an offer people want, warmed-up mailboxes and someone who handles the replies.",
-        "This article covers what an AI SDR can and can't do, why reply rates and meetings get confused, and what I'd fix before paying for one."
+        "This article covers what an AI SDR can and can't do, why reply rates and meetings get confused, and what I'd fix before paying for one, based on how we run [cold email for SaaS](/cold-email-for-saas)."
       ]
     },
     {
